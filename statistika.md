@@ -1,0 +1,23 @@
+# Statistika (@talaba__uz)
+
+Asosiy o'lchov: ulashishlar, profilga kirishlar, havola bosishlar, yangi obunachilar → botga mijoz. Ko'rishlar — ikkinchi darajali.
+
+## Videolar
+| O'lchangan (Toshkent) | Joylangan | Fayl / mavzu | Tur | Do'st tipi | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Views/soat | Share % | Profilga kirish | Yangi obunachi |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 17:47 | 12-19 13:21 | video3_trend — Yangi yilga 13 kun | trend | — | 932 | 816 | 7 | 1 | 0 | 8.3 | 52.8 | ~210 | 0.11 | n/a | n/a |
+| 2026-12-19 17:47 | 12-19 11:18 | video2_kulgili — Kanikul: Reja vs Haqiqat | kulgili | "yangi hayot" boshlaydigan do'st | 209 | 194 | 1 | 1 | 0 | 7.9 | 57.7 | ~32 | 0.48 | n/a | n/a |
+| 2026-12-19 17:47 | 12-19 11:03 | 3 fakt (banan, Eyfel, Venera) | fakt | — | 125 | 110 | 0 | 0 | 0 | 8.0 | 53.8 | ~19 | 0.00 | n/a | n/a |
+
+## Sahifa (kunlik)
+| Sana | Profil ko'rishlar | Havola bosishlar | Obunachilar |
+|---|---|---|---|
+| 2026-12-13…18 | n/a | 0 | n/a |
+| 2026-12-19 (17:47 holatiga) | n/a | 0 | 0 (API qiymati, shubhali) |
+
+Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'dan bo'sh (null) keldi; Windsor kesh ~5 soat eski (plan yangilashni qo'llamaydi).
+
+## Xulosalar
+- 2026-12-19: Eng ko'p ko'rilgan — trend (Yangi yil, 932). Eng yuqori ulashish ulushi — kulgili "do'stingizni belgilang" (0.48%), do'stga ulash formati ishlayapti. Hamma videoda skip 52-58%, o'rtacha tomosha ~8 s → ertaga: birinchi 1 soniyada ekranda kuchli hook ("Buni ... do'stingizga yuboring 👇"), video 20-25 s, ulashish chaqiruvi ~15-s dan oldin.
+- Havola bosishlar hali 0 → tavsifda bio havolaga aniqroq ishora ("👆 Profildagi havola — bot") sinab ko'rilsin.
+- Kunlik tajriba (2026-12-20 uchun): FAKT videoda tavsifning 1-qatori "📩 Buni o'sha do'stingizga yuboring!" + hook 1-soniyada; natijani share % bo'yicha 12-19 bilan solishtirish.
