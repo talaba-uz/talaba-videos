@@ -42,7 +42,9 @@ with sync_playwright() as p:
         hp = f"{work}/s{i}.html"; open(hp,"w").write(page(s))
         pg.goto("file://"+hp); pg.wait_for_timeout(300)
         pg.screenshot(path=f"{work}/s{i}.png")
-        subprocess.run(["python3",TTS,"uz-UZ-SardorNeural",s["voice"],f"{work}/s{i}.mp3","-4%","-2Hz"],check=True)
+        VOICE=os.environ.get("VOICE","sardor").lower()
+        vname,vpitch=("uz-UZ-MadinaNeural","+0Hz") if VOICE=="madina" else ("uz-UZ-SardorNeural","-2Hz")
+        subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3","-4%",vpitch],check=True)
         d = dur(f"{work}/s{i}.mp3") + 0.35
         n = int(d*30)
         subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-i",f"{work}/s{i}.mp3",
