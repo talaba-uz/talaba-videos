@@ -56,7 +56,7 @@ open(f"{work}/list.txt","w").write("".join(f"file '{x}'\n" for x in parts))
 subprocess.run(["ffmpeg","-y","-v","error","-f","concat","-safe","0","-i",f"{work}/list.txt","-c","copy",f"{work}/voice.mp4"],check=True)
 D=dur(f"{work}/voice.mp4")
 seed=int(os.environ.get("SEED","0"))
-subprocess.run(["python3",os.path.join(os.path.dirname(os.path.abspath(__file__)),"music.py"),str(D+1),f"{work}/music.wav",str(seed)],check=True)
+subprocess.run(["python3",os.path.join(os.path.dirname(os.path.abspath(__file__)),"music.py"),str(D+1),f"{work}/music.wav",str(seed),os.environ.get("MUSIC","lofi")],check=True)
 subprocess.run(["ffmpeg","-y","-v","error","-i",f"{work}/voice.mp4","-i",f"{work}/music.wav","-filter_complex",
  "[1:a]volume=0.22,lowpass=f=5000[m];[0:a]asplit=2[v1][v2];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[v1][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
  "-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-b:a","192k","-movflags","+faststart",out],check=True)
