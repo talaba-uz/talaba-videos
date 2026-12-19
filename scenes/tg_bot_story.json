@@ -1,0 +1,26 @@
+[
+ {
+  "emoji": "😱",
+  "label": "DEDLAYN YAQINMI?",
+  "text": "Mustaqil ish <b>ertaga</b>, hali boshlamadingizmi?",
+  "voice": "Mustaqil ish ertaga, hali boshlamadingizmi?"
+ },
+ {
+  "emoji": "📚",
+  "label": "BIZ QILAMIZ",
+  "text": "Mustaqil ish<br><b>Slayd</b> • Referat<br><b>Kurs ishi</b>",
+  "voice": "Mustaqil ish, slayd, referat va kurs ishini biz qilamiz."
+ },
+ {
+  "emoji": "🎁",
+  "label": "CHEGIRMA",
+  "text": "Birinchi buyurtmaga <b>10%</b> chegirma!",
+  "voice": "Birinchi buyurtmaga o'n foiz chegirma!"
+ },
+ {
+  "emoji": "👇",
+  "label": "BUYURTMA",
+  "text": "Botga yozing:<br><span style='font-size:62px;color:#facc15'>@mustaqil_ish_slayd_bot</span>",
+  "voice": "Hoziroq botimizga yozing!"
+ }
+]

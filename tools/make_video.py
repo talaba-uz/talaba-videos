@@ -29,7 +29,7 @@ def page(s):
     if s.get("ad"):
         body = f'<img class="logo" src="{LOGO}"><div class="t" style="margin-top:70px">{s["text"]}</div><div class="l" style="font-size:60px;white-space:nowrap">👉 Profilga kiring 🎁</div>'
     else:
-        body = f'<div class="e">{s["emoji"]}</div><div class="l">{html.escape(s["label"])}</div><div class="t">{s["text"]}</div><div class="h">@talaba__uz</div>'
+        body = f'<div class="e">{s["emoji"]}</div><div class="l">{html.escape(s["label"])}</div><div class="t">{s["text"]}</div><div class="h">{os.environ.get("HANDLE","@talaba__uz")}</div>'
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="c" style="position:relative">{body}</div></body></html>'
 
 def dur(f):
@@ -44,7 +44,7 @@ with sync_playwright() as p:
         pg.screenshot(path=f"{work}/s{i}.png")
         VOICE=os.environ.get("VOICE","sardor").lower()
         vname,vpitch=("uz-UZ-MadinaNeural","+0Hz") if VOICE=="madina" else ("uz-UZ-SardorNeural","-2Hz")
-        subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3","-4%",vpitch],check=True)
+        subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
         d = dur(f"{work}/s{i}.mp3") + 0.35
         n = int(d*30)
         subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-i",f"{work}/s{i}.mp3",
