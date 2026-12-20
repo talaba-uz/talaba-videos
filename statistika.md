@@ -59,3 +59,16 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Profilga kirish / obuna (media darajasida) — API null. Izohlar: yangi yo'q. Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
 - Kuzatish: 45 s o'yin skip 72% (fakt 57%) → keyingi o'yin 30 s atrofida, 2 ta savol. Reklama videosi skip 76% — kutilgan.
 - 15:00 tajriba: "kulgili/g'alati odat" ohangi + hook savol shaklida ("Chamadon bilan ko'cha aylanishadi?! 😂"), muqova thumb_offset=1000; strategiyadagi "dunyo xalqlari Yangi yil odatlari" yo'nalishi. Manbalar: theculturetrip.com (Kolumbiya chamadon), gulfnews.com (Filippin sakrash, dog'li kiyim).
+
+## Tezkor tahlil — 2026-12-20 17:21 (egasi: "oxirgi videolar ko'rilmayapti")
+| Video | Views | Like | Share | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|
+| 09:00 qor faktlari | 114 | 0 | 0 | 5.8 | 56.7 |
+| 12:32 Termiz konsertlari | 110 | 0 | 0 | 4.6 | 72.0 |
+| 13:00 Qaysi biri yolg'on? | 115 | 0 | 0 | 4.5 | 72.4 |
+| 13:58 xizmat reklamasi | 87 | 0 | 0 | 2.1 | 84.4 |
+| 15:02 g'alati odatlar | 0 (kesh hali yangilanmagan) | | | | |
+| taqqoslash: 12-19 trend "Yangi yilga 13 kun" | 1136 | 13 | 3 | 8.5 | 52.0 |
+- Bugun 5 reel joylandi, har biri ~110 ko'rishda to'xtadi (Instagram birinchi sinov auditoriyasi), keyingi bosqichga o'tmadi: odamlar 2-5 s da ketyapti, like/ulashish 0.
+- Sabablar (taxmin): hamma video bir xil ko'rinish (ko'k fon + emoji + matn) — lentada "yana o'sha" bo'lib ko'rinadi; birinchi kadr harakatsiz; kuniga 5 ta post kichik sahifada auditoriyani bo'lib yuboradi; reklama videolari tabiiyki tez o'tkazib yuboriladi.
+- Reklama videosining vazifasi ko'rish emas: profilga qadalgan holda profilga kirganlarga xizmatni ko'rsatish.
