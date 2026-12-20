@@ -5,3 +5,4 @@
 | 2026-12-19 | 11:19 | kulgili | Kanikul: Reja vs Haqiqat | video2_kulgili.mp4 |
 | 2026-12-19 | 13:20 | trend | Yangi yilga 13 kun: Ispaniya uzum, Yaponiya 108 qo'ng'iroq, Daniya likopcha | video3_trend.mp4 |
 | 2026-12-20 | 09:00 | fakt (yangiyil musiqa, Madina; do'st: qishni yomon ko'radigan) | Yangi yilga 12 kun: qor tiniq muz, qor tovushni yutadi, qor parchasi 6 qirrali | d1220_0900_qor.mp4 (reel 17981249919150692 + story) |
+| 2026-12-20 | 12:32 | qo'shimcha: e'lon (egasi bergan, manba Surxondaryo.uz; yangiyil musiqa, ASOSIY ovoz; do'st: termizlik) | Termiz «San'at saroyi» Yangi yil konsertlari 23–31-dekabr jadvali | d1220_termiz_konsert.mp4 (reel 18246799543356327 + story) |
