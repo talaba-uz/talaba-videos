@@ -1,0 +1,9 @@
+[
+ {"emoji":"👁️","label":"MIYA SIZNI ALDAYDI","text":"Ko'zingizda <b>ko'r nuqta</b> bor! 😳","voice":"Har bir ko'zingizda ko'r nuqta bor — va siz uni hech qachon sezmaysiz!"},
+ {"emoji":"🔬","label":"NEGA?","text":"U joyda yorug'likni <b>sezadigan hujayra yo'q</b>","voice":"Ko'rish nervi ko'zdan chiqadigan joyda yorug'likni sezadigan hujayra yo'q."},
+ {"emoji":"🎨","label":"MIYA HIYLASI","text":"Miya bo'shliqni <b>o'zi chizib</b> qo'yadi","voice":"Miya esa bu bo'shliqni atrofdagi tasvir bilan o'zi to'ldirib qo'yadi."},
+ {"emoji":"🙈","label":"SINAB KO'RING","text":"Chap ko'zni yuming, <b>✚</b> ga qarang","voice":"Sinab ko'ring: chap ko'zingizni yuming va o'ng ko'z bilan xochga qarang."},
+ {"emoji":"📱","label":"YAQINLASHTIRING","text":"<b>✚</b><span style=\"display:inline-block;width:520px\"></span>🔴","voice":"Endi telefonni sekin yaqinlashtiring... Qizil nuqta g'oyib bo'ladi!"},
+ {"emoji":"📩","label":"YUBORING","text":"Do'stingiz ham <b>sinab ko'rsin</b> 😂","voice":"G'oyib bo'ldimi? Buni do'stingizga yuboring, u ham sinab ko'rsin!"},
+ {"ad":true,"text":"📚 Mustaqil ish yoki <b>slayd</b> kerakmi?","voice":"Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botga yozing!"}
+]

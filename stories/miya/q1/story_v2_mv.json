@@ -1,0 +1,63 @@
+[
+ {
+  "img": "01",
+  "cap": "Xonaga kirib <b>unutasizmi?</b> 🤯",
+  "voice": "Xonaga kirdingiz-u, nega kelganingizni unutdingizmi?",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Xonaga kirib <b>unutasizmi?</b> 🤯"
+ },
+ {
+  "img": "02",
+  "cap": "Ayb sizda emas.<br>Aybdor — <b>eshik!</b> 🚪",
+  "voice": "Ayb sizda emas. Aybdor — eshik!",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Ayb sizda emas.<br>Aybdor — <b>eshik!</b> 🚪"
+ },
+ {
+  "img": "02",
+  "cap": "Eshikdan o'tsangiz — <b>ko'proq unutasiz</b> 🔬",
+  "voice": "Notr-Dam universiteti olimlari isbotlagan: eshikdan o'tsangiz, ko'proq unutasiz.",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Eshikdan o'tsangiz — <b>ko'proq unutasiz</b> 🔬"
+ },
+ {
+  "img": "03",
+  "cap": "Miya eshikni <b>yangi sahna</b> deb biladi 🎬",
+  "voice": "Miya eshikni yangi sahna deb biladi va eski fikrni chetga suradi.",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Miya eshikni <b>yangi sahna</b> deb biladi 🎬"
+ },
+ {
+  "img": "04",
+  "cap": "Demak, bu <b>miyaning hiylasi</b> 💡",
+  "voice": "Demak, bu sizning aybingiz emas — miyaning hiylasi!",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Demak, bu <b>miyaning hiylasi</b> 💡"
+ },
+ {
+  "img": "05",
+  "cap": "Doim <b>unutadigan</b> do'stingizga yuboring 😂",
+  "voice": "Doim nimanidir unutadigan do'stingizga yuboring!",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Doim <b>unutadigan</b> do'stingizga yuboring 😂"
+ },
+ {
+  "img": "03",
+  "cap": "Bugun 19:00 da: ko'zingizdagi <b>ko'r nuqta</b> 👁️",
+  "voice": "Bugun kechqurun soat yettida: ko'zingizdagi ko'r nuqta sirini ochamiz. Obuna bo'ling!",
+  "emoji": "🧠",
+  "label": "MIYA",
+  "text": "Bugun 19:00 da: ko'zingizdagi <b>ko'r nuqta</b> 👁️"
+ },
+ {
+  "ad": true,
+  "text": "📚 Mustaqil ish yoki <b>slayd</b> kerakmi?",
+  "voice": "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botga yozing!"
+ }
+]

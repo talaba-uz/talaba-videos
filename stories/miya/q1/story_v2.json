@@ -1,0 +1,42 @@
+[
+ {
+  "img": "01",
+  "cap": "Xonaga kirib <b>unutasizmi?</b> 🤯",
+  "voice": "Xonaga kirdingiz-u, nega kelganingizni unutdingizmi?"
+ },
+ {
+  "img": "02",
+  "cap": "Ayb sizda emas.<br>Aybdor — <b>eshik!</b> 🚪",
+  "voice": "Ayb sizda emas. Aybdor — eshik!"
+ },
+ {
+  "img": "02",
+  "cap": "Eshikdan o'tsangiz — <b>ko'proq unutasiz</b> 🔬",
+  "voice": "Notr-Dam universiteti olimlari isbotlagan: eshikdan o'tsangiz, ko'proq unutasiz."
+ },
+ {
+  "img": "03",
+  "cap": "Miya eshikni <b>yangi sahna</b> deb biladi 🎬",
+  "voice": "Miya eshikni yangi sahna deb biladi va eski fikrni chetga suradi."
+ },
+ {
+  "img": "04",
+  "cap": "Demak, bu <b>miyaning hiylasi</b> 💡",
+  "voice": "Demak, bu sizning aybingiz emas — miyaning hiylasi!"
+ },
+ {
+  "img": "05",
+  "cap": "Doim <b>unutadigan</b> do'stingizga yuboring 😂",
+  "voice": "Doim nimanidir unutadigan do'stingizga yuboring!"
+ },
+ {
+  "img": "03",
+  "cap": "Bugun 19:00 da: ko'zingizdagi <b>ko'r nuqta</b> 👁️",
+  "voice": "Bugun kechqurun soat yettida: ko'zingizdagi ko'r nuqta sirini ochamiz. Obuna bo'ling!"
+ },
+ {
+  "ad": true,
+  "text": "📚 Mustaqil ish yoki <b>slayd</b> kerakmi?",
+  "voice": "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botga yozing!"
+ }
+]
