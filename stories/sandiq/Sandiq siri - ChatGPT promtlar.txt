@@ -1,0 +1,86 @@
+SANDIQ SIRI 🔒 — 6 qismli hikoya uchun ChatGPT rasm promtlari (jami 31 ta rasm)
+==================================================================
+
+QANDAY ISHLATILADI:
+1) ChatGPT'da YANGI chat oching (miya seriyasi chatida emas).
+2) Avval "UMUMIY USLUB" matnini tashlang.
+3) Keyin "Ha, boshla. Har safar bitta rasm chiz. Men 'keyingisi' desam keyingi rasmni chiz." deb yozing
+   va "keyingisi" bilan birma-bir davom eting.
+4) Rasmni SKRINSHOT QILMANG — rasmni bosib, yuklab olish tugmasi bilan saqlang (sifat yuqori bo'ladi).
+5) Har qismning rasmlarini tartib bilan (1-1, 1-2, ...) Claude'ga tashlang.
+   Qahramon o'zgarib qolsa: "Qahramonlar birinchi rasmlardagidek bo'lsin, qayta chiz" deng.
+
+
+------------------------------------------------------------------
+UMUMIY USLUB (birinchi bo'lib shuni tashlang):
+------------------------------------------------------------------
+I will ask you for 31 images for an illustrated story, one by one. Make EVERY image:
+- vertical 9:16 format,
+- warm, painterly digital illustration style, cinematic lighting, cozy evening glow, lanterns, rich colors, emotional faces,
+- setting: an Uzbek village (adobe houses, poplar trees, mountains far away, a carpenter's wooden workshop, a chaikhana with a tapchan),
+- the SAME characters every time:
+  * GRANDSON: young Uzbek man about 20, short black hair, brown hoodie, black-and-white doppi cap;
+  * GRANDFATHER: Uzbek old man about 75, white beard, round glasses, striped blue-green chapan robe, doppi cap;
+  * OLD FRIEND: Uzbek old man about 75, thin, grey moustache, no beard, flat grey cap, long dark coat, wooden walking stick;
+  * THE CHEST: an old carved wooden chest with brass corners and exactly THREE brass padlocks on its front;
+- NO text, NO letters, NO numbers, NO logos in the image.
+Reply "OK" and wait for my first image request.
+
+
+------------------------------------------------------------------
+1-QISM: Uchta qulf
+------------------------------------------------------------------
+Rasm 1-1: Evening. The grandson arrives in the village with a backpack; the grandfather waits for him at the old wooden gate holding a lantern.
+Rasm 1-2: Inside a dim carpenter's workshop full of old tools, the grandfather pulls a dusty cloth off the carved wooden chest; the grandson looks amazed.
+Rasm 1-3: Dramatic close-up of the front of the chest: three old brass padlocks, dust in the lantern light, no keys anywhere.
+Rasm 1-4: The grandfather looks into the distance with sad, thoughtful eyes, remembering something, warm lantern light on his face.
+Rasm 1-5: The grandfather raises one finger with a serious, mysterious face, looking straight at the viewer; the chest is behind him in shadow.
+
+
+------------------------------------------------------------------
+2-QISM: Telefonsiz 7 kun
+------------------------------------------------------------------
+Rasm 2-1: The grandson unwillingly hands his smartphone to the grandfather, who puts it into a small wooden box; funny sad face of the grandson.
+Rasm 2-2: Daytime in the workshop: the grandson planes a wooden board with a hand plane, sweating and tired; the grandfather watches with a small smile.
+Rasm 2-3: Night: the grandson happily carves wood under a hanging lamp, wood shavings around him, he is enjoying the work.
+Rasm 2-4: The grandson opens an old drawer and finds a faded sepia photograph: two young men standing proudly next to the same carved chest with three padlocks.
+Rasm 2-5: Close-up of his hands holding the back of the old photograph with faded, unreadable handwriting, lantern light.
+Rasm 2-6: The grandson looks up from the photo with wide shocked eyes, dramatic light, the chest in the background.
+
+
+------------------------------------------------------------------
+3-QISM: Kutish
+------------------------------------------------------------------
+Rasm 3-1: Morning at a village chaikhana: the grandfather sits on a tapchan with a teapot, looking hopefully at the road and the gate.
+Rasm 3-2: Sunset at the same chaikhana: the grandfather sits alone, head slightly bowed, a cold teapot and an empty piyola beside him; the grandson stands nearby, worried.
+Rasm 3-3: Night: a dark village road between poplar trees; far away the headlights of an old bus are coming.
+Rasm 3-4: The bus has stopped; the silhouette of an old man with a walking stick and a flat cap steps down into the light of the bus door.
+
+
+------------------------------------------------------------------
+4-QISM: Ikkinchi kalit
+------------------------------------------------------------------
+Rasm 4-1: The grandfather and the old friend hug each other tightly, both with tears of joy, under a street lantern at night.
+Rasm 4-2: In the workshop, the old friend takes an old rusty key out of his coat pocket and holds it up in the lantern light.
+Rasm 4-3: Close-up of the chest: two padlocks hang open with keys in them, the third padlock is still closed.
+Rasm 4-4: Both old men turn and smile warmly at the grandson; the grandson points at himself, surprised.
+
+
+------------------------------------------------------------------
+5-QISM: Uchinchi kalit
+------------------------------------------------------------------
+Rasm 5-1: The grandson files a piece of brass at a workbench with a hand file and a vise, concentrated, sparks of light on metal.
+Rasm 5-2: Close-up of a small broken brass key in his palm; his face disappointed.
+Rasm 5-3: Late night: the grandson still working by a lamp; behind him the two old men are asleep sitting on a bench.
+Rasm 5-4: Dawn light through the window: the grandson carefully puts a new shiny key into the third padlock; the two old men watch, holding their breath.
+Rasm 5-5: The lid of the chest slowly opens and warm golden light glows from inside onto the three amazed faces (contents not visible).
+
+
+------------------------------------------------------------------
+6-QISM (OXIRGI): Xazina
+------------------------------------------------------------------
+Rasm 6-1: View into the open chest: old carpenter tools, a bundle of yellowed letters tied with string, and one leather notebook, in warm light.
+Rasm 6-2: The two old men sit together reading the old letters and laughing like young boys.
+Rasm 6-3: The grandson reads the leather notebook, deeply touched, soft light on his face.
+Rasm 6-4: The grandson puts his smartphone down on the workbench and picks up his grandfather's old wooden plane with a proud smile.
+Rasm 6-5: Evening: three generations — the grandson, the grandfather and the old friend — sit at a dastarkhan with tea and bread, laughing together.
