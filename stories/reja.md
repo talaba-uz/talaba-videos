@@ -11,5 +11,5 @@ Tavsif davomi: "📩 Do'stingizga yuboring — u ham sinab ko'rsin 😂" / "Sizd
 
 ## 2026-12-22 dan: "SANDIQ SIRI 🔒" davomli hikoya (stories/sandiq/ssenariy.md)
 - Har kuni 13:30 va 19:00 da navbatdagi qism, faqat ketma-ket. Videolarni jonli sessiya egasining ChatGPT rasmlaridan yasaydi va ssenariy.md holat jadvalida "tayyor" deb belgilaydi.
-- Navbatdagi qism tayyor bo'lmasa: shu slotda "Miya sizni aldaydi" mavzularidan (stories/miya/seriya.md, 3-6 fakt: fantom titrash, soat effekti, Baader-Meinhof, burun) navbatdagisini YAKKA video qilib chiqar ("N-QISM" yozuvisiz, ilmoqsiz; d1221_1900_kornuqta.json namunasida, animatsiya), yoki hikoyani kutganlar uchun hech narsa chiqarma? — YO'Q: slot bo'sh qolmasin, yakka miya videosi chiqsin.
+- Navbatdagi qism tayyor bo'lmasa: shu slotda "Miya sizni aldaydi" mavzularidan (stories/miya/seriya.md, 3-6 fakt: fantom titrash, soat effekti, Baader-Meinhof, burun) navbatdagisini YAKKA video qilib chiqar ("N-QISM" yozuvisiz, ilmoqsiz; d1221_1900_kornuqta.json namunasida, animatsiya). Slot bo'sh qolmasin.
 - Hikoya boshlangach, miya yakka videolari faqat zaxira.
