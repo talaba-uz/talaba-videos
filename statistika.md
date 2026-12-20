@@ -8,12 +8,16 @@ Asosiy o'lchov: ulashishlar, profilga kirishlar, havola bosishlar, yangi obunach
 | 2026-12-19 17:47 | 12-19 13:21 | video3_trend — Yangi yilga 13 kun | trend | — | 932 | 816 | 7 | 1 | 0 | 8.3 | 52.8 | ~210 | 0.11 | n/a | n/a |
 | 2026-12-19 17:47 | 12-19 11:18 | video2_kulgili — Kanikul: Reja vs Haqiqat | kulgili | "yangi hayot" boshlaydigan do'st | 209 | 194 | 1 | 1 | 0 | 7.9 | 57.7 | ~32 | 0.48 | n/a | n/a |
 | 2026-12-19 17:47 | 12-19 11:03 | 3 fakt (banan, Eyfel, Venera) | fakt | — | 125 | 110 | 0 | 0 | 0 | 8.0 | 53.8 | ~19 | 0.00 | n/a | n/a |
+| 2026-12-20 08:50 | 12-19 13:21 | video3_trend — Yangi yilga 13 kun | trend | — | 1125 | 988 | 13 | 1 | 1 | 8.4 | 52.1 | ~58 | 0.09 | n/a | n/a |
+| 2026-12-20 08:50 | 12-19 11:18 | video2_kulgili — Kanikul: Reja vs Haqiqat | kulgili | "yangi hayot" boshlaydigan do'st | 227 | 210 | 2 | 1 | 0 | 7.7 | 59.7 | ~11 | 0.44 | n/a | n/a |
+| 2026-12-20 08:50 | 12-19 11:03 | 3 fakt (banan, Eyfel, Venera) | fakt | — | 129 | 115 | 1 | 0 | 0 | 8.1 | 52.1 | ~6 | 0.00 | n/a | n/a |
 
 ## Sahifa (kunlik)
 | Sana | Profil ko'rishlar | Havola bosishlar | Obunachilar |
 |---|---|---|---|
 | 2026-12-13…18 | n/a | 0 | n/a |
 | 2026-12-19 (17:47 holatiga) | n/a | 0 | 0 (API qiymati, shubhali) |
+| 2026-12-19 (yakuniy) | n/a | 0 | 0 (API; reach 1064, views 1200, shares 1) |
 
 Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'dan bo'sh (null) keldi; Windsor kesh ~5 soat eski (plan yangilashni qo'llamaydi).
 
@@ -22,3 +26,10 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Havola bosishlar hali 0 → tavsifda bio havolaga aniqroq ishora ("👆 Profildagi havola — bot") sinab ko'rilsin.
 - Kunlik tajriba (2026-12-20 uchun): FAKT videoda tavsifning 1-qatori "📩 Buni o'sha do'stingizga yuboring!" + hook 1-soniyada; natijani share % bo'yicha 12-19 bilan solishtirish.
 - 2026-12-19 (sahifa egasi qarori): "Yangi yilga 13 kun" formati eng yaxshi ishladi → endi har uchala video ham hozirgi voqea/sanaga bog'liq faktli bo'ladi (9:00 va 13:00 da do'stga ulash chaqiruvi bilan). Kuzatish: bu format ko'rish beradi, ammo ulashish ulushi past (0.11%) — hook va chaqiruv orqali ulashishni oshirish kerak.
+
+## Kunlik xulosa — 2026-12-19 (yozildi 2026-12-20 08:50)
+- Joylangan: 3 video (fakt, kulgili, trend). Jami: views 1481, ulashish 2, saqlash 1, izoh 2, havola bosish 0, yangi obunachi 0 (API), profilga kirish — API bermaydi (reels uchun qo'llanmaydi).
+- Eng foydali: ULASHISH ulushi bo'yicha — kulgili "do'stingizni belgilang" (0.44%); ko'rish va izoh bo'yicha — trend "Yangi yilga 13 kun" (1125 views, 13 like, 2 izoh). Musiqa hammasida lofi edi.
+- Skip 52-60%, o'rtacha tomosha ~8 s → birinchi soniyada ekranda hook + do'stga yuborish chaqiruvi.
+- Izohlar: 1 ta do'st belgilagan (javob berildi), 1 ta "💩" (_turduev_12) — salbiy/masxara, javob berilmadi. Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
+- Bugun (12-20) tajriba: 9:00 FAKT videoda hook 1-soniyada ekranda ("Buni do'stingiz bilmasa kerak — yuborib tekshiring 🤔"), MUSIC=yangiyil (birinchi marta), oxirida aniq do'st tipi ("Qishni yomon ko'radigan do'stingiz"). Solishtirish: share % va skip % 12-19 fakt videosi (0%, 52%) bilan.
