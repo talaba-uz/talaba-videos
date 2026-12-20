@@ -9,3 +9,7 @@ stories/*/*_story/
 *_base.mp4
 *_base_work/
 *_frames/
+stories/*/*/base.mp4
+stories/*/*/base_work/
+stories/*/*_story/
+stories/*/*/base_*

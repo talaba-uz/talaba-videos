@@ -12,7 +12,7 @@ Label birinchi sahnada: "🧠 N-QISM / 6". Ovoz: faqat VOICE=ASOSIY. Fon: BG=bin
 ## Holat (joylangach "joylandi <sana vaqt> reel <id>" deb yoz)
 | Qism | Mavzu | Fayl | Holat |
 |---|---|---|---|
-| 1 | Eshik effekti: xonaga kirib nega kelganini unutish | s_miya_1.mp4 | tayyor (animatsiya) |
+| 1 | Eshik effekti: xonaga kirib nega kelganini unutish | stories/miya/qism1.mp4 | tayyor (rasmli, egasi tasdiqlashi kutilmoqda; zaxira: s_miya_1.mp4) |
 | 2 | Ko'r nuqta | — | yasash kerak |
 | 3 | Fantom titrash | — | yasash kerak |
 | 4 | Soat effekti (xronostazis) | — | yasash kerak |
