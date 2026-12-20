@@ -1,0 +1,82 @@
+MIYA SIZNI ALDAYDI 🧠 — 6 qismli seriya uchun ChatGPT rasm promtlari
+==================================================================
+
+QANDAY ISHLATILADI:
+1) ChatGPT'da YANGI chat oching.
+2) Avval pastdagi "UMUMIY USLUB" matnini tashlang (bir marta).
+3) Keyin har bir rasm qatorini ALOHIDA-ALOHIDA tashlang ("Rasm 1-1: ..." dan boshlab).
+   Har biridan keyin rasmni yuklab oling.
+4) Bir qismning hamma rasmlari tayyor bo'lgach, ularni TARTIB BILAN (1-1, 1-2, ...) Claude'ga tashlang.
+   Rasmlar 9:16 (tik) bo'lishi kerak. Rasm ichida yozuv bo'lmasin — yozuvni Claude qo'shadi.
+
+
+------------------------------------------------------------------
+UMUMIY USLUB (birinchi bo'lib shuni tashlang):
+------------------------------------------------------------------
+I will ask you for a series of images one by one. Make EVERY image:
+- vertical 9:16 format,
+- warm, painterly digital illustration style, cinematic lighting, cozy evening glow, lanterns, rich colors,
+- Central Asian (Uzbek) setting: homes with carved wooden doors, colorful rugs, dastarkhan tables, teapots, Tashkent streets,
+- the SAME main character in all images: a friendly young Uzbek man, about 20 years old, short black hair, brown hoodie, a traditional black-and-white doppi cap,
+- NO text, NO letters, NO logos in the image.
+Reply "OK" and wait for my first image request.
+
+
+------------------------------------------------------------------
+1-QISM: Xonaga kirib nega kelganingizni unutasizmi? (eshik effekti)
+------------------------------------------------------------------
+Rasm 1-1: He stands in the doorway of a cozy Uzbek kitchen at evening, looking confused and scratching his head, holding nothing in his hands.
+Rasm 1-2: He walks through a carved wooden Uzbek door; behind him small glowing sparks of a thought fade away into the air.
+Rasm 1-3: A glowing human brain drawn like a tiny cinema theater, with film frames switching from one room scene to another.
+Rasm 1-4: He steps back into the previous room and a warm glowing lightbulb appears above his head — he suddenly remembered.
+Rasm 1-5: Two of his friends sitting at a dastarkhan with tea, laughing kindly at him while he facepalms.
+
+
+------------------------------------------------------------------
+2-QISM: Ko'zingizda ko'r nuqta bor — miya uni yashiradi
+------------------------------------------------------------------
+Rasm 2-1: Extreme close-up of his brown eye, with a mysterious small glowing dark spot reflected inside the eye, dramatic light.
+Rasm 2-2: A beautiful stylized cross-section of a human eye like a glowing map, one small spot where the nerve leaves the eye shown as an empty dark hole.
+Rasm 2-3: A glowing brain as a painter with a brush, painting over a small empty hole in a picture of a landscape so it looks complete.
+Rasm 2-4: He sits at a table covering one eye with his hand, staring at a white card with a small black dot and a small cross, surprised face.
+Rasm 2-5: He and a friend both covering one eye and laughing in amazement, warm room light.
+
+
+------------------------------------------------------------------
+3-QISM: Telefon titramasa ham "titradi" deb sezasizmi?
+------------------------------------------------------------------
+Rasm 3-1: He sits on a bench in a Tashkent park in the evening, suddenly touching his hoodie pocket as if his phone vibrated, alert face.
+Rasm 3-2: He looks at his phone screen — the screen shows nothing new (blank glowing screen, no text), puzzled face.
+Rasm 3-3: A glowing brain wearing headphones, listening very carefully, with small vibration waves around it — like an over-alert guard.
+Rasm 3-4: A family at a dastarkhan, everyone touching their pockets and checking phones at the same time, funny moment.
+Rasm 3-5: He puts the phone face-down on the table and smiles calmly, sipping tea from a piyola.
+
+
+------------------------------------------------------------------
+4-QISM: Soatga qaraganingizda birinchi soniya cho'zilib ketadi
+------------------------------------------------------------------
+Rasm 4-1: He glances quickly at a big old wall clock in an Uzbek home; the second hand looks frozen in the air.
+Rasm 4-2: Close-up of the clock with the second hand glowing and surrounded by slow-motion light trails, magical atmosphere.
+Rasm 4-3: A glowing brain filling a gap in a film strip with an extra frame, like editing a movie.
+Rasm 4-4: He sits in a lecture hall during an exam, staring at the wall clock that seems to stand still, nervous funny face.
+Rasm 4-5: He laughs with friends in a chaikhana, pointing at the clock on the wall.
+
+
+------------------------------------------------------------------
+5-QISM: Bir narsani bilib olsangiz — uni hamma joyda ko'rasiz
+------------------------------------------------------------------
+Rasm 5-1: He proudly stands next to his new white car (generic model, no logo) in front of a Tashkent apartment building, evening light.
+Rasm 5-2: He drives through a Tashkent street and sees many identical white cars all around him, surprised face.
+Rasm 5-3: A glowing brain holding a big magnifying glass, searching and highlighting one shape among many.
+Rasm 5-4: He learns a new word from a book in a cozy room, then sees the same book cover style everywhere on shelves, funny surprise.
+Rasm 5-5: Friends in a car laughing as he points out the window at yet another white car.
+
+
+------------------------------------------------------------------
+6-QISM (OXIRGI): Siz doim burningizni ko'rasiz — lekin miya uni o'chiradi
+------------------------------------------------------------------
+Rasm 6-1: Close-up portrait of him looking cross-eyed at the tip of his own nose, funny face, warm light.
+Rasm 6-2: A view from his eyes: the blurry side of his nose visible at the edge of the view of a cozy room.
+Rasm 6-3: A glowing brain holding an eraser, gently erasing a nose-shaped blur from a picture.
+Rasm 6-4: He and several friends at a dastarkhan all looking cross-eyed at their noses, laughing.
+Rasm 6-5: He stands on a rooftop over Tashkent at night with stars, smiling, waving goodbye — end of the series.
