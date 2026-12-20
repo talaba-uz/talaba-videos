@@ -1,0 +1,43 @@
+[
+ {
+  "emoji": "🚪",
+  "label": "🧠 1-QISM / 6",
+  "text": "Xonaga kirib <b>unutasizmi?</b> 🤯",
+  "voice": "Xonaga kirdingiz-u, nega kelganingizni unutdingizmi?"
+ },
+ {
+  "emoji": "🧠",
+  "label": "AYB SIZDA EMAS",
+  "text": "Aybdor — <b>eshik!</b> 🚪",
+  "voice": "Ayb sizda emas. Aybdor — eshik!"
+ },
+ {
+  "emoji": "🔬",
+  "label": "OLIMLAR ISBOTLAGAN",
+  "text": "Eshikdan o'tsangiz — <b>ko'proq unutasiz</b>",
+  "voice": "Notr-Dam universiteti olimlari isbotlagan: eshikdan o'tsangiz, ko'proq unutasiz."
+ },
+ {
+  "emoji": "🎬",
+  "label": "NEGA?",
+  "text": "Miya eshikni <b>yangi sahna</b> deb biladi",
+  "voice": "Miya eshikni yangi sahna deb biladi va eski fikrni chetga suradi."
+ },
+ {
+  "emoji": "📩",
+  "label": "YUBORING",
+  "text": "Doim <b>unutadigan</b> do'stingizga yuboring 😂",
+  "voice": "Doim nimanidir unutadigan do'stingizga yuboring!"
+ },
+ {
+  "emoji": "👁️",
+  "label": "2-QISMDA",
+  "text": "Ko'zingizda <b>ko'r nuqta</b> bor — miya uni yashiradi!",
+  "voice": "Ikkinchi qismda: ko'zingizdagi ko'r nuqta sirini ochamiz. Obuna bo'ling!"
+ },
+ {
+  "ad": true,
+  "text": "📚 Mustaqil ish yoki <b>slayd</b> kerakmi?",
+  "voice": "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botga yozing!"
+ }
+]
