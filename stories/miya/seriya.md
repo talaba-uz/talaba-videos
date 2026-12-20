@@ -35,4 +35,4 @@ Sizda ham shunday bo'ladimi? Izohda yozing 👇
 
 📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a
 
-#miya #psixologia #faktlar #bilasizmi #qiziqarlifaktlar #oʻzbekiston #uzbekistan #reels #seriya
+#miya #psixologiya #faktlar #bilasizmi #qiziqarlifaktlar #oʻzbekiston #uzbekistan #reels #seriya
