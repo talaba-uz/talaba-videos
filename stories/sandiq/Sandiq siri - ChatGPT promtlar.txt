@@ -1,4 +1,4 @@
-SANDIQ SIRI 🔒 — 6 qismli hikoya uchun ChatGPT rasm promtlari (jami 31 ta rasm)
+SANDIQ SIRI 🔒 — 6 qismli hikoya uchun ChatGPT rasm promtlari (jami 29 ta rasm)
 ==================================================================
 
 QANDAY ISHLATILADI:
@@ -14,7 +14,7 @@ QANDAY ISHLATILADI:
 ------------------------------------------------------------------
 UMUMIY USLUB (birinchi bo'lib shuni tashlang):
 ------------------------------------------------------------------
-I will ask you for 31 images for an illustrated story, one by one. Make EVERY image:
+I will ask you for 29 images for an illustrated story, one by one. Make EVERY image:
 - vertical 9:16 format,
 - warm, painterly digital illustration style, cinematic lighting, cozy evening glow, lanterns, rich colors, emotional faces,
 - setting: an Uzbek village (adobe houses, poplar trees, mountains far away, a carpenter's wooden workshop, a chaikhana with a tapchan),
