@@ -45,3 +45,17 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Windsor kesh ~4 soat eski: 12-20 dagi videolar (9:00 qor, 12:32 Termiz) hali ma'lumotda yo'q; 12-19 ko'rsatkichlari o'zgarmagan (trend 1125, kulgili 227, fakt 129).
 - Izohlar: yangi yo'q (2 ta eskisi avval ko'rilgan). Direct: 30 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
 - 13:00 tajriba: birinchi "Qaysi biri yolg'on?" o'yini (45 s, MUSIC=quiz, thumb_offset=1000 — muqovada "Qaysi biri YOLG'ON?" ko'rinsin), tavsif 10 hashtag. Kuzatish: izohlar soni (javob yozish) va share % — fakt videolari (0-0.1%) bilan solishtirish.
+
+## Tezkor — 2026-12-20 14:50 (15:00 fakt oldidan; Windsor kesh, yangilash rejada yo'q)
+| Video | Tur | Musiqa | Do'st tipi | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-19 trend "Yangi yilga 13 kun" | trend | lofi | — | 1135 | 995 | 13 | 3 | 1 | 8.5 | 52 | 3 |
+| 12-19 kulgili Reja vs Haqiqat | kulgili | lofi | yangi hayot boshlovchi | 229 | 213 | 2 | 1 | 0 | 7.7 | 60 | 0 |
+| 12-19 fakt (banan/Eyfel) | fakt | lofi | — | 129 | 115 | 1 | 0 | 0 | 8.1 | 52 | 0 |
+| 12-20 09:00 qor | fakt | yangiyil | qishni yomon ko'radigan | 114 | 105 | 0 | 0 | 0 | 5.8 | 57 | 0 |
+| 12-20 12:32 Termiz konsert | e'lon | yangiyil | termizlik | 84 | 56 | 0 | 0 | 0 | 5.8 | 57 | 0 |
+| 12-20 13:00 Qaysi biri yolg'on | o'yin a) | quiz | hamma narsani biladigan | 113 | 91 | 0 | 0 | 0 | 4.5 | 72 | 0 |
+| 12-20 13:58 xizmat reklamasi | reklama | lofi | mustaqil ish yozayotgan | 63 | 1 | 0 | 0 | 0 | 2.2 | 76 | 0 |
+- Profilga kirish / obuna (media darajasida) — API null. Izohlar: yangi yo'q. Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+- Kuzatish: 45 s o'yin skip 72% (fakt 57%) → keyingi o'yin 30 s atrofida, 2 ta savol. Reklama videosi skip 76% — kutilgan.
+- 15:00 tajriba: "kulgili/g'alati odat" ohangi + hook savol shaklida ("Chamadon bilan ko'cha aylanishadi?! 😂"), muqova thumb_offset=1000; strategiyadagi "dunyo xalqlari Yangi yil odatlari" yo'nalishi. Manbalar: theculturetrip.com (Kolumbiya chamadon), gulfnews.com (Filippin sakrash, dog'li kiyim).
