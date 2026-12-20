@@ -15,7 +15,8 @@ VOICE=madina SEED=3 python3 tools/make_video.py scenes/v1.json chiqish.mp4   # V
 - Ovozlar: Madina/Sardor to'xtatilgan (2026-12-20). VOICE=madina/sardor, A/B/C/D ISHLATILMASIN.
 
 ## Ovoz (2026-12-20 dan) — FAQAT VOICE=ASOSIY
-Sahifa egasining o'z ovozi (roziligi bilan, 2026-12-20). Har doim faqat shu ovoz ishlatiladi; namunani qayta so'rash shart emas.
+Sahifa egasining o'z ovozi (roziligi bilan, 2026-12-20), o' va g' tuzatishlari bilan — egasi eshitib tasdiqladi.
+BARCHA videolar (9:00, 13:00, 15:00, 18:00, story) faqat shu ovozda. Boshqa ovoz aralashtirilmaydi, ovoz ustida tajriba qilinmaydi — egasi o'zi aytmaguncha. Namunani qayta so'rash shart emas.
 - Namuna shifrlangan holda: tools/voices/asosiy.flac.enc. Kalit claude.ai Project ichidagi `claude/ovoz-kaliti.md` hujjatida.
   make_video.py o'zi ochadi: `VOICE_KEY=<KALIT>` muhit o'zgaruvchisini bering. Qo'lda ochish: `openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:<KALIT> -in tools/voices/asosiy.flac.enc -out /tmp/a.flac && mkdir -p tools/voices/asosiy && ffmpeg -y -v error -i /tmp/a.flac -ar 16000 -ac 1 tools/voices/asosiy/ref.wav`
   Ochilgan wav ni HECH QACHON commit qilma (.gitignore da). Kalitni repoga, tavsifga, hech qayerga yozma.
