@@ -45,6 +45,20 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - **Mavzu**: faqat "Yangi yil" va "talaba" bo'lib qolmaslik. ARALASHTIR, HAMMAGA qiziq mavzular: inson tanasi/miya, psixologiya faktlari, pul va boylik, hayvonlar, kosmos, rekordlar, "1% odam topadi" mantiqiy savollar/topishmoqlar, "agar ... bo'lsa nima bo'ladi", O'zbekiston haqida hayratlanarli faktlar, kundalik hayotdagi sirlar. Kuniga ko'pi bilan 1 ta video Yangi yil mavzusida. Faqat tekshirilgan faktlar.
 - Hook: birinchi soniyada shok/savol ("Buni 99% odam bilmaydi", "Telefoningiz sizni ...?"), 20-25 s.
 
+## TAYYOR VIDEO NAVBATI (avtomatik vazifa shu yerga qaraydi)
+- joylanadi: 2026-12-21 13:20 — d1221_1320_non_tandir.mp4 (hikoya "Non va tandir", sahifa egasi rasmlari, ASOSIY ovoz, hikoya musiqasi, 86 s; story uchun 60 s dan uzun — story'ga JOYLAMA, faqat Reels). Yangi video yasama, aynan shuni joyla. thumb_offset=9000.
+  Tavsif:
+  📩 Buni do'stingizga yuboring — u qaysi o'g'il ekan? 😄
+  Siz qaysi o'g'ilsiz: 1 yoki 2? Izohda yozing 👇
+  🔔 Obuna bo'ling — har kuni yangi hikoya va faktlar
+
+  🍞 "Non bersang — bir kun to'yadi. Hunar bersang — bir umr."
+
+  📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot
+  🎁 Birinchi buyurtmaga sovg'a
+
+  #hikoya #ibratlihikoya #hayotiyhikoya #motivatsiya #hunar #non #oʻzbekiston #uzbekistan #reels
+
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
 
 ## Animatsiyali video (2026-12-20, tools/anim.py) — sahifa egasi: "boshqacha, hayron qoldiradigan video"
@@ -71,3 +85,8 @@ Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (
 - [ ] Maktablarda qishki ta'til: 28-dekabr – 10-yanvar (14 kun), 11-yanvardan 3-chorak (anhor.uz; VM 140-qaror, 26-band). "Ukangiz/singlingizga yuboring".
 - [ ] OTMlarda qishki yakuniy imtihonlar 2027-yil 20-yanvardan keyin (talimxabarlari.uz/85534) → "Sessiyaga N kun" seriyasi Yangi yildan keyin; mustaqil ish/referat xizmatiga tabiiy ko'prik.
 - [x] Termiz «San'at saroyi» Yangi yil konsertlari 23–31-dekabr (egasi bergan, Surxondaryo.uz) — 2026-12-20 12:30 joylandi.
+
+## Hikoya videolari (tools/story.py)
+1) Rasmlar (ChatGPT, 9:16) → stories/<nom>/img/01.png ... ; ssenariy stories/<nom>/story.json ({"img","cap","chart","voice"} + oxirida ad).
+2) Ovoz+musiqa: story.json dan emoji/label/text qo'shilgan nusxa → `BG=tun MUSIC=hikoya VOICE=ASOSIY VOICE_KEY=.. SEED=.. python3 tools/make_video.py stories/<nom>/story_mv.json stories/<nom>/base.mp4`
+3) `python3 tools/story.py stories/<nom>/story.json stories/<nom>/img stories/<nom>/base.mp4 <chiqish>.mp4` (~3.5 daqiqa)

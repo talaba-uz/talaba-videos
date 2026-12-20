@@ -12,7 +12,7 @@ dur = lambda f: float(subprocess.check_output(["ffprobe","-v","error","-show_ent
 FONT = "file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 CHART = """<div class="ch"><div class="ct">Bir yildan keyin</div>
 <div class="r"><span>1-o'g'il</span><i style="width:6%;background:#ef4444"></i><em>0 hunar</em></div>
-<div class="r"><span>2-o'g'il</span><i style="width:78%;background:#22c55e"></i><em>3 tandir</em></div></div>"""
+<div class="r"><span>2-o'g'il</span><i style="width:55%;background:#22c55e"></i><em>3 tandir</em></div></div>"""
 def overlay(s, path):
     body = ""
     if s.get("cap"): body += f'<div class="cap">{s["cap"]}</div>'
@@ -26,7 +26,7 @@ html,body{{margin:0;background:transparent}}
 .ch{{position:absolute;left:80px;right:80px;top:250px;background:#0b1020e0;border-radius:30px;padding:30px 36px;text-align:left;border:3px solid #ffffff30}}
 .ct{{font-weight:900;font-size:46px;margin-bottom:20px}}
 .r{{display:flex;align-items:center;gap:18px;font-weight:800;font-size:40px;margin:14px 0}}
-.r span{{width:170px}} .r i{{height:30px;border-radius:15px;display:block}} .r em{{font-style:normal;color:#facc15}}
+.r span{{width:170px}} .r i{{height:30px;border-radius:15px;display:block}} .r em{{font-style:normal;color:#facc15;white-space:nowrap}}
 .h{{position:absolute;bottom:395px;left:0;right:0;font-weight:800;font-size:36px;color:#ffffffcc;text-shadow:0 2px 8px #000}}
 .bn{{position:absolute;bottom:290px;left:90px;right:90px;background:#facc15;color:#1a0510;font-weight:900;font-size:40px;padding:16px 20px;border-radius:22px;white-space:nowrap}}
 .fl{{position:absolute;top:100px;left:0;right:0}}
