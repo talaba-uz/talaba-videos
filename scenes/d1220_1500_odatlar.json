@@ -1,0 +1,37 @@
+[
+ {
+  "emoji": "🧳",
+  "label": "YANGI YILGA 12 KUN",
+  "text": "Chamadon bilan <b>ko'cha aylanishadi?!</b> 😂",
+  "voice": "Yangi yilda chamadon bilan ko'cha aylanishadi! Do'stingiz buni bilmasa kerak."
+ },
+ {
+  "emoji": "🇨🇴",
+  "label": "KOLUMBIYA",
+  "text": "Yarim tunda <b>bo'sh chamadon</b> bilan mahallani aylanishadi ✈️",
+  "voice": "Kolumbiyada yarim tunda bo'sh chamadon bilan mahallani aylanishadi. Yil sayohatga to'la bo'lsin deb."
+ },
+ {
+  "emoji": "🦘",
+  "label": "FILIPPIN",
+  "text": "Bolalar soat 12 da <b>baland sakrashadi</b> — bo'yim o'ssin deb!",
+  "voice": "Filippinda bolalar soat o'n ikkida baland sakrashadi. Bo'yi o'ssin deb!"
+ },
+ {
+  "emoji": "🔵",
+  "label": "FILIPPIN",
+  "text": "<b>Dog'li kiyim</b> kiyishadi — dog'lar tanga va boylik ramzi 💰",
+  "voice": "Yana dog'li kiyim kiyishadi. Dog'lar tanga va boylik ramzi."
+ },
+ {
+  "emoji": "📩",
+  "label": "YUBORING",
+  "text": "Sayohatni orzu qiladigan <b>do'stingizga</b> yuboring 👇",
+  "voice": "Sayohatni orzu qiladigan do'stingizga yuboring va obuna bo'ling!"
+ },
+ {
+  "ad": true,
+  "text": "📚 Mustaqil ish yoki <b>slayd</b> kerakmi?",
+  "voice": "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botimizga yozing, birinchi buyurtmaga sovg'a!"
+ }
+]
