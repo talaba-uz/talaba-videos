@@ -3,3 +3,6 @@ tools/voices/asosiy/*.wav
 __pycache__/
 d*_base.mp4
 *_frames/
+stories/*/base*
+stories/*/*_work/
+stories/*/*_story/

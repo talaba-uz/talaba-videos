@@ -1,5 +1,5 @@
 """Fon musiqa (o'zimiz sintez qilamiz). Usage: python3 music.py seconds out.wav [seed] [style]
-style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan) | shchedryk (Carol of the Bells kuyi, 1916, ommaviy mulk) | pop (o'zimiz yozgan quvnoq ritm)"""
+style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan) | shchedryk (Carol of the Bells kuyi, 1916, ommaviy mulk) | pop (o'zimiz yozgan quvnoq ritm) | hikoya (tinch sharqona, dutorga o'xshash — hikoya videolari)"""
 import sys, numpy as np, wave
 sec = float(sys.argv[1]); out = sys.argv[2]; seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 style = sys.argv[4] if len(sys.argv) > 4 else "lofi"
@@ -106,6 +106,35 @@ elif style == "pop":
             if jl > 0:
                 pt2 = np.arange(jl) / sr
                 out_sig[j0:j0+jl] += 0.35 * np.sign(np.sin(2*np.pi*f(r + (12 if h else 0))*pt2)) * np.exp(-pt2/0.12) * 0.5
+elif style == "hikoya":
+    # Tinch sharqona hikoya musiqasi (o'zimiz sintez qilamiz): D hijoz lad, dutorga o'xshash chertma (Karplus-Strong), burdon (D+A), yumshoq doira.
+    out_sig[:] = 0
+    def pluck(s0, fr, amp, L=1.6):
+        Ln = min(int(L*sr), n - s0)
+        if Ln <= 0: return
+        N = max(2, int(sr/fr)); buf = rng.uniform(-1, 1, N); y = np.zeros(Ln)
+        for i in range(Ln):
+            y[i] = buf[i % N]; buf[i % N] = 0.5*(buf[i % N] + buf[(i+1) % N]) * 0.996
+        out_sig[s0:s0+Ln] += amp * y
+    scale = [62, 63, 66, 67, 69, 70, 72, 74]          # D Eb F# G A Bb C D (hijoz)
+    phr = [[0,2,3,4,3,2,1,0],[4,5,4,3,2,3,2,1],[0,1,2,4,5,7,5,4],[3,2,1,2,1,0,0,0]]
+    beat = 0.62 - 0.02*(seed % 3)
+    # burdon
+    dr = 0.10*(np.sin(2*np.pi*f(50)*t) + 0.6*np.sin(2*np.pi*f(57)*t) + 0.3*np.sin(2*np.pi*f(62)*t))
+    out_sig += dr * (0.8 + 0.2*np.sin(2*np.pi*0.1*t))
+    k = 0; tpos = 0.6
+    while tpos < sec:
+        ph = phr[(k // 8) % 4]; m = scale[ph[k % 8]] - 12
+        pluck(int(tpos*sr), f(m), 0.55)
+        if k % 2 == 0: pluck(int((tpos + beat/2)*sr), f(m), 0.2, 0.6)   # dutorcha takror
+        if k % 4 == 0:   # doira: dum
+            s0 = int(tpos*sr); Ln = min(int(0.3*sr), n - s0)
+            if Ln > 0:
+                pt = np.arange(Ln)/sr; out_sig[s0:s0+Ln] += 0.35*np.sin(2*np.pi*(70+40*np.exp(-pt/0.04))*pt)*np.exp(-pt/0.15)
+        if k % 4 == 2:   # tak
+            s0 = int(tpos*sr); Ln = min(int(0.08*sr), n - s0)
+            if Ln > 0: out_sig[s0:s0+Ln] += 0.12*rng.standard_normal(Ln)*np.exp(-np.arange(Ln)/sr/0.02)
+        tpos += beat; k += 1
 out_sig *= 0.6 + 0.4 * np.minimum(1, t / 1.5) * np.minimum(1, (sec - t) / 1.5).clip(0)
 out_sig = out_sig / np.max(np.abs(out_sig)) * 0.8
 st = np.stack([out_sig, np.roll(out_sig, 300)], 1)
