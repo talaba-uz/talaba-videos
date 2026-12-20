@@ -21,7 +21,10 @@ html,body{{margin:0}}
 .l{{background:#facc15;color:#0f1e4a;font-weight:900;font-size:64px;padding:14px 44px;border-radius:24px;margin:50px 0 50px;letter-spacing:3px}}
 .t{{font-weight:900;font-size:92px;line-height:1.18}}
 .t b{{color:#facc15}}
-.h{{position:absolute;bottom:150px;left:0;right:0;font-weight:800;font-size:44px;color:#ffffffaa}}
+.h{{position:absolute;bottom:395px;left:0;right:0;font-weight:800;font-size:40px;color:#ffffffaa}}
+.bn{{position:absolute;bottom:290px;left:90px;right:90px;background:#facc15;color:#0f1e4a;font-weight:900;font-size:40px;padding:16px 20px;border-radius:22px;white-space:nowrap}}
+.fl{{position:absolute;top:110px;left:0;right:0;text-align:center}}
+.fl span{{background:#ffffff22;border:3px solid #ffffff66;color:#fff;font-weight:800;font-size:40px;padding:12px 34px;border-radius:40px}}
 .logo{{width:420px;border-radius:50%}}
 """
 
@@ -30,6 +33,8 @@ def page(s):
         body = f'<img class="logo" src="{LOGO}"><div class="t" style="margin-top:70px">{s["text"]}</div><div class="l" style="font-size:60px;white-space:nowrap">👉 Profilga kiring 🎁</div>'
     else:
         body = f'<div class="e">{s["emoji"]}</div><div class="l">{html.escape(s["label"])}</div><div class="t">{s["text"]}</div><div class="h">{os.environ.get("HANDLE","@talaba__uz")}</div>'
+        if os.environ.get("BANNER","1")=="1":   # har sahnada: xizmat banneri + obuna chaqiruvi (2026-12-20)
+            body += '<div class="fl"><span>🔔 Obuna bo\'ling — har kuni yangi</span></div><div class="bn">📚 Mustaqil ish, slayd 👉 profilda</div>'
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="c" style="position:relative">{body}</div></body></html>'
 
 def dur(f):

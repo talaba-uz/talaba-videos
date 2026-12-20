@@ -31,6 +31,14 @@ BARCHA videolar (9:00, 13:00, 15:00, 18:00, story) faqat shu ovozda. Boshqa ovoz
 - Agar ochish/VC ishlamasa: video baribir VOICE=C bilan chiqsin va ertalabki hisobotda aytilsin.
 - Shaxs oshkor qilinmaydi: egasining ismi repo, video, tavsif, javoblarda yozilmaydi.
 
+## Video tuzilishi (MAJBURIY, 2026-12-20 dan — egasi: "video na reklamaga, na obunaga undayapti")
+Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shuning uchun:
+- Har bir sahnada avtomatik: tepada "🔔 Obuna bo'ling — har kuni yangi", pastda sariq banner "📚 Mustaqil ish, slayd 👉 profilda" (make_video.py, BANNER=1 standart; o'chirma).
+- Jami 20-25 s: hook (≤6 so'z, 1-soniyada qiziqtiradi) → 3 ta qisqa fakt/savol → chaqiruv sahnasi → reklama sahnasi.
+- Chaqiruv sahnasi ovozi ikkalasini aytadi: "Do'stingizga yuboring va obuna bo'ling — ertaga yana bittasi!" (seriyada: "Ertaga — Yangi yilga N-1 kun!").
+- Reklama sahnasi ovozi aniq harakatga chaqirsin: "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botimizga yozing — birinchi buyurtmaga sovg'a!" (narxsiz).
+- Tavsif: 1-qator ulashish chaqiruvi, 2-qator "🔔 Obuna bo'ling — Yangi yilgacha har kuni yangi odat", keyin reklama qatori "📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a".
+
 ## Kontent strategiyasi (2026-12-20 dan, sahifa egasi: "obunachilar o'zi kelsin, hammaga yoqsin")
 Instagram tavsiyalarida asosiy signallar: tomosha vaqti, like va ayniqsa **yuborishlar (DM orqali ulashish)**.
 Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (Adam Mosseri, socialpilot.co orqali).
