@@ -12,17 +12,19 @@ VOICE=madina SEED=3 python3 tools/make_video.py scenes/v1.json chiqish.mp4   # V
 - Fon musiqa: tools/music.py (o'zimiz sintez qilamiz, mualliflik huquqi muammosiz), SEED har videoda boshqa.
   MUSIC=lofi (standart) | yangiyil (Jingle Bells kuyi, qo'ng'iroqchalar — Yangi yil videolari uchun) | quiz (soat chiqillashi — savol-javob o'yinlari uchun). Musiqani ora-sira almashtirib turing.
 - Har kuni 3 xil mavzu: fakt (faqat to'g'ri fakt), kulgili, trend. Oxirida qisqa reklama, narxsiz.
-- Ovozlar: ~~Madina/Sardor~~ — sahifa egasi 2026-12-20 da TO'XTATDI ("bu ovozlarni yoqtirmayman"). VOICE=madina/sardor ISHLATILMASIN.
+- Ovozlar: Madina/Sardor to'xtatilgan (2026-12-20). VOICE=madina/sardor, A/B/C/D ISHLATILMASIN.
 
-## Yangi ovoz (2026-12-20 dan) — VOICE=A|B|C|D
-O'zbekcha talaffuz Microsoft uz-UZ ovozidan olinadi, ovoz tembri esa kNN-VC (tools/vc.py) bilan boshqa, tabiiyroq
-diktor ovoziga almashtiriladi. Namuna ovozlar tools/voices/ da.
-- A — erkak (andrew), B — erkak (brian), C — erkak (ahmet), D — ayol (emma).
-- sahifa egasi tanlaguncha: erkak ovozli videolar VOICE=C, ayol ovozli videolar VOICE=D. Tanlangach shu yer yangilanadi.
-- sahifa egasi o'z ovoz namunasini yuborsa: tools/voices/asosiy/ ga 3-8 daqiqa toza nutq qo'yiladi va VC lug'atiga qo'shiladi.
-- O'rnatish (har yangi muhitda, ~3 daqiqa): `pip install --break-system-packages torch soundfile && pip install --break-system-packages s3prl --no-deps`.
+## Ovoz (2026-12-20 dan) — FAQAT VOICE=ASOSIY
+Sahifa egasining o'z ovozi (roziligi bilan, 2026-12-20). Har doim faqat shu ovoz ishlatiladi; namunani qayta so'rash shart emas.
+- Namuna shifrlangan holda: tools/voices/asosiy.flac.enc. Kalit claude.ai Project ichidagi `claude/ovoz-kaliti.md` hujjatida.
+  make_video.py o'zi ochadi: `VOICE_KEY=<KALIT>` muhit o'zgaruvchisini bering. Qo'lda ochish: `openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:<KALIT> -in tools/voices/asosiy.flac.enc -out /tmp/a.flac && mkdir -p tools/voices/asosiy && ffmpeg -y -v error -i /tmp/a.flac -ar 16000 -ac 1 tools/voices/asosiy/ref.wav`
+  Ochilgan wav ni HECH QACHON commit qilma (.gitignore da). Kalitni repoga, tavsifga, hech qayerga yozma.
+- Talaffuz uz-UZ (Sardor) TTS'dan olinadi, tembr kNN-VC (tools/vc.py) bilan egasining ovoziga almashtiriladi.
+- O'rnatish (~3 daqiqa): `pip install --break-system-packages torch soundfile && pip install --break-system-packages s3prl --no-deps`.
   Og'irliklar (~1.3 GB) birinchi ishga tushishda github.com/bshall/knn-vc releases'dan avtomatik yuklanadi.
-- Misol: `MUSIC=yangiyil VOICE=C SEED=5 python3 tools/make_video.py scenes/x.json x.mp4` (~1-2 daqiqa).
+- Misol: `MUSIC=yangiyil VOICE=ASOSIY SEED=5 python3 tools/make_video.py scenes/x.json x.mp4` (~1-2 daqiqa).
+- Agar ochish/VC ishlamasa: video baribir VOICE=C bilan chiqsin va ertalabki hisobotda aytilsin.
+- Shaxs oshkor qilinmaydi: egasining ismi repo, video, tavsif, javoblarda yozilmaydi.
 
 ## Kontent strategiyasi (2026-12-20 dan, sahifa egasi: "obunachilar o'zi kelsin, hammaga yoqsin")
 Instagram tavsiyalarida asosiy signallar: tomosha vaqti, like va ayniqsa **yuborishlar (DM orqali ulashish)**.
@@ -33,4 +35,4 @@ Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (
 4. **Talabaga foydali** mavzular obunani oshiradi (saqlab qo'yadi, qaytib keladi): miya/xotira/uyqu faktlari (sessiya oldidan), tez o'qish usullari, kanikul g'oyalari. Faqat tekshirilgan faktlar.
 5. **Sanalar**: OTMlarda qishki yakuniy imtihonlar 2027-yil 20-yanvardan keyin (talimxabarlari.uz/85534, Vazirlik). Qishki ta'til 21-dekabrdan boshlanishi xabar qilingan (anhor.uz; kimlar uchunligi va tugash sanasi aniq tekshirilmagan — ishlatishdan oldin tekshir).
 6. **Hashtag**: socialpilot.co (2026-12) maqolasiga ko'ra Instagram hashtaglarni 5 tagacha cheklagan. 12-20 dagi 11 hashtagli post API orqali o'tdi. Cheklov tasdiqlansa, egasidan so'rab 5 ta eng mos hashtagga o'tilsin.
-7. **Sinov g'oyasi**: Trial Reels (faqat obunachi bo'lmaganlarga ko'rsatiladi) bilan 2 xil hook'ni solishtirish — sahifa egasi rozi bo'lsa.
+7. **Sinov g'oyasi**: Trial Reels (faqat obunachi bo'lmaganlarga ko'rsatiladi) bilan 2 xil hook'ni solishtirish — egasi rozi bo'lsa.

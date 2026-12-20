@@ -36,9 +36,16 @@ def dur(f):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).strip())
 
 parts = []
-VOICE=os.environ.get("VOICE","C").upper()
+VOICE=os.environ.get("VOICE","ASOSIY").upper()
+_T=os.path.dirname(os.path.abspath(__file__))
+if VOICE=="ASOSIY" and not os.path.exists(f"{_T}/voices/asosiy/ref.wav"):
+    k=os.environ.get("VOICE_KEY")
+    assert k, "VOICE_KEY (Project: claude/ovoz-kaliti.md) kerak"
+    os.makedirs(f"{_T}/voices/asosiy",exist_ok=True)
+    flac=subprocess.run(["openssl","enc","-d","-aes-256-cbc","-pbkdf2","-pass","pass:"+k,"-in",f"{_T}/voices/asosiy.flac.enc"],capture_output=True,check=True).stdout
+    subprocess.run(["ffmpeg","-y","-v","error","-i","-","-ar","16000","-ac","1",f"{_T}/voices/asosiy/ref.wav"],input=flac,check=True)
 # Yangi ovozlar (2026-12-20): A/B/C/D — o'zbekcha talaffuz Sardor/Madina'dan, ovoz tembri kNN-VC bilan almashtiriladi (tools/vc.py).
-VC = {"A":("sardor","andrew"),"B":("sardor","brian"),"C":("sardor","ahmet"),"D":("madina","emma")}
+VC = {"ASOSIY":("sardor","asosiy"),"A":("sardor","andrew"),"B":("sardor","brian"),"C":("sardor","ahmet"),"D":("madina","emma")}
 base = VC[VOICE][0] if VOICE in VC else VOICE.lower()
 vname,vpitch=("uz-UZ-MadinaNeural","+0Hz") if base=="madina" else ("uz-UZ-SardorNeural","+0Hz" if VOICE in VC else "-2Hz")
 with sync_playwright() as p:
