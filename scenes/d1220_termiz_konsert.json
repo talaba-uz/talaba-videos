@@ -1,0 +1,43 @@
+[
+ {
+  "emoji": "🎤",
+  "label": "TERMIZLIKLAR, DIQQAT!",
+  "text": "23–31-dekabr har kuni <b>Yangi yil konserti</b> 🎄",
+  "voice": "Termizliklar, diqqat! Yigirma uchinchi dekabrdan o'ttiz birinchigacha har kuni Yangi yil konserti!"
+ },
+ {
+  "emoji": "🎶",
+  "label": "23–26-DEKABR",
+  "text": "<span style=\"font-size:62px\">23 — <b>Sevinch Ismoilova</b><br>24 — <b>Doston Ergashev</b><br>25 — <b>Ulug'bek Yo'lchiyev</b><br>26 — <b>Mirjalol Nematov</b></span>",
+  "voice": "Yigirma uchinchi dekabr — Sevinch Ismoilova, yigirma to'rtinchi — Doston Ergashev, yigirma beshinchi — Ulug'bek Yo'lchiyev, yigirma oltinchi — Mirjalol Nematov."
+ },
+ {
+  "emoji": "🎙️",
+  "label": "27–29-DEKABR",
+  "text": "<span style=\"font-size:62px\">27 — <b>Sardor Mamadaliyev</b><br>28 — <b>Mahmud Namozov</b><br>29 — <b>Hosila Rahimova</b></span>",
+  "voice": "Yigirma yettinchi — Sardor Mamadaliyev, yigirma sakkizinchi — Mahmud Namozov, yigirma to'qqizinchi — Hosila Rahimova."
+ },
+ {
+  "emoji": "🎆",
+  "label": "30–31-DEKABR",
+  "text": "<span style=\"font-size:62px\">30 — <b>Gulinur</b><br>31 — <b>Jahongir Poziljonov</b><br>(«Bojalar»)</span>",
+  "voice": "O'ttizinchi — Gulinur, o'ttiz birinchi dekabr — Jahongir Poziljonov va Bojalar guruhi."
+ },
+ {
+  "emoji": "📍",
+  "label": "MANZIL",
+  "text": "Termiz, <b>«San'at saroyi»</b><br><span style=\"font-size:64px\">Arxeologiya muzeyi ro'parasi</span>",
+  "voice": "Manzil: Termiz, San'at saroyi, Arxeologiya muzeyi ro'parasi."
+ },
+ {
+  "emoji": "📩",
+  "label": "YUBORING",
+  "text": "Termizlik <b>do'stingizga</b> yuboring 👇",
+  "voice": "Termizlik do'stingizga yuboring va obuna bo'ling!"
+ },
+ {
+  "ad": true,
+  "text": "📚 Mustaqil ish yoki <b>slayd</b> kerakmi?",
+  "voice": "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botimizga yozing, birinchi buyurtmaga sovg'a!"
+ }
+]
