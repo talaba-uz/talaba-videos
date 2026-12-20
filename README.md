@@ -20,8 +20,10 @@ Sahifa egasining o'z ovozi (roziligi bilan, 2026-12-20). Har doim faqat shu ovoz
   make_video.py o'zi ochadi: `VOICE_KEY=<KALIT>` muhit o'zgaruvchisini bering. Qo'lda ochish: `openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:<KALIT> -in tools/voices/asosiy.flac.enc -out /tmp/a.flac && mkdir -p tools/voices/asosiy && ffmpeg -y -v error -i /tmp/a.flac -ar 16000 -ac 1 tools/voices/asosiy/ref.wav`
   Ochilgan wav ni HECH QACHON commit qilma (.gitignore da). Kalitni repoga, tavsifga, hech qayerga yozma.
 - Talaffuz uz-UZ (Sardor) TTS'dan olinadi, tembr kNN-VC (tools/vc.py) bilan egasining ovoziga almashtiriladi.
-- "o'" tuzatish (2026-12-20): Sardor TTS o' ni oddiy o deb o'qiydi. tools/tts.py so'z vaqtlarini <fayl>.json ga yozadi, vc.py o'-li so'zlardagi unlini egasining o'z [o] tovushi bilan almashtiradi (OFIX=0 o'chiradi). Ovoz matnida o' va g' ni oddiy apostrof (') bilan yoz.
-- O'rnatish (~3 daqiqa): `pip install --break-system-packages torch soundfile && pip install --break-system-packages s3prl --no-deps`.
+- "o'" tuzatish (2026-12-20): Sardor TTS o' ni oddiy o deb o'qiydi. tools/tts.py so'z vaqtlarini <fayl>.json ga yozadi, vc.py o'-li so'zlardagi unlini egasining o'z [o] tovushi bilan almashtiradi (OFIX=0 o'chiradi).
+- "g'" tuzatish (2026-12-20, egasi tanlagan A usul): make_video g'->x nusxani ham yasaydi (s*_x.mp3), vc.py shu nusxani manba qiladi va g' kadrlarini egasining ovozli kadrlaridan moslaydi (GFIX=0 o'chiradi). Logda `o' kadr=N, g' kadr=M` ko'rinadi.
+- Ovoz matnida o' va g' ni oddiy apostrof (') bilan yoz.
+- O'rnatish (~3 daqiqa): `pip install --break-system-packages torch soundfile praat-parselmouth && pip install --break-system-packages s3prl --no-deps`.
   Og'irliklar (~1.3 GB) birinchi ishga tushishda github.com/bshall/knn-vc releases'dan avtomatik yuklanadi.
 - Misol: `MUSIC=yangiyil VOICE=ASOSIY SEED=5 python3 tools/make_video.py scenes/x.json x.mp4` (~1-2 daqiqa).
 - Agar ochish/VC ishlamasa: video baribir VOICE=C bilan chiqsin va ertalabki hisobotda aytilsin.

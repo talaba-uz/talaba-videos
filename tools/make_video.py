@@ -1,6 +1,6 @@
 """Usage: python3 make_video.py scenes.json out.mp4
 scenes.json: [{"emoji":..,"label":..,"text":..,"voice":..,"ad":false}, ...]"""
-import json, sys, os, subprocess, html
+import json, sys, os, subprocess, html, re
 from playwright.sync_api import sync_playwright
 
 spec = json.load(open(sys.argv[1]))
@@ -55,6 +55,10 @@ with sync_playwright() as p:
         pg.goto("file://"+hp); pg.wait_for_timeout(300)
         pg.screenshot(path=f"{work}/s{i}.png")
         subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
+        if VOICE in VC and re.search(r"g['‘’ʻ`]", s["voice"], re.I):   # g' tuzatish uchun g'->x nusxa
+            vx = re.sub(r"g['‘’ʻ`]", "x", s["voice"]); vx = re.sub(r"G['‘’ʻ`]", "X", vx)
+            subprocess.run(["python3",TTS,vname,vx,f"{work}/s{i}_x.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
+        elif os.path.exists(f"{work}/s{i}_x.mp3"): os.remove(f"{work}/s{i}_x.mp3")
     b.close()
 if VOICE in VC:
     subprocess.run(["python3",os.path.join(os.path.dirname(os.path.abspath(__file__)),"vc.py"),VC[VOICE][1]]+

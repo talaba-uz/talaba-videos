@@ -87,6 +87,30 @@ def o_mask(qn, words, thr=0.6):
         for r in sel: mask[r] = True
     return mask
 
+# --- g' tuzatish (2026-12-20, egasi tanlagan "A usul") ----------------------------
+# Sardor TTS g' ni "g" deb o'qiydi. make_video g' -> x qilingan nusxani <in>_x.mp3 ga yozadi (uvulyar [χ]).
+# Shu nusxa manba qilinadi; g'-li so'zlarda ikki nusxa farq qilgan kadrlar egasining ovozli (voiced) kadrlari
+# orasidan moslanadi -> [ʁ] ga yaqin tovush.
+GQ = re.compile(r"g['‘’ʻ`]", re.I)
+def g_mask(qxn, qgn, wx, wg):
+    mask = torch.zeros(len(qxn), dtype=torch.bool)
+    for a, b in zip(wg, wx):
+        if not GQ.search(a["t"]): continue
+        s0, s1 = int(b["s"]/0.02), min(int((b["s"]+b["d"])/0.02)+6, len(qxn)); off = int(round((a["s"]-b["s"])/0.02))
+        if s1 <= s0: continue
+        d = np.array([1-float(qxn[i] @ qgn[min(max(i+off,0),len(qgn)-1)]) for i in range(s0, s1)])
+        k = int(d.argmax()); thr = max(0.3, 0.6*d[k]); lo = hi = k
+        if d[k] < 0.3: continue
+        while lo > 0 and d[lo-1] > thr: lo -= 1
+        while hi < len(d)-1 and d[hi+1] > thr: hi += 1
+        mask[s0+lo:s0+hi+1] = True
+    return mask
+
+def voiced_idx(path, n):
+    import parselmouth
+    p = parselmouth.Sound(path).to_pitch(time_step=0.02)
+    return torch.tensor([i for i in range(n) if (p.get_value_at_time(i*0.02+0.01) or 0) > 0])
+
 @torch.inference_mode()
 def main(voice, pairs, k=4):
     import glob
@@ -94,15 +118,28 @@ def main(voice, pairs, k=4):
     assert refs, f"tools/voices/{voice}/ bo'sh"
     m = torch.cat([feats(load_audio(r)) for r in refs]); mn = F.normalize(m,dim=-1)
     sub = torch.topk(mn @ PR[0] - mn @ PR[1], min(300, len(m))).indices   # egasining [o] (o') kadrlari
+    vix = None; no = ng = 0
     for src, out in pairs:
+        alt = src[:-4] + "_x.mp3"; gfix = os.path.exists(alt) and os.path.exists(alt+".json") and os.environ.get("GFIX","1")=="1"
+        if gfix:
+            qgn = F.normalize(feats(load_audio(src)), dim=-1)
+            words_g = json.load(open(src+".json")); src = alt
         q = feats(load_audio(src)); qn = F.normalize(q,dim=-1)
         x = m[(qn @ mn.T).topk(k, dim=-1).indices].mean(1)
         if os.path.exists(src+".json") and os.environ.get("OFIX","1")=="1":
             mk = o_mask(qn, json.load(open(src+".json")))
+            no += int(mk.sum())
             if mk.any():
                 x[mk] = m[sub][(qn[mk] @ mn[sub].T).topk(k, dim=-1).indices].mean(1)
+        if gfix:
+            gm = g_mask(qn, qgn, json.load(open(src+".json")), words_g)
+            ng += int(gm.sum())
+            if gm.any():
+                if vix is None:
+                    vix = voiced_idx(refs[0], len(m)) if len(refs)==1 else torch.arange(len(m))
+                x[gm] = m[vix][(qn[gm] @ mn[vix].T).topk(k, dim=-1).indices].mean(1)
         y = g(x[None])[0,0].numpy()
         subprocess.run(["ffmpeg","-y","-v","error","-f","f32le","-ar","16000","-ac","1","-i","-","-ar","44100",out],input=y.astype(np.float32).tobytes(),check=True)
-    print(f"vc ok: {voice}, {len(pairs)} fayl, {len(m)*0.02:.0f}s namuna")
+    print(f"vc ok: {voice}, {len(pairs)} fayl, {len(m)*0.02:.0f}s namuna, o' kadr={no}, g' kadr={ng}")
 if __name__ == "__main__":
     a = sys.argv[2:]; main(sys.argv[1], list(zip(a[0::2], a[1::2])))
