@@ -36,22 +36,33 @@ def dur(f):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).strip())
 
 parts = []
+VOICE=os.environ.get("VOICE","C").upper()
+# Yangi ovozlar (2026-12-20): A/B/C/D — o'zbekcha talaffuz Sardor/Madina'dan, ovoz tembri kNN-VC bilan almashtiriladi (tools/vc.py).
+VC = {"A":("sardor","andrew"),"B":("sardor","brian"),"C":("sardor","ahmet"),"D":("madina","emma")}
+base = VC[VOICE][0] if VOICE in VC else VOICE.lower()
+vname,vpitch=("uz-UZ-MadinaNeural","+0Hz") if base=="madina" else ("uz-UZ-SardorNeural","+0Hz" if VOICE in VC else "-2Hz")
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width":1080,"height":1920})
     for i, s in enumerate(spec):
         hp = f"{work}/s{i}.html"; open(hp,"w").write(page(s))
         pg.goto("file://"+hp); pg.wait_for_timeout(300)
         pg.screenshot(path=f"{work}/s{i}.png")
-        VOICE=os.environ.get("VOICE","sardor").lower()
-        vname,vpitch=("uz-UZ-MadinaNeural","+0Hz") if VOICE=="madina" else ("uz-UZ-SardorNeural","-2Hz")
         subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
-        d = dur(f"{work}/s{i}.mp3") + 0.35
+    b.close()
+if VOICE in VC:
+    subprocess.run(["python3",os.path.join(os.path.dirname(os.path.abspath(__file__)),"vc.py"),VC[VOICE][1]]+
+                   [x for i in range(len(spec)) for x in (f"{work}/s{i}.mp3",f"{work}/s{i}_vc.wav")],check=True)
+    AF="highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.5:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80,loudnorm=I=-15:TP=-1.5,apad"
+else:
+    AF="highpass=f=80,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=3,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,aecho=0.8:0.6:35:0.08,loudnorm=I=-15:TP=-1.5,apad"
+for i, s in enumerate(spec):
+        a = f"{work}/s{i}_vc.wav" if VOICE in VC else f"{work}/s{i}.mp3"
+        d = dur(a) + 0.35
         n = int(d*30)
-        subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-i",f"{work}/s{i}.mp3",
-            "-filter_complex",f"[0:v]scale=1188:2112,zoompan=z='min(1+on*0.0012,1.1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps=30,format=yuv420p[v];[1:a]highpass=f=80,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=3,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,aecho=0.8:0.6:35:0.08,loudnorm=I=-15:TP=-1.5,apad,atrim=0:{d:.3f}[a]",
+        subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-i",a,
+            "-filter_complex",f"[0:v]scale=1188:2112,zoompan=z='min(1+on*0.0012,1.1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps=30,format=yuv420p[v];[1:a]{AF},atrim=0:{d:.3f}[a]",
             "-map","[v]","-map","[a]","-t",f"{d:.3f}","-c:v","libx264","-preset","veryfast","-crf","20","-c:a","aac","-ar","44100","-ac","2",f"{work}/p{i}.mp4"],check=True)
         parts.append(f"{work}/p{i}.mp4")
-    b.close()
 open(f"{work}/list.txt","w").write("".join(f"file '{x}'\n" for x in parts))
 subprocess.run(["ffmpeg","-y","-v","error","-f","concat","-safe","0","-i",f"{work}/list.txt","-c","copy",f"{work}/voice.mp4"],check=True)
 D=dur(f"{work}/voice.mp4")

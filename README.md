@@ -12,7 +12,17 @@ VOICE=madina SEED=3 python3 tools/make_video.py scenes/v1.json chiqish.mp4   # V
 - Fon musiqa: tools/music.py (o'zimiz sintez qilamiz, mualliflik huquqi muammosiz), SEED har videoda boshqa.
   MUSIC=lofi (standart) | yangiyil (Jingle Bells kuyi, qo'ng'iroqchalar — Yangi yil videolari uchun) | quiz (soat chiqillashi — savol-javob o'yinlari uchun). Musiqani ora-sira almashtirib turing.
 - Har kuni 3 xil mavzu: fakt (faqat to'g'ri fakt), kulgili, trend. Oxirida qisqa reklama, narxsiz.
-- Ovozlar: FAKT va TREND videolar — Madina (VOICE=madina), KULGILI — Sardor (VOICE=sardor).
+- Ovozlar: ~~Madina/Sardor~~ — sahifa egasi 2026-12-20 da TO'XTATDI ("bu ovozlarni yoqtirmayman"). VOICE=madina/sardor ISHLATILMASIN.
+
+## Yangi ovoz (2026-12-20 dan) — VOICE=A|B|C|D
+O'zbekcha talaffuz Microsoft uz-UZ ovozidan olinadi, ovoz tembri esa kNN-VC (tools/vc.py) bilan boshqa, tabiiyroq
+diktor ovoziga almashtiriladi. Namuna ovozlar tools/voices/ da.
+- A — erkak (andrew), B — erkak (brian), C — erkak (ahmet), D — ayol (emma).
+- sahifa egasi tanlaguncha: erkak ovozli videolar VOICE=C, ayol ovozli videolar VOICE=D. Tanlangach shu yer yangilanadi.
+- sahifa egasi o'z ovoz namunasini yuborsa: tools/voices/asosiy/ ga 3-8 daqiqa toza nutq qo'yiladi va VC lug'atiga qo'shiladi.
+- O'rnatish (har yangi muhitda, ~3 daqiqa): `pip install --break-system-packages torch soundfile && pip install --break-system-packages s3prl --no-deps`.
+  Og'irliklar (~1.3 GB) birinchi ishga tushishda github.com/bshall/knn-vc releases'dan avtomatik yuklanadi.
+- Misol: `MUSIC=yangiyil VOICE=C SEED=5 python3 tools/make_video.py scenes/x.json x.mp4` (~1-2 daqiqa).
 
 ## Kontent strategiyasi (2026-12-20 dan, sahifa egasi: "obunachilar o'zi kelsin, hammaga yoqsin")
 Instagram tavsiyalarida asosiy signallar: tomosha vaqti, like va ayniqsa **yuborishlar (DM orqali ulashish)**.
