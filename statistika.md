@@ -33,3 +33,10 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Skip 52-60%, o'rtacha tomosha ~8 s → birinchi soniyada ekranda hook + do'stga yuborish chaqiruvi.
 - Izohlar: 1 ta do'st belgilagan (javob berildi), 1 ta "💩" (_turduev_12) — salbiy/masxara, javob berilmadi. Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
 - Bugun (12-20) tajriba: 9:00 FAKT videoda hook 1-soniyada ekranda ("Buni do'stingiz bilmasa kerak — yuborib tekshiring 🤔"), MUSIC=yangiyil (birinchi marta), oxirida aniq do'st tipi ("Qishni yomon ko'radigan do'stingiz"). Solishtirish: share % va skip % 12-19 fakt videosi (0%, 52%) bilan.
+
+## Tezkor tahlil — 2026-12-20 11:57 (9:00 videosi past ketdi)
+- d1220_0900_qor (qor faktlari, 37 s): 3 soatda 109 ko'rish (~36/soat), 0 like, 0 ulashish, o'rtacha tomosha 6.0 s (kechagi 8.4 s), skip 55.6%.
+  Taqqoslash: "Yangi yilga 13 kun: dunyoda qanday kutib olishadi" (trend) — 1130 ko'rish; umumiy faktlar (banan/Eyfel) — 129; qor faktlari — 109.
+- Xulosa: (1) umumiy/ma'lum faktlar (qor oq emas va h.k.) qiziqish uyg'otmayapti; ishlagani — "Yangi yil + dunyo/odamlar an'analari" mavzusi. (2) 37 s juda uzun, odamlar ~6 s da ketyapti.
+- Qaror (bugundan): videolar 20-25 s (3 ta qisqa sahna + chaqiruv + reklama), birinchi sahna matni 6 so'zdan oshmasin;
+  9:00/15:00 FAKT va 18:00 TREND ham iloji boricha "Yangi yilga N kun" seriyasida: turli mamlakat/xalqlarning g'alati Yangi yil odatlari, Yangi yil tarixi, O'zbekistonda Yangi yil faktlari (tekshirilgan). Umumiy "bilasizmi" faktlardan qoching.

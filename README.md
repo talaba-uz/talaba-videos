@@ -40,4 +40,5 @@ Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (
 4. **Talabaga foydali** mavzular obunani oshiradi (saqlab qo'yadi, qaytib keladi): miya/xotira/uyqu faktlari (sessiya oldidan), tez o'qish usullari, kanikul g'oyalari. Faqat tekshirilgan faktlar.
 5. **Sanalar**: OTMlarda qishki yakuniy imtihonlar 2027-yil 20-yanvardan keyin (talimxabarlari.uz/85534, Vazirlik). Qishki ta'til 21-dekabrdan boshlanishi xabar qilingan (anhor.uz; kimlar uchunligi va tugash sanasi aniq tekshirilmagan — ishlatishdan oldin tekshir).
 6. **Hashtag**: socialpilot.co (2026-12) maqolasiga ko'ra Instagram hashtaglarni 5 tagacha cheklagan. 12-20 dagi 11 hashtagli post API orqali o'tdi. Cheklov tasdiqlansa, egasidan so'rab 5 ta eng mos hashtagga o'tilsin.
-7. **Sinov g'oyasi**: Trial Reels (faqat obunachi bo'lmaganlarga ko'rsatiladi) bilan 2 xil hook'ni solishtirish — egasi rozi bo'lsa.
+7. **Uzunlik va mavzu (2026-12-20 tahlili)**: 20-25 s, birinchi sahna matni ≤6 so'z. "Yangi yilga N kun" seriyasi (dunyo/xalqlar odatlari) ishlaydi — 1130 ko'rish; umumiy faktlar (qor, banan) ishlamaydi — 109-129.
+8. **Sinov g'oyasi**: Trial Reels (faqat obunachi bo'lmaganlarga ko'rsatiladi) bilan 2 xil hook'ni solishtirish — egasi rozi bo'lsa.
