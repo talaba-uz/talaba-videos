@@ -40,3 +40,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Xulosa: (1) umumiy/ma'lum faktlar (qor oq emas va h.k.) qiziqish uyg'otmayapti; ishlagani — "Yangi yil + dunyo/odamlar an'analari" mavzusi. (2) 37 s juda uzun, odamlar ~6 s da ketyapti.
 - Qaror (bugundan): videolar 20-25 s (3 ta qisqa sahna + chaqiruv + reklama), birinchi sahna matni 6 so'zdan oshmasin;
   9:00/15:00 FAKT va 18:00 TREND ham iloji boricha "Yangi yilga N kun" seriyasida: turli mamlakat/xalqlarning g'alati Yangi yil odatlari, Yangi yil tarixi, O'zbekistonda Yangi yil faktlari (tekshirilgan). Umumiy "bilasizmi" faktlardan qoching.
+
+## Tezkor — 2026-12-20 12:47 (13:00 o'yin oldidan)
+- Windsor kesh ~4 soat eski: 12-20 dagi videolar (9:00 qor, 12:32 Termiz) hali ma'lumotda yo'q; 12-19 ko'rsatkichlari o'zgarmagan (trend 1125, kulgili 227, fakt 129).
+- Izohlar: yangi yo'q (2 ta eskisi avval ko'rilgan). Direct: 30 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+- 13:00 tajriba: birinchi "Qaysi biri yolg'on?" o'yini (45 s, MUSIC=quiz, thumb_offset=1000 — muqovada "Qaysi biri YOLG'ON?" ko'rinsin), tavsif 10 hashtag. Kuzatish: izohlar soni (javob yozish) va share % — fakt videolari (0-0.1%) bilan solishtirish.
