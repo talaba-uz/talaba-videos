@@ -1,0 +1,8 @@
+[
+ {"emoji":"📚","label":"TALABALAR, DIQQAT!","text":"Mustaqil ish va slayd — <b>biz tayyorlaymiz!</b>","voice":"Talabalar, diqqat! Mustaqil ish va slaydni biz tayyorlaymiz!"},
+ {"emoji":"📝","label":"MUSTAQIL ISHLAR","text":"<span style=\"font-size:64px\">Kurs ishi • <b>Mustaqil ish</b><br>Referat • Insho • Esse<br><b>Slayd</b> • Ilmiy maqola<br>Test va konspekt</span>","voice":"Kurs ishi, mustaqil ish, referat, insho, slayd, ilmiy maqola, test va konspekt."},
+ {"emoji":"🧬","label":"BARCHA FANLAR","text":"Biologiya, matematika, fizika, kimyo, tarix… <b>barcha fanlardan!</b>","voice":"Biologiya, matematika, fizika, kimyo, tarix — barcha fanlardan!"},
+ {"emoji":"💻","label":"KOMPYUTER XIZMATLARI","text":"<span style=\"font-size:64px\">Matn terish • <b>Word, Excel</b><br>PDF • Tahrirlash<br>Chop etishga tayyor fayllar</span>","voice":"Kompyuter xizmatlari ham bor: matn terish, Word, Excel va PDF bilan ishlash."},
+ {"emoji":"⚡","label":"NEGA BIZ?","text":"Tez ⚡ Sifatli ✅<br><b>Mas'uliyat bilan</b> 🤝","voice":"Tez, sifatli va mas'uliyat bilan!"},
+ {"ad":true,"text":"👆 Profildagi havola — <b>botga yozing</b>","voice":"Buyurtma uchun profildagi havola orqali botimizga yozing. Birinchi buyurtmaga sovg'a!"}
+]
