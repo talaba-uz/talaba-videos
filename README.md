@@ -45,6 +45,13 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - **Mavzu**: faqat "Yangi yil" va "talaba" bo'lib qolmaslik. ARALASHTIR, HAMMAGA qiziq mavzular: inson tanasi/miya, psixologiya faktlari, pul va boylik, hayvonlar, kosmos, rekordlar, "1% odam topadi" mantiqiy savollar/topishmoqlar, "agar ... bo'lsa nima bo'ladi", O'zbekiston haqida hayratlanarli faktlar, kundalik hayotdagi sirlar. Kuniga ko'pi bilan 1 ta video Yangi yil mavzusida. Faqat tekshirilgan faktlar.
 - Hook: birinchi soniyada shok/savol ("Buni 99% odam bilmaydi", "Telefoningiz sizni ...?"), 20-25 s.
 
+## Animatsiyali video (2026-12-20, tools/anim.py) — sahifa egasi: "boshqacha, hayron qoldiradigan video"
+Statik slayd o'rniga harakat: emoji "pop", so'zlar birma-bir chiqadi, fon zarrachalari (qon hujayralari/qor/yulduz) uchadi, pastda jarayon chizig'i, ixtiyoriy jonli hisoblagich.
+1) Avval odatdagidek: `MUSIC=pop VOICE=ASOSIY VOICE_KEY=.. SEED=.. python3 tools/make_video.py scenes/x.json x_base.mp4` (ovoz+musiqa uchun)
+2) Keyin: `BG=<qon|qizil|yangiyil|binafsha|quyosh|zumrad|kosmos> PART=<qon|qor|yulduz> python3 tools/anim.py scenes/x.json x_base.mp4 x.mp4` (~1.5 daqiqa)
+3) Faqat x.mp4 ni commit qil (x_base.mp4 va x_frames/ ni emas).
+Jonli hisoblagich: birinchi sahnaga `"counter":{"rate":<soniyasiga>,"label":"..."}` (masalan, ilik soniyasiga 2 mln qizil qon hujayrasi — MedlinePlus). Misol: scenes/d1220_1800_tana.json.
+
 ## Kontent strategiyasi (2026-12-20 dan, sahifa egasi: "obunachilar o'zi kelsin, hammaga yoqsin")
 Instagram tavsiyalarida asosiy signallar: tomosha vaqti, like va ayniqsa **yuborishlar (DM orqali ulashish)**.
 Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (Adam Mosseri, socialpilot.co orqali).
