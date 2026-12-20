@@ -72,3 +72,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Bugun 5 reel joylandi, har biri ~110 ko'rishda to'xtadi (Instagram birinchi sinov auditoriyasi), keyingi bosqichga o'tmadi: odamlar 2-5 s da ketyapti, like/ulashish 0.
 - Sabablar (taxmin): hamma video bir xil ko'rinish (ko'k fon + emoji + matn) — lentada "yana o'sha" bo'lib ko'rinadi; birinchi kadr harakatsiz; kuniga 5 ta post kichik sahifada auditoriyani bo'lib yuboradi; reklama videolari tabiiyki tez o'tkazib yuboriladi.
 - Reklama videosining vazifasi ko'rish emas: profilga qadalgan holda profilga kirganlarga xizmatni ko'rsatish.
+
+## Tezkor — 2026-12-20 17:47 (18:00 oldidan)
+- Windsor kesh ~9 soat eski (yangilash rejada yo'q) — 12-20 videolari yangi ma'lumotda yo'q; 12-19 trend 1125 ko'rish.
+- Izohlar: yangi yo'q (12-19 trend ostidagi "💩" — javob berilmadi). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+- 18:00 tajriba: birinchi animatsiyali video (tools/anim.py, qon foni, jonli hisoblagich, MUSIC=pop, 37 s) — "Yangi yil"siz umumiy mavzu (inson tanasi). Kuzatish: skip % (bugungi 57-84% bilan) va o'rtacha tomosha s (hisoblagich ushlab turadimi), share %.
