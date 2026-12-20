@@ -1,5 +1,5 @@
 """Fon musiqa (o'zimiz sintez qilamiz). Usage: python3 music.py seconds out.wav [seed] [style]
-style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan)"""
+style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan) | shchedryk (Carol of the Bells kuyi, 1916, ommaviy mulk) | pop (o'zimiz yozgan quvnoq ritm)"""
 import sys, numpy as np, wave
 sec = float(sys.argv[1]); out = sys.argv[2]; seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 style = sys.argv[4] if len(sys.argv) > 4 else "lofi"
@@ -58,6 +58,54 @@ elif style == "quiz":
         if s0 >= n: break
         Ln = min(int(0.03 * sr), n - s0); pt = np.arange(Ln) / sr
         out_sig[s0:s0+Ln] += (0.35 if k % 2 else 0.25) * np.sin(2*np.pi*(2400 if k % 2 else 1800)*pt) * np.exp(-pt / 0.006)
+elif style == "shchedryk":
+    # "Shchedryk" (Carol of the Bells) kuyi — M. Leontovich, 1916, ommaviy mulk. 3/4, mashhur 4 notali ostinato, qo'ng'iroq tembri.
+    out_sig *= 0.25
+    q = 0.30 + 0.01 * (seed % 3)
+    def bell(s0, m, amp, dec=0.5):
+        Ln = min(int(1.4 * sr), n - s0)
+        if Ln <= 0: return
+        pt = np.arange(Ln) / sr; fr = f(m)
+        out_sig[s0:s0+Ln] += amp * (np.sin(2*np.pi*fr*pt) + 0.45*np.sin(2*np.pi*fr*2.76*pt)*np.exp(-pt/0.2) + 0.2*np.sin(2*np.pi*fr*5.4*pt)*np.exp(-pt/0.1)) * np.exp(-pt/dec)
+    ost = [(70,1),(69,.5),(70,.5),(67,1)]            # Bb A Bb G (G minor)
+    bass = [43,43,41,41,39,39,38,38]                    # G G F F Eb Eb D D
+    bar_i = 0; tpos = 0.0
+    while tpos < sec:
+        for m, d in ost:
+            s0 = int(tpos * sr)
+            if s0 >= n: break
+            bell(s0, m + 12, 0.5)
+            if bar_i >= 4: bell(s0, m + 24, 0.22, 0.3)     # 4-taktdan keyin oktava yuqori
+            if bar_i >= 8: bell(s0, m + 7 + 12, 0.18, 0.35)
+            tpos += d * q
+        s0 = int((tpos - 3 * q) * sr)
+        Ln = min(int(3 * q * sr), n - s0)
+        if Ln > 0:
+            pt = np.arange(Ln) / sr
+            out_sig[s0:s0+Ln] += 0.45 * np.sin(2*np.pi*f(bass[bar_i % 8])*pt) * np.exp(-pt / 0.9)
+        bar_i += 1
+elif style == "pop":
+    # Original quvnoq ritm (o'zimiz yozgan): kick-snare-hihat + sintez bas, 118 BPM.
+    out_sig *= 0.45
+    beat = 60 / 118
+    roots = [57, 53, 48, 55][rot:] + [57, 53, 48, 55][:rot]
+    for b in range(int(sec / beat) + 1):
+        s0 = int(b * beat * sr)
+        if s0 >= n: break
+        Lk = min(int(0.25 * sr), n - s0); pt = np.arange(Lk) / sr
+        if b % 2 == 0:  # kick
+            out_sig[s0:s0+Lk] += 0.9 * np.sin(2*np.pi*(50 + 90*np.exp(-pt/0.03))*pt) * np.exp(-pt/0.12)
+        else:           # clap/snare
+            out_sig[s0:s0+Lk] += 0.35 * rng.standard_normal(Lk) * np.exp(-pt/0.06)
+        for h in range(2):  # hihat
+            j0 = s0 + int(h * beat / 2 * sr); jl = min(int(0.04 * sr), n - j0)
+            if jl > 0: out_sig[j0:j0+jl] += 0.1 * np.diff(rng.standard_normal(jl+1)) * np.exp(-np.arange(jl)/sr/0.01)
+        r = roots[(b // 4) % 4] - 24
+        for h in range(2):  # sakrovchi bas
+            j0 = s0 + int(h * beat / 2 * sr); jl = min(int(beat / 2 * sr), n - j0)
+            if jl > 0:
+                pt2 = np.arange(jl) / sr
+                out_sig[j0:j0+jl] += 0.35 * np.sign(np.sin(2*np.pi*f(r + (12 if h else 0))*pt2)) * np.exp(-pt2/0.12) * 0.5
 out_sig *= 0.6 + 0.4 * np.minimum(1, t / 1.5) * np.minimum(1, (sec - t) / 1.5).clip(0)
 out_sig = out_sig / np.max(np.abs(out_sig)) * 0.8
 st = np.stack([out_sig, np.roll(out_sig, 300)], 1)

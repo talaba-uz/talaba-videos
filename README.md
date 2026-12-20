@@ -39,6 +39,12 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - Reklama sahnasi ovozi aniq harakatga chaqirsin: "Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botimizga yozing — birinchi buyurtmaga sovg'a!" (narxsiz).
 - Tavsif: 1-qator ulashish chaqiruvi, 2-qator "🔔 Obuna bo'ling — Yangi yilgacha har kuni yangi odat", keyin reklama qatori "📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a".
 
+## YANGI YO'NALISH (2026-12-20 17:30, sahifa egasi: "prosmotr yo'q, fon ko'm-ko'k, boshqacha tema, aralashtir, hammaga ketsin")
+- **Fon**: eski ko'k fon ishlatilmaydi. make_video.py `BG=` qabul qiladi: yangiyil (yashil + qor + gulchambar chiroqlar), qizil (qizil + qor + chiroqlar), qishtun (tungi binafsha + qor), binafsha, quyosh (to'q sariq-pushti), zumrad, tun. BG berilmasa SEED bo'yicha avtomatik (Yangi yil musiqasida — bayram fonlari). Har videoda boshqa fon.
+- **Musiqa**: Jingle Bells ko'p bo'ldi. Yangi: `MUSIC=shchedryk` (Carol of the Bells kuyi, 1916, ommaviy mulk — Yangi yil/qish videolari), `MUSIC=pop` (o'zimiz yozgan quvnoq ritm — umumiy mavzular). yangiyil (Jingle Bells) faqat ora-sira. quiz — o'yinlarda.
+- **Mavzu**: faqat "Yangi yil" va "talaba" bo'lib qolmaslik. ARALASHTIR, HAMMAGA qiziq mavzular: inson tanasi/miya, psixologiya faktlari, pul va boylik, hayvonlar, kosmos, rekordlar, "1% odam topadi" mantiqiy savollar/topishmoqlar, "agar ... bo'lsa nima bo'ladi", O'zbekiston haqida hayratlanarli faktlar, kundalik hayotdagi sirlar. Kuniga ko'pi bilan 1 ta video Yangi yil mavzusida. Faqat tekshirilgan faktlar.
+- Hook: birinchi soniyada shok/savol ("Buni 99% odam bilmaydi", "Telefoningiz sizni ...?"), 20-25 s.
+
 ## Kontent strategiyasi (2026-12-20 dan, sahifa egasi: "obunachilar o'zi kelsin, hammaga yoqsin")
 Instagram tavsiyalarida asosiy signallar: tomosha vaqti, like va ayniqsa **yuborishlar (DM orqali ulashish)**.
 Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (Adam Mosseri, socialpilot.co orqali).
