@@ -54,10 +54,10 @@ with sync_playwright() as p:
         hp = f"{work}/s{i}.html"; open(hp,"w").write(page(s))
         pg.goto("file://"+hp); pg.wait_for_timeout(300)
         pg.screenshot(path=f"{work}/s{i}.png")
-        subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
+        subprocess.run(["python3",TTS,vname,s["voice"],f"{work}/s{i}.mp3",os.environ.get("RATE","+5%"),vpitch],check=True)
         if VOICE in VC and re.search(r"g['‘’ʻ`]", s["voice"], re.I):   # g' tuzatish uchun g'->x nusxa
             vx = re.sub(r"g['‘’ʻ`]", "x", s["voice"]); vx = re.sub(r"G['‘’ʻ`]", "X", vx)
-            subprocess.run(["python3",TTS,vname,vx,f"{work}/s{i}_x.mp3",os.environ.get("RATE","-4%"),vpitch],check=True)
+            subprocess.run(["python3",TTS,vname,vx,f"{work}/s{i}_x.mp3",os.environ.get("RATE","+5%"),vpitch],check=True)
         elif os.path.exists(f"{work}/s{i}_x.mp3"): os.remove(f"{work}/s{i}_x.mp3")
     b.close()
 if VOICE in VC:

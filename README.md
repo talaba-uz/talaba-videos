@@ -20,6 +20,7 @@ BARCHA videolar (9:00, 13:00, 15:00, 18:00, story) faqat shu ovozda. Boshqa ovoz
 - Namuna shifrlangan holda: tools/voices/asosiy.flac.enc. Kalit claude.ai Project ichidagi `claude/ovoz-kaliti.md` hujjatida.
   make_video.py o'zi ochadi: `VOICE_KEY=<KALIT>` muhit o'zgaruvchisini bering. Qo'lda ochish: `openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:<KALIT> -in tools/voices/asosiy.flac.enc -out /tmp/a.flac && mkdir -p tools/voices/asosiy && ffmpeg -y -v error -i /tmp/a.flac -ar 16000 -ac 1 tools/voices/asosiy/ref.wav`
   Ochilgan wav ni HECH QACHON commit qilma (.gitignore da). Kalitni repoga, tavsifga, hech qayerga yozma.
+- Tezlik: +5% (standart, egasi 2026-12-20 da tanladi; RATE ni o'zgartirma).
 - Talaffuz uz-UZ (Sardor) TTS'dan olinadi, tembr kNN-VC (tools/vc.py) bilan egasining ovoziga almashtiriladi.
 - "o'" tuzatish (2026-12-20): Sardor TTS o' ni oddiy o deb o'qiydi. tools/tts.py so'z vaqtlarini <fayl>.json ga yozadi, vc.py o'-li so'zlardagi unlini egasining o'z [o] tovushi bilan almashtiradi (OFIX=0 o'chiradi).
 - "g'" tuzatish (2026-12-20, egasi tanlagan A usul): make_video g'->x nusxani ham yasaydi (s*_x.mp3), vc.py shu nusxani manba qiladi va g' kadrlarini egasining ovozli kadrlaridan moslaydi (GFIX=0 o'chiradi). Logda `o' kadr=N, g' kadr=M` ko'rinadi.
