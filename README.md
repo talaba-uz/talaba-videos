@@ -45,6 +45,8 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - **Mavzu**: faqat "Yangi yil" va "talaba" bo'lib qolmaslik. ARALASHTIR, HAMMAGA qiziq mavzular: inson tanasi/miya, psixologiya faktlari, pul va boylik, hayvonlar, kosmos, rekordlar, "1% odam topadi" mantiqiy savollar/topishmoqlar, "agar ... bo'lsa nima bo'ladi", O'zbekiston haqida hayratlanarli faktlar, kundalik hayotdagi sirlar. Kuniga ko'pi bilan 1 ta video Yangi yil mavzusida. Faqat tekshirilgan faktlar.
 - Hook: birinchi soniyada shok/savol ("Buni 99% odam bilmaydi", "Telefoningiz sizni ...?"), 20-25 s.
 
+## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
+
 ## Animatsiyali video (2026-12-20, tools/anim.py) — sahifa egasi: "boshqacha, hayron qoldiradigan video"
 Statik slayd o'rniga harakat: emoji "pop", so'zlar birma-bir chiqadi, fon zarrachalari (qon hujayralari/qor/yulduz) uchadi, pastda jarayon chizig'i, ixtiyoriy jonli hisoblagich.
 1) Avval odatdagidek: `MUSIC=pop VOICE=ASOSIY VOICE_KEY=.. SEED=.. python3 tools/make_video.py scenes/x.json x_base.mp4` (ovoz+musiqa uchun)
