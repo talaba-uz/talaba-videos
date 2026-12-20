@@ -57,16 +57,51 @@ def feats(x):
         out.append(wl.extract_features(c, output_layer=6, ret_layer_results=False)[0][0])
     return torch.cat(out)
 
+# --- o' tuzatish ---------------------------------------------------------------
+# uz-UZ Sardor TTS "o'" ni oddiy "o" [ɒ] deb o'qiydi (formantlar bir xil chiqdi). Shuning uchun so'z vaqtlari
+# (tts.py yozgan <in>.json) bo'yicha o'-li so'zlardagi unli kadrlarni topib, ularni egasining o'zining [o] (o')
+# kadrlari orasidan moslaymiz. protos.npy: [turkcha "o" [o], Sardor "o"] WavLM 6-qatlam prototiplari.
+import json, re
+PR = torch.from_numpy(np.load(os.path.join(VOICES, "protos.npy")))
+OQ = re.compile(r"o['‘’ʻ`]", re.I)
+def o_mask(qn, words, thr=0.6):
+    so = PR[1]; mask = torch.zeros(len(qn), dtype=torch.bool)
+    for w in words:
+        t = w["t"]
+        if not OQ.search(t): continue
+        a, b = int(w["s"]/0.02), min(int((w["s"]+w["d"])/0.02)+1, len(qn))
+        cand = [i for i in range(a, b) if float(qn[i] @ so) > thr]
+        runs = []
+        for i in cand:
+            if runs and i == runs[-1][-1]+1: runs[-1].append(i)
+            else: runs.append([i])
+        letters = [(m.start(), bool(re.match(r"o['‘’ʻ`]", t[m.start():m.start()+2], re.I))) for m in re.finditer(r"o", t, re.I)]
+        if len(runs) == len(letters):
+            sel = [r for r, (_, isq) in zip(runs, letters) if isq]
+        else:
+            sel = []
+            for pos, isq in letters:
+                if not isq or not runs: continue
+                fr = a + (b-a)*(pos+0.5)/len(t)
+                sel.append(min(runs, key=lambda r: abs((r[0]+r[-1])/2 - fr)))
+        for r in sel: mask[r] = True
+    return mask
+
 @torch.inference_mode()
 def main(voice, pairs, k=4):
     import glob
     refs = sorted(glob.glob(f"{VOICES}/{voice}/*.mp3") + glob.glob(f"{VOICES}/{voice}/*.wav"))
     assert refs, f"tools/voices/{voice}/ bo'sh"
     m = torch.cat([feats(load_audio(r)) for r in refs]); mn = F.normalize(m,dim=-1)
+    sub = torch.topk(mn @ PR[0] - mn @ PR[1], min(300, len(m))).indices   # egasining [o] (o') kadrlari
     for src, out in pairs:
-        q = feats(load_audio(src))
-        idx = (F.normalize(q,dim=-1) @ mn.T).topk(k, dim=-1).indices
-        y = g(m[idx].mean(1)[None])[0,0].numpy()
+        q = feats(load_audio(src)); qn = F.normalize(q,dim=-1)
+        x = m[(qn @ mn.T).topk(k, dim=-1).indices].mean(1)
+        if os.path.exists(src+".json") and os.environ.get("OFIX","1")=="1":
+            mk = o_mask(qn, json.load(open(src+".json")))
+            if mk.any():
+                x[mk] = m[sub][(qn[mk] @ mn[sub].T).topk(k, dim=-1).indices].mean(1)
+        y = g(x[None])[0,0].numpy()
         subprocess.run(["ffmpeg","-y","-v","error","-f","f32le","-ar","16000","-ac","1","-i","-","-ar","44100",out],input=y.astype(np.float32).tobytes(),check=True)
     print(f"vc ok: {voice}, {len(pairs)} fayl, {len(m)*0.02:.0f}s namuna")
 if __name__ == "__main__":
