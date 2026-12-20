@@ -50,3 +50,9 @@ Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (
 6. **Hashtag**: socialpilot.co (2026-12) maqolasiga ko'ra Instagram hashtaglarni 5 tagacha cheklagan. 12-20 dagi 11 hashtagli post API orqali o'tdi. Cheklov tasdiqlansa, egasidan so'rab 5 ta eng mos hashtagga o'tilsin.
 7. **Uzunlik va mavzu (2026-12-20 tahlili)**: 20-25 s, birinchi sahna matni ≤6 so'z. "Yangi yilga N kun" seriyasi (dunyo/xalqlar odatlari) ishlaydi — 1130 ko'rish; umumiy faktlar (qor, banan) ishlamaydi — 109-129.
 8. **Sinov g'oyasi**: Trial Reels (faqat obunachi bo'lmaganlarga ko'rsatiladi) bilan 2 xil hook'ni solishtirish — egasi rozi bo'lsa.
+
+## Yangiliklar navbati (tekshirilgan; ishlatilgach "ishlatildi" deb belgilang)
+- [ ] Yangi yilda necha kun dam olamiz (kun.uz, 2026-12-14; PF-257 farmon, Mehnat kodeksi 208-modda): 5 kunlik haftada 31-dek (pay) – 3-yanvar (yak) 4 kun, 4-yanvar (dush) ishga; 6 kunlik haftada 3 kun (2-yanvar ish kuni). 2-yanvar uchun yangi farmon chiqsa o'zgaradi — joylashdan oldin qayta tekshir. Video: "Yangi yilda 4 kun dam! Kimlar 2-yanvarda ishga chiqadi?" — juda ulashiladigan.
+- [ ] Maktablarda qishki ta'til: 28-dekabr – 10-yanvar (14 kun), 11-yanvardan 3-chorak (anhor.uz; VM 140-qaror, 26-band). "Ukangiz/singlingizga yuboring".
+- [ ] OTMlarda qishki yakuniy imtihonlar 2027-yil 20-yanvardan keyin (talimxabarlari.uz/85534) → "Sessiyaga N kun" seriyasi Yangi yildan keyin; mustaqil ish/referat xizmatiga tabiiy ko'prik.
+- [x] Termiz «San'at saroyi» Yangi yil konsertlari 23–31-dekabr (egasi bergan, Surxondaryo.uz) — 2026-12-20 12:30 joylandi.
