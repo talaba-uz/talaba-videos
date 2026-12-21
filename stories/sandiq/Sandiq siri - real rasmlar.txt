@@ -1,0 +1,50 @@
+SANDIQ SIRI — REAL (kinodagidek) RASMLAR, jami 20 ta
+====================================================
+1) ChatGPT'da yangi chat oching va "UMUMIY USLUB" matnini tashlang.
+2) Keyin rasm matnlarini birma-bir tashlang (har safar bitta).
+3) Qahramon yuzi o'zgarib qolsa, yozing: "Keep exactly the same faces and clothes as in the first images, redo."
+4) Skrinshot qilmang, rasmni yuklab oling. Tartib bilan Claude'ga tashlang (1-1, 1-2, ...).
+Muhimi: avval 1-QISM ning 4 ta rasmi.
+
+------------ UMUMIY USLUB ------------
+I will ask you for 20 images, one by one, for one short film. Make EVERY image:
+- vertical 9:16, photorealistic, looks like a real frame from a cinema film, 35mm lens, natural skin texture, real fabric and wood, warm dramatic lighting, shallow depth of field. NOT a cartoon, NOT a drawing, NOT 3D.
+- setting: a real Uzbek village: adobe houses, poplar trees, an old carpenter's workshop, a chaikhana with a tapchan.
+- the SAME fictional people every time:
+  * GRANDSON: Uzbek man about 20, short black hair, brown hoodie, black-and-white doppi cap
+  * GRANDFATHER: Uzbek man about 75, white beard, round glasses, striped blue chapan robe, doppi cap
+  * OLD FRIEND: Uzbek man about 75, thin, grey moustache, no beard, flat grey cap, long dark coat, walking stick
+  * THE CHEST: old carved wooden chest, brass corners, exactly THREE brass padlocks on the front
+- keep important things in the upper two thirds of the image, leave the bottom third calm and dark.
+- NO text, letters, numbers or logos.
+Reply "OK" and wait.
+
+------------ 1-QISM (9:00) ------------
+1-1: Dramatic close-up of the dusty chest with three closed brass padlocks in a dark workshop, one beam of light, dust in the air.
+1-2: Evening, the grandson with a backpack arrives at an old wooden gate, the grandfather waits with a lantern, serious face.
+1-3: Inside the workshop the grandfather pulls a dusty cloth off the chest, the grandson stares in amazement.
+1-4: Close portrait of the grandfather raising one finger, mysterious look straight into the camera, the chest in shadow behind him.
+
+------------ 2-QISM (13:20) ------------
+2-1: The grandson sadly hands his smartphone to the grandfather, who holds a small wooden box.
+2-2: Daytime, the grandson planes a wooden board, sweating, wood shavings flying, the grandfather watches with a small smile.
+2-3: Close-up of the grandson's hands holding a faded sepia photograph of two young men standing next to the same chest.
+2-4: The grandson looks up from the photograph with shocked wide eyes, lantern light on his face, the chest behind.
+
+------------ 3-QISM (15:00) ------------
+3-1: Morning, the grandfather in his best robe sits on a tapchan at the chaikhana, pouring tea into two bowls, looking hopefully at the road.
+3-2: Sunset, the grandfather sits alone, head bowed, eyes wet, two cold tea bowls, the grandson stands behind him worried.
+3-3: Night, a dark village road between poplar trees, headlights of an old bus approaching in light fog.
+3-4: The bus door is open, only the silhouette of an old man with a walking stick and flat cap stepping down, face hidden by backlight.
+
+------------ 4-QISM (16:30) ------------
+4-1: Night, the grandfather and the old friend hug tightly, crying with joy, bus lights behind them.
+4-2: In the workshop the old friend holds up an old rusty key, close-up, his emotional face behind it.
+4-3: Late night, the grandson files a small brass key at a workbench, tired, focused, a lamp above; a broken key lies on the bench.
+4-4: The chest lid is slightly open, golden light from inside shines on the three amazed faces, the contents are not visible.
+
+------------ 5-QISM FINAL (18:00) ------------
+5-1: View into the open chest: old carpenter tools and one yellowed sealed envelope with no writing, warm light.
+5-2: The grandson reads an old letter, tears in his eyes, soft morning light; the writing is not readable.
+5-3: The grandfather wipes a tear while the old friend laughs, arms around each other's shoulders, in the workshop.
+5-4: The grandson closes the chest with three padlocks and holds one shiny new key toward the camera, proud smile, both old men behind him.
