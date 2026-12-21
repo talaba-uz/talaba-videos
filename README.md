@@ -110,3 +110,6 @@ Yuborishlar obunachi bo'lmaganlarga ko'rsatishda biroz ko'proq og'irlik qiladi (
 1) Rasmlar (ChatGPT, 9:16) → stories/<nom>/img/01.png ... ; ssenariy stories/<nom>/story.json ({"img","cap","chart","voice"} + oxirida ad).
 2) Ovoz+musiqa: story.json dan emoji/label/text qo'shilgan nusxa → `BG=tun MUSIC=hikoya VOICE=ASOSIY VOICE_KEY=.. SEED=.. python3 tools/make_video.py stories/<nom>/story_mv.json stories/<nom>/base.mp4`
 3) `python3 tools/story.py stories/<nom>/story.json stories/<nom>/img stories/<nom>/base.mp4 <chiqish>.mp4` (~3.5 daqiqa)
+
+## O'yin sahnalari (2026-12-21, anim.py)
+Sahnada `"timer":3,"pad":1.8` — emoji o'rnida doiraviy 3-2-1 sanoq va ovozdan keyin o'ylash vaqti; `"tone":"ok"|"bad"` — javob yorlig'i yashil/qizil. Namuna: scenes/d1221_1500_rostyolgon.json.

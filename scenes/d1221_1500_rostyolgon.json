@@ -1,0 +1,9 @@
+[
+ {"emoji":"🐠","label":"ROST YOKI YOLG'ON?","text":"Baliq xotirasi — atigi <b>3 soniya?</b>","voice":"Baliq xotirasi atigi uch soniya. Rostmi yoki yolg'on?"},
+ {"emoji":"⏳","timer":3,"pad":1.8,"label":"1-SAVOL","text":"✅ Rost<br>❌ Yolg'on","voice":"Tez javob bering!"},
+ {"emoji":"❌","tone":"bad","label":"YOLG'ON!","text":"Oltin baliq <b>oylab</b> eslab qoladi 🐠","voice":"Yolg'on! Oltin baliq o'rganganini oylab eslab qoladi."},
+ {"emoji":"🐙","timer":3,"pad":1.8,"label":"2-SAVOL — QIYINROQ","text":"Sakkizoyoqda<br><b>3 ta yurak</b> bor 🐙","voice":"Sakkizoyoqning uchta yuragi bor. Rostmi?"},
+ {"emoji":"✅","tone":"ok","label":"ROST!","text":"3 ta yurak va <b>ko'k qon!</b> 💙","voice":"Rost! Qoni esa ko'k rangda!"},
+ {"emoji":"📩","label":"YUBORING","text":"Do'stingiz <b>ikkalasini</b> topa oladimi? 🤔","voice":"Nechtasini topdingiz? Do'stingizga yuborib tekshiring!"},
+ {"ad":true,"text":"📚 Mustaqil ish yoki <b>slayd</b> kerakmi?","voice":"Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botga yozing!"}
+]

@@ -102,7 +102,7 @@ else:
     AF="highpass=f=80,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.5:g=3,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,aecho=0.8:0.6:35:0.08,loudnorm=I=-15:TP=-1.5,apad"
 for i, s in enumerate(spec):
         a = f"{work}/s{i}_vc.wav" if VOICE in VC else f"{work}/s{i}.mp3"
-        d = dur(a) + 0.35
+        d = dur(a) + 0.35 + float(s.get("pad",0))  # pad: o'ylash vaqti (o'yinlarda)
         n = int(d*30)
         subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-i",a,
             "-filter_complex",f"[0:v]scale=1188:2112,zoompan=z='min(1+on*0.0012,1.1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps=30,format=yuv420p[v];[1:a]{AF},atrim=0:{d:.3f}[a]",

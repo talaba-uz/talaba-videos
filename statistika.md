@@ -109,3 +109,15 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 09:00 qayta ishlangan "chamadon": 3.8 soatda 127 ko'rish (12-20 dagi 15:02 nusxasi ma'lumotda ko'rinmagan). Skip 56.7% va tomosha 5.8 s — birinchi animatsiyadan (62.2% / 5.0 s) biroz yaxshi, lekin like/ulashish hali 0.
 - 13:20 tajriba: birinchi HIKOYA videosi ("Non va tandir", 86 s, chizilgan rasmlar, "Siz qaysi o'g'ilsiz: 1 yoki 2?" savoli). Kuzatish: o'rtacha tomosha s, izohlar soni, share %; 18:00 bilan soatiga ko'rish solishtiriladi.
 - Izohlar: yangi yo'q (12:50 da yangi ma'lumot bilan tekshirildi). Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-21 14:50 (15:00 o'yin oldidan)
+| Video | Tur | Fon / musiqa | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Views/soat | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-21 13:20 "Non va tandir" | hikoya (86 s) | rasmlar / hikoya | HIKOYA | 130 | 118 | 0 | 0 | 0 | 14.8 | 56.0 | ~87 | 0 |
+| 12-21 09:00 chamadon | fakt/o'yin | qizil+qor / shchedryk | ANIMATSIYA | 128 | 115 | 0 | 0 | 0 | 5.7 | 57.0 | ~22 | 0 |
+| 12-20 18:00 Tanangiz hozir | trend | qon / pop | ANIMATSIYA | 103 | 98 | 0 | 0 | 0 | 5.0 | 62.2 | ~5 | 0 |
+- Qolgan videolar 12:50 dagidan o'zgarmagan. Profilga kirish / obunachi — API null; havola bosish 0. Sahifa reach: 12-20 — 490.
+- Hikoya: 1.5 soatda 130 ko'rish, o'rtacha tomosha 14.8 s — hozirgacha eng yuqorisi (oldingi eng yaxshisi 8.5 s), lekin video ham uzunroq (86 s, ya'ni ~17%). Skip 56% — boshqalar bilan deyarli bir xil. Like/ulashish hali 0.
+- 15:00 tajriba: "Rost yoki yolg'on" o'yini, 34 s (12-20 dagi 45 s o'yin skip 73%, 4.4 s edi). Savol birinchi soniyadan, yangi doiraviy 3-2-1 sanoq (anim.py "timer") va yashil/qizil javob yorlig'i ("tone"). Kuzatish: skip %, tomosha s, izohlar.
+- Manbalar: livescience.com/goldfish-memory.html (haftalar, oylar, hatto yillar), livescience.com/how-many-hearts-does-an-octopus-have (3 yurak, ko'k qon).
+- Izohlar: yangi yo'q (izoh keshi ~6 soat eski). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.

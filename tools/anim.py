@@ -2,7 +2,8 @@
 Usage: BG=... python3 anim.py scenes.json base.mp4 out.mp4
  - base.mp4 = make_video.py natijasi (sahna uzunliklari base_work/p{i}.mp4 dan olinadi, audio shu fayldan).
  - Har sahna: emoji "pop" bilan chiqadi, so'zlar birma-bir paydo bo'ladi, fon zarrachalari harakatlanadi, pastda jarayon chizig'i.
- - scenes.json da ixtiyoriy "counter": {"rate": soniyasiga son, "label": "..."} (birinchi elementda) — butun video davomida tepada jonli hisoblagich.
+ - scenes.json da ixtiyoriy "counter": {"rate": soniyasiga son, "label": "..."} (birinchi elementda),
+   sahnada "timer":3 — emoji o'rnida doiraviy 3-2-1 sanoq (make_video'da "pad":2 bilan o'ylash vaqti), "tone":"ok"|"bad" — yashil/qizil javob yorlig'i; counter — butun video davomida tepada jonli hisoblagich.
 """
 import json, sys, os, subprocess, html
 from playwright.sync_api import sync_playwright
@@ -28,7 +29,7 @@ cnt = spec[0].get("counter")
 scenes = []
 for s in spec:
     if s.get("ad"): scenes.append({"ad":1,"text":s["text"]})
-    else: scenes.append({"emoji":s["emoji"],"label":html.escape(s["label"]),"text":s["text"]})
+    else: scenes.append({"emoji":s["emoji"],"label":html.escape(s["label"]),"text":s["text"],"timer":s.get("timer",0),"tone":s.get("tone",""),"d":D[len(scenes)]})
 
 PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:M;src:url("%(font)s");font-weight:100 900}
@@ -46,6 +47,9 @@ html,body{margin:0;background:#000}
 .t{font-weight:900;font-size:90px;line-height:1.18}
 .t b{color:#facc15}
 .w{display:inline-block;margin:0 .13em}
+.l.ok{background:#22c55e;color:#fff}.l.bad{background:#ef4444;color:#fff}
+.tm{width:300px;height:300px;border-radius:50%%;display:flex;align-items:center;justify-content:center}
+.tm i{width:240px;height:240px;border-radius:50%%;background:#1a0510;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-size:160px;color:#facc15}
 .logo{width:400px;border-radius:50%%}
 #h{position:absolute;bottom:395px;left:0;right:0;font-weight:800;font-size:40px;color:#ffffffaa}
 #bn{position:absolute;bottom:290px;left:90px;right:90px;background:#facc15;color:#1a0510;font-weight:900;font-size:40px;padding:16px 20px;border-radius:22px;white-space:nowrap}
@@ -63,7 +67,7 @@ for(let i=0;i<46;i++){const d=document.createElement('div');d.className='p';cons
  P.push({d,x:Math.random()*1080,y:Math.random()*1920,v:(PART=='qor'?60:35)+Math.random()*90,a:Math.random()*6,o:.25+Math.random()*.5});document.getElementById('pp').appendChild(d)}
 function setScene(i){const s=S[i],st=document.getElementById('st');
  if(s.ad){st.innerHTML='<img class="logo" id="em" src="'+LOGO+'"><div class="t" id="tx" style="margin-top:60px">'+s.text+'</div><div class="l" id="lb" style="font-size:58px;white-space:nowrap">👉 Profilga kiring 🎁</div>';}
- else{st.innerHTML='<div class="e" id="em">'+s.emoji+'</div><div class="l" id="lb">'+s.label+'</div><div class="t" id="tx">'+s.text+'</div>';}
+ else{st.innerHTML=(s.timer?'<div class="tm" id="em"><i id="tn"></i></div>':'<div class="e" id="em">'+s.emoji+'</div>')+'<div class="l '+s.tone+'" id="lb">'+s.label+'</div><div class="t" id="tx">'+s.text+'</div>';}
  // so'zlarni bo'lish (b ichidagilarni ham)
  const tx=document.getElementById('tx');
  const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType==3){const f=document.createDocumentFragment();c.textContent.split(/(\\s+)/).forEach(w=>{if(!w.trim()){f.appendChild(document.createTextNode(' '));return}const sp=document.createElement('span');sp.className='w';sp.textContent=w;f.appendChild(sp)});c.replaceWith(f)}else walk(c)})};
@@ -73,6 +77,7 @@ const back=x=>{if(x<=0)return 0;if(x>=1)return 1;const c=1.9;return 1+(c+1)*Math
 function setT(i,t,g){ if(i!=cur){setScene(i);cur=i}
  const em=document.getElementById('em'),lb=document.getElementById('lb');
  em.style.transform='scale('+back(t/0.45)+') translateY('+(Math.sin(g*3)*12)+'px) rotate('+(Math.sin(g*2)*4)+'deg)';
+ if(S[i].timer){const d=S[i].d,n=S[i].timer,r=Math.max(0,Math.min(1,(d-t)/Math.min(d,n)));document.getElementById('tn').textContent=Math.max(1,Math.ceil(r*n));em.style.background='conic-gradient(#facc15 '+(r*360)+'deg,#ffffff33 0)';em.style.transform='scale('+back(t/0.45)*(1+0.07*Math.max(0,1-((d-t<n?n-(d-t):0)%%1)*5))+')';}
  lb.style.opacity=ease((t-0.15)/0.3); lb.style.transform='translateY('+(-40*(1-ease((t-0.15)/0.3)))+'px)';
  document.querySelectorAll('#tx .w').forEach((w,k)=>{const x=(t-0.3-k*0.09)/0.28;w.style.opacity=ease(x);w.style.transform='scale('+(0.4+0.6*back(x))+') translateY('+(30*(1-ease(x)))+'px)'});
  for(const p of P){let y=PART=='qon'?(p.y-p.v*g)%%1920:(p.y+p.v*g)%%1920;if(y<0)y+=1920;p.d.style.transform='translate('+(p.x+Math.sin(g*1.3+p.a)*40)+'px,'+(y-40)+'px)';p.d.style.opacity=p.o}
