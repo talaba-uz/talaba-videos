@@ -13,7 +13,7 @@ Label birinchi sahnada: "🧠 N-QISM / 6". Ovoz: faqat VOICE=ASOSIY. Fon: BG=bin
 | Qism | Mavzu | Fayl | Holat |
 |---|---|---|---|
 | 1 | Eshik effekti: xonaga kirib nega kelganini unutish | stories/miya/miya_eshik.mp4 (yakka video) | joylandi 2026-12-21 16:30 reel 18141466150658682 |
-| 2 | Ko'r nuqta | — | yasash kerak |
+| 2 | Ko'r nuqta | d1221_1900_kornuqta.mp4 (yakka video) | joylandi 2026-12-21 19:00 reel 18196938091412465 |
 | 3 | Fantom titrash | — | yasash kerak |
 | 4 | Soat effekti (xronostazis) | — | yasash kerak |
 | 5 | Baader-Meinhof (hamma joyda ko'rish) | — | yasash kerak |

@@ -7,7 +7,7 @@ Asosiy 4 video (9:00, 13:20, 15:00, 18:00) boshqa vazifada; bu ikki slot ularga 
 | Vaqt | Fayl | Tavsif 1-qatori | Holat |
 |---|---|---|---|
 | 16:30 | stories/miya/miya_eshik.mp4 (rasmli, 39 s) | 🚪 Xonaga kirib nega kelganingizni unutasizmi? Ayb sizda emas! 🤯 | joylandi 2026-12-21 16:30 reel 18141466150658682 + story 18099782774698346 |
-| 19:00 | d1221_1900_kornuqta.mp4 (animatsiya, 36 s, sinov: chap ko'zni yumib ✚ ga qarash) | 👁️ Ko'zingizda ko'r nuqta bor — hozir sinab ko'ring! 😳 | tayyor (egasi 12-21 tushdan keyin rasmli versiyani muhokama qiladi; jonli sessiya almashtirsa shu qatorni yangilaydi) |
+| 19:00 | d1221_1900_kornuqta.mp4 (animatsiya, 36 s, sinov: chap ko'zni yumib ✚ ga qarash) | 👁️ Ko'zingizda ko'r nuqta bor — hozir sinab ko'ring! 😳 | joylandi 2026-12-21 19:00 reel 18196938091412465 + story 17922958335541000 |
 Tavsif davomi: "📩 Do'stingizga yuboring — u ham sinab ko'rsin 😂" / "Sizda ham bo'ladimi? Izohda yozing 👇" / "🔔 Obuna bo'ling — har kuni yangi" / "📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a" / #miya #psixologiya #faktlar #bilasizmi #qiziqarlifaktlar #oʻzbekiston #uzbekistan #reels
 16:30 videosi oxirida "Bugun 19:00 da: ko'r nuqta" deyiladi — 19:00 videosi albatta chiqsin.
 
