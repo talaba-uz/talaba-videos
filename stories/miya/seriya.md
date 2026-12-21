@@ -1,6 +1,6 @@
 # Seriya: "Miya sizni aldaydi 🧠" — 6 qism (sahifa egasi tasdiqlagan, 2026-12-20)
-Jadval: har kuni 2 qism — 13:30 va 19:00 (Asia/Tashkent), asosiy 4 videoga QO'SHIMCHA. 2026-12-21 dan.
-- 12-21: 13:30 → 1-qism, 19:00 → 2-qism; 12-22: 3, 4; 12-23: 5, 6.
+Jadval: har kuni 2 qism — 16:30 va 19:00 (Asia/Tashkent), asosiy 4 videoga QO'SHIMCHA. 2026-12-21 dan.
+- 12-21: 16:30 → 1-qism, 19:00 → 2-qism; 12-22: 3, 4; 12-23: 5, 6.
 Har qism ~25-35 s, oxirida keyingi qismga ilmoq ("2-qismda: ..."), keyin do'stga yuborish chaqiruvi, oxirida qisqa reklama (narxsiz).
 Label birinchi sahnada: "🧠 N-QISM / 6". Ovoz: faqat VOICE=ASOSIY. Fon: BG=binafsha PART=yulduz, MUSIC=pop (seriya bir xil ko'rinsin).
 
