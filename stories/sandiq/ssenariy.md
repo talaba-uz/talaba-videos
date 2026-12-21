@@ -1,3 +1,5 @@
+> **BEKOR (2026-12-21):** 5 qismli yangi varianti seriya/2026-12-22_sandiq_siri da. Bu yerdan joylama.
+
 # Seriya: "SANDIQ SIRI 🔒" — 6 qismli davomli hikoya (sahifa egasi so'ragan, 2026-12-20)
 Maqsad: har qism ENG QIZIQ joyida uziladi → obunachi keyingi qismni kutadi va obuna bo'ladi.
 Qahramonlar (ismsiz): YIGIT (shahar yigiti, ~20 yosh, jigarrang hudi, do'ppi), BOBO (oq soqol, yumaloq ko'zoynak, yo'l-yo'l chopon, do'ppi),

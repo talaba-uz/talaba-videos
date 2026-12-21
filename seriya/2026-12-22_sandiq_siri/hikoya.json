@@ -1,0 +1,905 @@
+{
+ "nom": "SANDIQ SIRI",
+ "sana": "2026-12-22",
+ "hashtag": "#hikoya #sandiqsiri #serial #davomi #qiziqarli #ibratlihikoya #oʻzbekiston #uzbekistan #reels",
+ "qismlar": [
+  {
+   "vaqt": "09:00",
+   "mavzu": "Bobo nabirasini shoshilinch chaqiradi va 50 yildan beri ochilmagan, uchta qulfli sandiqni ko'rsatadi. Kalitlardan biri esa hali yasalmagan...",
+   "savol": "Sizningcha, sandiq ichida nima bor?",
+   "sahnalar": [
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 900,
+       "s": 1.3,
+       "glow": 0.6
+      }
+     ],
+     "cap": "Bu sandiq <b>50 yil</b> ochilmagan!",
+     "voice": "Bu sandiq ellik yildan beri ochilmagan. Ichida nima borligini hech kim bilmaydi.",
+     "sfx": "boom"
+    },
+    {
+     "bg": "qishloq",
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 760,
+       "s": 1.25,
+       "mood": "xavotir"
+      }
+     ],
+     "cap": "Bobom meni <b>shoshilinch</b> chaqirdi",
+     "voice": "Bobom meni shahardan shoshilinch chaqirdi. Sababini aytmadi."
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 300,
+       "y": 660,
+       "s": 1.05,
+       "mood": "jiddiy",
+       "r": [
+        190,
+        330
+       ]
+      },
+      {
+       "who": "yigit",
+       "x": 810,
+       "y": 690,
+       "s": 1,
+       "mood": "hayrat"
+      }
+     ],
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 560,
+       "y": 1130,
+       "s": 0.8
+      }
+     ],
+     "cap": "Eski ustaxonada <b>sirli sandiq</b>",
+     "voice": "Eski ustaxonasiga olib kirib, shu sandiqni ko'rsatdi."
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 850,
+       "s": 2.0,
+       "glow": 0.2
+      }
+     ],
+     "cap": "<b>Uchta qulf.</b> Kalitlari qani?",
+     "voice": "Unda uchta qulf bor edi. Kalitlari qani, deb so'radim."
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 700,
+       "s": 1.4,
+       "mood": "gap",
+       "r": [
+        250,
+        60
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "kalit",
+       "x": 890,
+       "y": 690,
+       "s": 0.9,
+       "rot": -90
+      }
+     ],
+     "cap": "“Biri menda. Biri — <b>do'stimda”</b>",
+     "voice": "Bittasi menda, dedi bobom. Bittasi — ellik yil oldin ketib qolgan do'stimda.",
+     "gap": 0
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 720,
+       "s": 1.5,
+       "mood": "hayrat"
+      }
+     ],
+     "cap": "“Uchinchisi... <b>hali yasalmagan”</b> 😳",
+     "voice": "Uchinchisi esa... hali yasalmagan!",
+     "sfx": "boom",
+     "gap": -1
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 740,
+       "s": 1.6,
+       "mood": "jiddiy",
+       "r": [
+        215,
+        -150
+       ],
+       "point": 1
+      }
+     ],
+     "cap": "“Bitta <b>shartim</b> bor. Hech kim chidamagan”",
+     "voice": "Ochmoqchi bo'lsang, bitta shartim bor, dedi u. Bunga hali hech kim chidamagan.",
+     "gap": 0
+    },
+    {
+     "cliff": 1,
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 850,
+       "s": 1.45,
+       "mood": "hayrat"
+      }
+     ],
+     "cap": "Qanday shart? 👀",
+     "voice": "Qanday shart ekan? Davomi bugun, ikkinchi qismda! Obuna bo'ling!",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "vaqt": "13:20",
+   "mavzu": "Sandiqni ochish sharti: 7 kun telefonsiz yashash. Oltinchi kuni yigit eski surat topadi, orqasidagi sana esa — ertaga!",
+   "savol": "Siz 7 kun telefonsiz chiday olasizmi?",
+   "sahnalar": [
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 290,
+       "y": 690,
+       "s": 1.1,
+       "mood": "jiddiy",
+       "r": [
+        200,
+        120
+       ]
+      },
+      {
+       "who": "yigit",
+       "x": 800,
+       "y": 700,
+       "s": 1.1,
+       "mood": "hayrat"
+      }
+     ],
+     "props": [
+      {
+       "k": "telefon",
+       "x": 540,
+       "y": 830,
+       "s": 1.1,
+       "x_": 1
+      }
+     ],
+     "cap": "Shart: <b>7 kun telefonsiz!</b> 📵",
+     "voice": "Shart shunday edi: yetti kun telefonsiz yashaysan!",
+     "sfx": "boom",
+     "gap": 0
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 720,
+       "s": 1.45,
+       "mood": "xafa"
+      }
+     ],
+     "cap": "1-kun: qo'lim o'zi <b>cho'ntagimga</b> borardi 😩",
+     "voice": "Telefonimni berdim. Birinchi kuni qo'lim o'zi cho'ntagimga borardi."
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 660,
+       "s": 1.2,
+       "mood": "charchoq",
+       "l": [
+        -60,
+        330
+       ],
+       "r": [
+        70,
+        330
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "randa",
+       "x": 540,
+       "y": 1110,
+       "s": 1.1
+      }
+     ],
+     "cap": "Kechgacha <b>yog'och randaladim</b>",
+     "voice": "Ertalabdan kechgacha yog'och randaladim. Qo'llarim qavarib ketdi."
+    },
+    {
+     "bg": "ustaxona",
+     "tun": 1,
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 690,
+       "s": 1.35,
+       "mood": "kulgi",
+       "l": [
+        -60,
+        320
+       ],
+       "r": [
+        70,
+        320
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "randa",
+       "x": 540,
+       "y": 1130,
+       "s": 1.1
+      }
+     ],
+     "cap": "5-kun: telefonni <b>eslamay qo'ydim</b>",
+     "voice": "Beshinchi kuni esa telefonni eslamay qo'ydim."
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "surat",
+       "x": 540,
+       "y": 820,
+       "s": 1.5
+      }
+     ],
+     "cap": "Tortmadan <b>eski surat</b> chiqdi",
+     "voice": "Oltinchi kuni tortmadan eski surat topdim. Unda yosh bobom, notanish yigit va shu sandiq."
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "suratorqa",
+       "x": 540,
+       "y": 820,
+       "s": 1.5,
+       "t": [
+        "50 yildan keyin",
+        "shu yerda",
+        "uchrashamiz"
+       ]
+      }
+     ],
+     "cap": "Orqasida <b>yozuv</b> bor edi",
+     "voice": "Orqasida yozilgan edi: ellik yildan keyin, shu yerda uchrashamiz."
+    },
+    {
+     "bg": "ustaxona",
+     "tun": 1,
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 720,
+       "s": 1.6,
+       "mood": "hayrat"
+      }
+     ],
+     "cap": "O'sha kun — <b>ERTAGA!</b> 😱",
+     "voice": "Sanaga qaradim-u, qotib qoldim. O'sha kun — ertaga!",
+     "sfx": "boom"
+    },
+    {
+     "cliff": 1,
+     "bg": "qora",
+     "props": [
+      {
+       "k": "surat",
+       "x": 540,
+       "y": 820,
+       "s": 1.5
+      }
+     ],
+     "cap": "Do'sti keladimi? 👀",
+     "voice": "Do'sti tirikmi? Keladimi? Davomi uchinchi qismda!",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "vaqt": "15:00",
+   "mavzu": "50 yil kutilgan kun keldi. Bobo choyxonada do'stini kutadi, lekin hech kim yo'q. Kechqurun esa oxirgi avtobus to'xtaydi...",
+   "savol": "Avtobusdan kim tushdi deb o'ylaysiz?",
+   "sahnalar": [
+    {
+     "bg": "choyxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 700,
+       "s": 1.4,
+       "mood": "kulgi"
+      }
+     ],
+     "cap": "<b>50 yil</b> kutilgan kun keldi",
+     "voice": "Ellik yil kutilgan kun keldi!",
+     "sfx": "boom"
+    },
+    {
+     "bg": "choyxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 620,
+       "s": 1.2,
+       "mood": "kulgi",
+       "r": [
+        150,
+        330
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "choy",
+       "x": 540,
+       "y": 1120,
+       "s": 1.15,
+       "steam": 1
+      }
+     ],
+     "cap": "Ikki piyola choy: <b>unga va do'stiga</b>",
+     "voice": "Bobom yangi choponini kiyib, ikki piyola choy quydi."
+    },
+    {
+     "bg": "choyxona",
+     "kech": 1,
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 620,
+       "s": 1.2,
+       "mood": "xavotir"
+      }
+     ],
+     "props": [
+      {
+       "k": "choy",
+       "x": 540,
+       "y": 1120,
+       "s": 1.15
+      }
+     ],
+     "cap": "Choy sovidi. <b>Hech kim yo'q</b>",
+     "voice": "Tush bo'ldi. Hech kim kelmadi. Choy sovidi, u yangisini damladi."
+    },
+    {
+     "bg": "choyxona",
+     "tun": 1,
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 540,
+       "y": 720,
+       "s": 1.6,
+       "mood": "yosh"
+      }
+     ],
+     "cap": "“<b>Kelmadi...”</b> 💔",
+     "voice": "Kech bo'ldi. Kelmadi, dedi bobom sekin. Ko'zida ilk bor yosh ko'rdim."
+    },
+    {
+     "bg": "yol",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 330,
+       "y": 820,
+       "s": 0.95,
+       "mood": "xafa"
+      },
+      {
+       "who": "yigit",
+       "x": 760,
+       "y": 820,
+       "s": 0.95,
+       "mood": "xavotir"
+      }
+     ],
+     "props": [
+      {
+       "k": "chiroqlar",
+       "x": 540,
+       "y": 560,
+       "s": 0.6
+      }
+     ],
+     "cap": "Shu payt yo'lda <b>chiroq...</b>",
+     "voice": "Uyga qaytayotganimizda, qorong'i yo'lda chiroq ko'rindi."
+    },
+    {
+     "bg": "yol",
+     "props": [
+      {
+       "k": "avtobus",
+       "x": 540,
+       "y": 840,
+       "s": 1.15
+      }
+     ],
+     "cap": "<b>Oxirgi avtobus</b> to'xtadi 🚌",
+     "voice": "Oxirgi avtobus to'xtadi. Eshigi sekin ochildi."
+    },
+    {
+     "bg": "yol",
+     "props": [
+      {
+       "k": "nur",
+       "x": 540,
+       "y": 760,
+       "s": 1
+      }
+     ],
+     "chars": [
+      {
+       "who": "siluet",
+       "x": 480,
+       "y": 700,
+       "s": 1.3,
+       "r": [
+        290,
+        200
+       ],
+       "hassa": 1
+      }
+     ],
+     "cap": "Qo'lida <b>hassa...</b>",
+     "voice": "Undan hassa tutgan bir odam tushdi. Bobomning qo'lidan kaliti tushib ketdi!",
+     "sfx": "boom"
+    },
+    {
+     "cliff": 1,
+     "bg": "yol",
+     "props": [
+      {
+       "k": "nur",
+       "x": 540,
+       "y": 760,
+       "s": 1.2
+      }
+     ],
+     "chars": [
+      {
+       "who": "siluet",
+       "x": 480,
+       "y": 850,
+       "s": 1.45,
+       "r": [
+        290,
+        200
+       ],
+       "hassa": 1
+      }
+     ],
+     "cap": "U kim edi? 👀",
+     "voice": "U kim edi? Davomi to'rtinchi qismda!",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "vaqt": "16:30",
+   "mavzu": "Ikki do'st 50 yildan keyin uchrashadi, ikkita qulf ochiladi. Uchinchi kalitni esa yigitning o'zi yasashi kerak — va qopqoq ochiladi!",
+   "savol": "Ichidan nima chiqadi? Oxirgi taxminingiz!",
+   "sahnalar": [
+    {
+     "bg": "yol",
+     "props": [
+      {
+       "k": "nur",
+       "x": 540,
+       "y": 700,
+       "s": 1.3
+      }
+     ],
+     "chars": [
+      {
+       "who": "dost",
+       "x": 365,
+       "y": 720,
+       "s": 1.15,
+       "mood": "yosh",
+       "r": [
+        260,
+        170
+       ]
+      },
+      {
+       "who": "bobo",
+       "x": 725,
+       "y": 720,
+       "s": 1.15,
+       "mood": "yosh",
+       "l": [
+        -260,
+        170
+       ]
+      }
+     ],
+     "cap": "“Kechir, do'stim. <b>Kechikdim”</b> 🥹",
+     "voice": "Kechir, do'stim, ozgina kechikdim, dedi u. Ikki chol quchoqlashib yig'ladi.",
+     "gap": 0
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "dost",
+       "x": 500,
+       "y": 700,
+       "s": 1.4,
+       "mood": "kulgi",
+       "r": [
+        270,
+        60
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "kalit",
+       "x": 880,
+       "y": 690,
+       "s": 0.9,
+       "rot": -90,
+       "zang": 1
+      }
+     ],
+     "cap": "U kalitni <b>50 yil asragan!</b> 🔑",
+     "voice": "Do'sti cho'ntagidan zanglagan kalitni oldi. Ellik yil asragan ekan!"
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 850,
+       "s": 2.0,
+       "locks": "oyo",
+       "glow": 0.4
+      }
+     ],
+     "cap": "Chiq! Chiq! <b>Uchinchisi yopiq</b>",
+     "voice": "Birinchi qulf ochildi. Ikkinchisi ham ochildi. Uchinchisi esa yopiq.",
+     "sfx": "click2"
+    },
+    {
+     "bg": "ustaxona",
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 300,
+       "y": 710,
+       "s": 1.15,
+       "mood": "kulgi"
+      },
+      {
+       "who": "dost",
+       "x": 780,
+       "y": 710,
+       "s": 1.15,
+       "mood": "kulgi"
+      }
+     ],
+     "cap": "“Uchinchisini <b>SEN yasaysan!”</b>",
+     "voice": "Ikkalasi menga qaradi: uchinchi kalitni sen yasaysan!",
+     "sfx": "boom",
+     "gap": 0
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "singan",
+       "x": 540,
+       "y": 820,
+       "s": 1.7
+      }
+     ],
+     "cap": "Birinchi kalitim <b>sindi</b> 💔",
+     "voice": "Birinchi kalitim sindi. Ikkinchisi qulfga kirmadi.",
+     "sfx": "click"
+    },
+    {
+     "bg": "ustaxona",
+     "tun": 1,
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 690,
+       "s": 1.4,
+       "mood": "jiddiy",
+       "l": [
+        -70,
+        300
+       ],
+       "r": [
+        80,
+        290
+       ]
+      }
+     ],
+     "props": [
+      {
+       "k": "kalit",
+       "x": 540,
+       "y": 1110,
+       "s": 1.0,
+       "rot": 0,
+       "spark": 1
+      }
+     ],
+     "cap": "Tun bo'yi <b>to'xtamadim</b>",
+     "voice": "Tun bo'yi egovladim. Tongda oxirgi kalit tayyor bo'ldi."
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 850,
+       "s": 2.0,
+       "locks": "ooo",
+       "glow": 0.8
+      },
+      {
+       "k": "kalit",
+       "x": 540,
+       "y": 1060,
+       "s": 0.8,
+       "rot": -90,
+       "burash": 1
+      }
+     ],
+     "cap": "Sekin buradim va... <b>CHIQ!</b>",
+     "voice": "Uni qulfga soldim. Sekin buradim va... ochildi!",
+     "sfx": "click"
+    },
+    {
+     "cliff": 1,
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 960,
+       "s": 1.5,
+       "locks": "ooo",
+       "open": 1,
+       "glow": 1.6
+      }
+     ],
+     "cap": "Ichida nima bor? 😱",
+     "voice": "Qopqoq ko'tarildi. Ichiga qaradik-u, hammamiz jim qoldik. U yerda nima bor edi? Final — bugun kechqurun!",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "vaqt": "18:00",
+   "final": 1,
+   "mavzu": "FINAL: sandiq ochildi, lekin ichida oltin yo'q. Bitta xat bor — u hali tug'ilmagan odamga yozilgan...",
+   "savol": "Ikkinchi kalitni kimga berardingiz? Belgilang!",
+   "sahnalar": [
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 960,
+       "s": 1.5,
+       "locks": "ooo",
+       "open": 1,
+       "glow": 1.2
+      }
+     ],
+     "cap": "Sandiqda <b>oltin yo'q edi!</b>",
+     "voice": "Sandiqda oltin yo'q edi. Pul ham yo'q edi!",
+     "sfx": "boom"
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "xat",
+       "x": 540,
+       "y": 820,
+       "s": 1.5,
+       "t": [
+        "Uchinchi kalitni",
+        "yasagan kishiga"
+       ]
+      }
+     ],
+     "cap": "Faqat asboblar va <b>bitta xat</b>",
+     "voice": "Faqat eski asboblar va bitta xat. Ustida yozilgan: uchinchi kalitni yasagan kishiga."
+    },
+    {
+     "bg": "ustaxona",
+     "tong": 1,
+     "chars": [
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 720,
+       "s": 1.6,
+       "mood": "hayrat"
+      }
+     ],
+     "cap": "Xat <b>MENGA</b> yozilgan! 😳",
+     "voice": "Ya'ni... menga! Axir bu xat men tug'ilmasimdan ancha oldin yozilgan!",
+     "sfx": "boom"
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "varaq",
+       "x": 540,
+       "y": 810,
+       "s": 1.5,
+       "t": [
+        "Seni hali",
+        "tanimaymiz. Lekin",
+        "buni o'qiyotgan",
+        "bo'lsang — demak,",
+        "hunar o'lmabdi."
+       ]
+      }
+     ],
+     "cap": "“Demak, <b>hunar o'lmabdi”</b>",
+     "voice": "O'qidim: seni hali tanimaymiz. Lekin bu xatni o'qiyotgan bo'lsang, demak, hunar o'lmabdi."
+    },
+    {
+     "bg": "qora",
+     "props": [
+      {
+       "k": "varaq",
+       "x": 540,
+       "y": 810,
+       "s": 1.5,
+       "t": [
+        "Oltin tugaydi.",
+        "Hunar qoladi.",
+        "Do'st esa",
+        "50 yil kutadi."
+       ]
+      }
+     ],
+     "cap": "“Do'st esa <b>50 yil kutadi”</b> 🥹",
+     "voice": "Oltin tugaydi. Hunar qo'lingda qoladi. Haqiqiy do'st esa ellik yil ham kutadi."
+    },
+    {
+     "bg": "ustaxona",
+     "tong": 1,
+     "chars": [
+      {
+       "who": "bobo",
+       "x": 260,
+       "y": 690,
+       "s": 0.98,
+       "mood": "yosh"
+      },
+      {
+       "who": "dost",
+       "x": 820,
+       "y": 690,
+       "s": 0.98,
+       "mood": "kulgi"
+      },
+      {
+       "who": "yigit",
+       "x": 540,
+       "y": 800,
+       "s": 1.05,
+       "mood": "kulgi"
+      }
+     ],
+     "cap": "Telefonimni <b>so'ramadim ham</b>",
+     "voice": "Bobom yig'lardi, do'sti kulardi. Men esa telefonimni so'ramadim ham."
+    },
+    {
+     "bg": "ustaxona",
+     "tong": 1,
+     "props": [
+      {
+       "k": "sandiq",
+       "x": 540,
+       "y": 900,
+       "s": 1.6,
+       "glow": 0.6
+      }
+     ],
+     "cap": "Yangi xat. <b>Yana 50 yilga</b> 🔒",
+     "voice": "Sandiqqa yangi xat soldik va uni yana uchta qulf bilan yopdik. Ellik yildan keyin ochiladi.",
+     "sfx": "click"
+    },
+    {
+     "cliff": 1,
+     "bg": "qora",
+     "props": [
+      {
+       "k": "kalit",
+       "x": 540,
+       "y": 800,
+       "s": 2.0,
+       "rot": 0,
+       "glow": 1
+      }
+     ],
+     "cap": "Ikkinchi kalit <b>kimda bo'lsin?</b> 🔑",
+     "voice": "Bitta kalit menda. Ikkinchisi kimda bo'lsin? Ellik yil kutadigan do'stingizga yuboring!"
+    }
+   ]
+  }
+ ],
+ "muqova": {
+  "bg": "qora",
+  "props": [
+   {
+    "k": "sandiq",
+    "x": 540,
+    "y": 1010,
+    "s": 1.45,
+    "glow": 1
+   }
+  ]
+ }
+}
