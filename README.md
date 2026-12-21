@@ -51,6 +51,7 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 ## TAYYOR VIDEO NAVBATI (avtomatik vazifa shu yerga qaraydi)
 > **2026-12-22 DAN YANGI REJIM: kuniga 5 video = bitta hikoyaning 5 qismi. Qoidalar: seriya/README.md (o'qish shart).** Vazifa matnidagi "9:00 fakt / 13:20 asosiy / 15:00 o'yin / 18:00 trend" rejasi 12-21 bilan tugadi, endi faqat zaxira. Quyidagi qatorda fayl bo'lsa — AYNAN shuni joyla.
 > Joylashda: cover_url = muqovaN.jpg (thumb_offset BERMA), caption = tavsifN.txt matni aynan, keyin story.
+> **QAYTA JOYLASH (egasi, 2026-12-21 kech), hikoya rejasi O'ZGARMAYDI:** 12-22 soat 8:00 da 16:30/18:00/19:00 dagi 3 video tekshiriladi; hali ham ko'rish 0 bo'lsa, tuzatilgan nusxalari 10:30 (d1222_eshik_v2.mp4), 11:30 (d1222_uzuntun_v2.mp4), 12:30 (d1222_kornuqta_v2.mp4) da chiqadi. Buni ALOHIDA jonli sessiya qiladi, boshqa vazifalar bu 3 faylga tegmasin.
 - joylanadi: 2026-12-22 09:00 — seriya/2026-12-22_sandiq_siri/qism1.mp4 (HIKOYA "Sandiq siri" 1/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova1.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif1.txt)
 - joylanadi: 2026-12-22 13:20 — seriya/2026-12-22_sandiq_siri/qism2.mp4 (HIKOYA "Sandiq siri" 2/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova2.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif2.txt)
 - joylanadi: 2026-12-22 15:00 — seriya/2026-12-22_sandiq_siri/qism3.mp4 (HIKOYA "Sandiq siri" 3/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova3.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif3.txt)
