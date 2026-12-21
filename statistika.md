@@ -96,3 +96,16 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Hamma 12-20 videosi ~90-118 ko'rishda to'xtadi: birinchi auditoriyadan keyin tarqalmayapti. Bugun: 13:20 hikoya (Non va tandir), har videoda hook birinchi soniyada, postlar orasi kengroq.
 - Izohlar: yangi yo'q ("💩" avval ko'rilgan, javobsiz). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
 - 12-21 9:00 tajriba: 0 ko'rish olgan "chamadon" mavzusi animatsiya + "Qaysi davlat? 3 soniya" o'yini bilan qayta (qizil+qor, shchedryk, 31 s). Taqqoslash: skip % va tomosha s (12-20 animatsiyasi 59.6% / 5.3 s). Tuzatildi: yorliq "10 KUN" emas "11 KUN" (12-19=13, 12-20=12 sanog'iga mos), v3 fayl.
+
+## Tezkor — 2026-12-21 12:50 (13:20 asosiy video oldidan)
+| Video | Tur | Fon / musiqa | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Views/soat | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-21 09:00 chamadon (odatlar_v3) | fakt/o'yin | qizil+qor / shchedryk | ANIMATSIYA | 127 | 114 | 0 | 0 | 0 | 5.8 | 56.7 | ~33 | 0 |
+| 12-20 18:00 Tanangiz hozir | trend | qon / pop | ANIMATSIYA | 103 | 98 | 0 | 0 | 0 | 5.0 | 62.2 | ~5 | 0 |
+| 12-20 13:00 Qaysi biri yolg'on | o'yin | ko'k / quiz | statik | 118 | 97 | 0 | 0 | 0 | 4.4 | 73.3 | ~5 | 0 |
+| 12-20 09:00 qor | fakt | ko'k / yangiyil | statik | 114 | 105 | 0 | 0 | 0 | 5.8 | 56.7 | ~4 | 0 |
+| 12-19 13:21 trend "Yangi yilga 13 kun" | trend | ko'k / lofi | statik | 1136 | 998 | 13 | 3 | 1 | 8.5 | 52.0 | ~24 | 3 |
+- Qolgan 12-19/12-20 videolari ertalabkidan o'zgarmagan. Profilga kirish / obunachi — API null; havola bosish 12-20 gacha 0. Sahifa reach: 12-19 — 1194, 12-20 — 489.
+- 09:00 qayta ishlangan "chamadon": 3.8 soatda 127 ko'rish (12-20 dagi 15:02 nusxasi ma'lumotda ko'rinmagan). Skip 56.7% va tomosha 5.8 s — birinchi animatsiyadan (62.2% / 5.0 s) biroz yaxshi, lekin like/ulashish hali 0.
+- 13:20 tajriba: birinchi HIKOYA videosi ("Non va tandir", 86 s, chizilgan rasmlar, "Siz qaysi o'g'ilsiz: 1 yoki 2?" savoli). Kuzatish: o'rtacha tomosha s, izohlar soni, share %; 18:00 bilan soatiga ko'rish solishtiriladi.
+- Izohlar: yangi yo'q (izohlar keshi ~22 soat eski). Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
