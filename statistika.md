@@ -77,3 +77,22 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Windsor kesh ~9 soat eski (yangilash rejada yo'q) — 12-20 videolari yangi ma'lumotda yo'q; 12-19 trend 1125 ko'rish.
 - Izohlar: yangi yo'q (12-19 trend ostidagi "💩" — javob berilmadi). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
 - 18:00 tajriba: birinchi animatsiyali video (tools/anim.py, qon foni, jonli hisoblagich, MUSIC=pop, 37 s) — "Yangi yil"siz umumiy mavzu (inson tanasi). Kuzatish: skip % (bugungi 57-84% bilan) va o'rtacha tomosha s (hisoblagich ushlab turadimi), share %.
+
+## Kunlik xulosa — 2026-12-20 (yozildi 2026-12-21 08:50, yangi ma'lumot)
+| Video | Tur | Fon / musiqa | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Views/soat | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-19 13:21 trend "Yangi yilga 13 kun" | trend | ko'k / lofi | statik | 1136 | 998 | 13 | 3 | 1 | 8.5 | 52.0 | ~26 | 3 |
+| 12-19 11:18 Reja vs Haqiqat | kulgili | ko'k / lofi | statik | 229 | 214 | 2 | 1 | 0 | 7.7 | 59.6 | ~5 | 0 |
+| 12-19 11:03 banan/Eyfel/Venera | fakt | ko'k / lofi | statik | 129 | 115 | 1 | 0 | 0 | 8.1 | 52.1 | ~3 | 0 |
+| 12-20 09:00 qor | fakt | ko'k / yangiyil | statik | 114 | 105 | 0 | 0 | 0 | 5.8 | 56.7 | ~5 | 0 |
+| 12-20 12:31 Termiz konsert | e'lon | ko'k / yangiyil | statik | 112 | 92 | 0 | 0 | 0 | 4.6 | 72.5 | ~6 | 0 |
+| 12-20 13:00 Qaysi biri yolg'on | o'yin | ko'k / quiz | statik | 118 | 97 | 0 | 0 | 0 | 4.4 | 73.3 | ~6 | 0 |
+| 12-20 13:58 xizmat reklamasi | reklama | ko'k / lofi | statik | 110 | 92 | 0 | 0 | 0 | 2.4 | 86.6 | ~6 | 0 |
+| 12-20 18:00 Tanangiz hozir (id 18650626513000556) | trend | qon / pop | ANIMATSIYA | 93 | 89 | 0 | 0 | 0 | 5.3 | 59.6 | ~6 | 0 |
+- 12-20 videolari jami: 547 ko'rish, ulashish 0, like 0, saqlash 0, izoh 0. Havola bosish, profil ko'rish, obunachi: API 0 (bu qiymatlar ishonchsiz bo'lishi mumkin).
+- Ma'lumotda yo'q: 15:02 odatlar (18125135123087966) va 18:00 ning ikkinchi nusxasi (18066038102574120). DIQQAT: joylanganlar.md da 18650626513000556 "o'chirilgan dublikat" deyilgan, API esa aynan uni qaytaryapti, 18066038102574120 ni emas — demak ehtimol ilovada ikkinchisi o'chirilgan. Ikkalasi ham bir xil video.
+- Animatsiya (1 ta video): skip 59.6%, tomosha 5.3 s — o'sha kundagi o'yin/e'lon/reklamadan (72-87%) yaxshi, qor faktidan (56.7%) biroz yomon. Bitta video bilan xulosa qilib bo'lmaydi; ko'rish hali oshmadi (93).
+- Vaqt: 13:20 (1136, 12-19) va 18:00 (93, 12-20) — har biridan bittadan, mavzulari ham boshqa; sinov bugundan boshlanadi.
+- Hamma 12-20 videosi ~90-118 ko'rishda to'xtadi: birinchi auditoriyadan keyin tarqalmayapti. Bugun: 13:20 hikoya (Non va tandir), har videoda hook birinchi soniyada, postlar orasi kengroq.
+- Izohlar: yangi yo'q ("💩" avval ko'rilgan, javobsiz). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+- 12-21 9:00 tajriba: 0 ko'rish olgan "chamadon" mavzusi animatsiya + "Qaysi davlat? 3 soniya" o'yini bilan qayta (qizil+qor, shchedryk, 31 s). Taqqoslash: skip % va tomosha s (12-20 animatsiyasi 59.6% / 5.3 s). Tuzatildi: yorliq "10 KUN" emas "11 KUN" (12-19=13, 12-20=12 sanog'iga mos), v3 fayl.

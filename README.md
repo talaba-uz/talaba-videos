@@ -62,7 +62,7 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 
   #hikoya #ibratlihikoya #hayotiyhikoya #motivatsiya #hunar #non #oʻzbekiston #uzbekistan #reels
 
-- joylanadi: 2026-12-21 09:00 — d1221_odatlar_v2.mp4 (sahifa egasi so'radi: 12-20 15:00 dagi "chamadon" videosi 0 ko'rish oldi, boshqacha qilib qayta yasaldi — animatsiya, qizil+qor, shchedryk, "Qaysi davlat? 3 soniya" o'yin elementi, 31 s). Yangi video yasama, 9:00 da aynan shuni joyla (Reels + story), thumb_offset=1500. Bu kunning yagona Yangi yil videosi.
+- joylanadi: 2026-12-21 09:00 — d1221_odatlar_v3.mp4 (v2 dagi "10 KUN" yorlig'i "11 KUN" ga tuzatildi) (sahifa egasi so'radi: 12-20 15:00 dagi "chamadon" videosi 0 ko'rish oldi, boshqacha qilib qayta yasaldi — animatsiya, qizil+qor, shchedryk, "Qaysi davlat? 3 soniya" o'yin elementi, 31 s). Yangi video yasama, 9:00 da aynan shuni joyla (Reels + story), thumb_offset=1500. Bu kunning yagona Yangi yil videosi.
   Tavsif:
   📩 Sayohatni orzu qiladigan do'stingizga yuboring — chamadonini tayyorlasin! 🧳😂
   Qaysi davlat ekanini topdingizmi? Izohda yozing 👇
