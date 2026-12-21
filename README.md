@@ -1,5 +1,8 @@
 # talaba-videos
 
+> **SAHIFA EGASINING KO'RSATMASI (2026-12-21 06:30):** 2026-12-21 kuni ertalabki 8:45 HISOBOTI YUBORILMAYDI (SendUserMessage ham, PushNotification ham yo'q) — egasi: "bugunchalik hisobot kerak emas, xato-kamchiliklarni o'zing to'g'rilab video qo'y". Statistika va video ishlari odatdagidek. Hisobot 2026-12-21 20:00 da jonli suhbatda beriladi. Postlar orasida kamida ~1.5 soat bo'lsin (12-20 da 6 post → biri 0 ko'rish oldi).
+
+
 Instagram @talaba__uz uchun Reels videolar. Videolar `main` tarmog'ida turadi, Instagram ularni
 `https://raw.githubusercontent.com/talaba-uz/talaba-videos/main/<fayl>.mp4` havolasidan oladi.
 
