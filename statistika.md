@@ -138,3 +138,17 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 | 16:30 miya (eshik) | 0 | 0 | 0 | — | — |
 | 18:00 eng uzun tun (5 daqiqa bo'ldi) | 0 | 0 | 0 | — | — |
 - 16:30 videosi 95 daqiqada 0 (13:20 videosi shuncha vaqtda 130 olgan edi) — kontent emas, tarqatish boshlanmagan. Fayl formati boshqalar bilan bir xil. Taxmin (isbotlanmagan): kunlik postlar zich; 12-20 da ham 15:02 dagi 5-post 0 olgan, lekin 18:00 dagisi 103 oldi.
+
+## Kunlik xulosa — 2026-12-21 20:00 (egasi bilan kelishilgan kechki hisobot)
+| Vaqt | Video | Ko'rinish | Views | Reach | Share | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|
+| 09:00 | chamadon v2 | animatsiya (qizil+qor, shchedryk) | 128 | 115 | 0 | 5.7 | 57 |
+| 13:20 | Non va tandir | HIKOYA, 86 s | 141 | 126 | 0 | 15.6 | 54.5 |
+| 15:00 | Rost yoki yolg'on | animatsiya o'yin, 34 s | 122 | 102 | 1 | 6.8 | 65 |
+| 16:30 | miya: eshik effekti | rasmli, 39 s | 0 (3.5 soatda) | 0 | 0 | — | — |
+| 18:00 | eng uzun tun | animatsiya, kosmos | 0 (2 soatda) | 0 | 0 | — | — |
+| 19:00 | ko'r nuqta | animatsiya, zumrad | 1 (1 soatda) | 1 | 0 | — | — |
+- ASOSIY XULOSA: kunning 1–3-postlari ~120–140 ko'rish oladi, 4-postdan boshlab Instagram tarqatmayapti (0). 12-20 da ham 5-post 0 olgan. Bu kontent sifati emas — kunlik post soni chegarasi (kichik/yangi sahifada). Hisob holati "В норме", tavsiyaga yaroqli (egasi skrinshoti, 12-21 06:22).
+- Eng yaxshi: "Non va tandir" hikoyasi — eng ko'p ko'rish (141) va eng uzoq tomosha (15.6 s). Ulashish: faqat o'yin (1).
+- XAVF: 12-22 dan rejalashtirilgan "5 qism kuniga 5 post" — 4- va 5-qism (FINAL) 0 ko'rish olishi mumkin. Egasiga kuniga 3 qismga (9:00, 13:20, 18:00) o'tishni taklif qilindi.
+- Izohlar: yangi yo'q. Direct: yo'q. Buyurtma so'raganlar: yo'q.
