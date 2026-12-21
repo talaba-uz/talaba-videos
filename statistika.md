@@ -129,3 +129,12 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 18:00 tanlovi: aynan shu kechaga bog'liq voqea — yilning eng uzun tuni. Fon kosmos+yulduz, MUSIC=pop, jonli hisoblagich (Yer 30 km/s), 37 s. Tajriba: "bugun kechasi" degan dolzarb hook oddiy faktdan yaxshiroq ulashiladimi (12-20 18:00 bilan: skip 62%, 5.0 s, 0 ulashish).
 - Manbalar: earthsky.org (quyosh turishi 21-dekabr 20:50 UTC = Toshkentda 22-dekabr 01:50; qishga sabab — Yer og'ishi), space.com/33527 (30 km/s), phys.org (147.1 mln km yanvarda, 152.1 mln km iyulda — farq ~5 mln km).
 - Izohlar: yangi yo'q (izoh keshi ~9 soat eski). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-21 18:06 (yangi ma'lumot; egasi: "xotira va yangi video ko'rilmayapti")
+| Video | Views | Reach | Share | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|
+| 13:20 Non va tandir | 136 | 125 | 0 | 15.8 | 55.7 |
+| 15:00 Rost yoki yolg'on | 122 | 102 | 1 | 6.9 | 65.2 |
+| 16:30 miya (eshik) | 0 | 0 | 0 | — | — |
+| 18:00 eng uzun tun (5 daqiqa bo'ldi) | 0 | 0 | 0 | — | — |
+- 16:30 videosi 95 daqiqada 0 (13:20 videosi shuncha vaqtda 130 olgan edi) — kontent emas, tarqatish boshlanmagan. Fayl formati boshqalar bilan bir xil. Taxmin (isbotlanmagan): kunlik postlar zich; 12-20 da ham 15:02 dagi 5-post 0 olgan, lekin 18:00 dagisi 103 oldi.
