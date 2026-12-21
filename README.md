@@ -59,6 +59,16 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 
   #hikoya #ibratlihikoya #hayotiyhikoya #motivatsiya #hunar #non #oʻzbekiston #uzbekistan #reels
 
+- joylanadi: 2026-12-21 09:00 — d1221_odatlar_v2.mp4 (sahifa egasi so'radi: 12-20 15:00 dagi "chamadon" videosi 0 ko'rish oldi, boshqacha qilib qayta yasaldi — animatsiya, qizil+qor, shchedryk, "Qaysi davlat? 3 soniya" o'yin elementi, 31 s). Yangi video yasama, 9:00 da aynan shuni joyla (Reels + story), thumb_offset=1500. Bu kunning yagona Yangi yil videosi.
+  Tavsif:
+  📩 Sayohatni orzu qiladigan do'stingizga yuboring — chamadonini tayyorlasin! 🧳😂
+  Qaysi davlat ekanini topdingizmi? Izohda yozing 👇
+  🔔 Obuna bo'ling — har kuni yangi
+
+  📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a
+
+  #yangiyil #yangiyil2027 #faktlar #bilasizmi #odatlar #sayohat #oʻzbekiston #uzbekistan #reels
+
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
 
 ## Animatsiyali video (2026-12-20, tools/anim.py) — sahifa egasi: "boshqacha, hayron qoldiradigan video"
