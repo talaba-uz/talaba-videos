@@ -108,4 +108,4 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Qolgan 12-19/12-20 videolari ertalabkidan o'zgarmagan. Profilga kirish / obunachi — API null; havola bosish 12-20 gacha 0. Sahifa reach: 12-19 — 1194, 12-20 — 489.
 - 09:00 qayta ishlangan "chamadon": 3.8 soatda 127 ko'rish (12-20 dagi 15:02 nusxasi ma'lumotda ko'rinmagan). Skip 56.7% va tomosha 5.8 s — birinchi animatsiyadan (62.2% / 5.0 s) biroz yaxshi, lekin like/ulashish hali 0.
 - 13:20 tajriba: birinchi HIKOYA videosi ("Non va tandir", 86 s, chizilgan rasmlar, "Siz qaysi o'g'ilsiz: 1 yoki 2?" savoli). Kuzatish: o'rtacha tomosha s, izohlar soni, share %; 18:00 bilan soatiga ko'rish solishtiriladi.
-- Izohlar: yangi yo'q (izohlar keshi ~22 soat eski). Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
+- Izohlar: yangi yo'q (12:50 da yangi ma'lumot bilan tekshirildi). Direct: xabar yo'q. Buyurtma so'raganlar: yo'q.
