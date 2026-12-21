@@ -121,3 +121,11 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 15:00 tajriba: "Rost yoki yolg'on" o'yini, 34 s (12-20 dagi 45 s o'yin skip 73%, 4.4 s edi). Savol birinchi soniyadan, yangi doiraviy 3-2-1 sanoq (anim.py "timer") va yashil/qizil javob yorlig'i ("tone"). Kuzatish: skip %, tomosha s, izohlar.
 - Manbalar: livescience.com/goldfish-memory.html (haftalar, oylar, hatto yillar), livescience.com/how-many-hearts-does-an-octopus-have (3 yurak, ko'k qon).
 - Izohlar: yangi yo'q (izoh keshi ~6 soat eski). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-21 17:55 (18:00 trend oldidan)
+- Windsor kesh ~5 soat eski: 13:20 hikoya, 15:00 o'yin va 16:30 miya videolari bu o'lchovda yo'q; qolganlari 14:50 dagidan o'zgarmagan (09:00 chamadon 127–128 ko'rish, 12-20 18:00 — 103, 12-19 trend — 1136, 3 ulashish). Shuning uchun 13:20 va 18:00 solishtiruvi keyingi o'lchovga qoldi.
+- Sahifa: havola bosish 0; reach 12-20 — 490, 12-21 — 227 (kun tugamagan). Profil ko'rish / obunachi — API null.
+- Trend tekshiruvi (chatfuel.com, newengen.com; dekabr): yil yakuni ("2026 Wrapped", "2026 da qoldiraman"), "Vision board vs reality", hazil-statistika. Ko'pi shaxsiy kadr yoki litsenziyali musiqa talab qiladi. Matnli shaklda qilsa bo'ladigani: "2026-yilda nimani qoldirasiz?" — zaxira g'oya.
+- 18:00 tanlovi: aynan shu kechaga bog'liq voqea — yilning eng uzun tuni. Fon kosmos+yulduz, MUSIC=pop, jonli hisoblagich (Yer 30 km/s), 37 s. Tajriba: "bugun kechasi" degan dolzarb hook oddiy faktdan yaxshiroq ulashiladimi (12-20 18:00 bilan: skip 62%, 5.0 s, 0 ulashish).
+- Manbalar: earthsky.org (quyosh turishi 21-dekabr 20:50 UTC = Toshkentda 22-dekabr 01:50; qishga sabab — Yer og'ishi), space.com/33527 (30 km/s), phys.org (147.1 mln km yanvarda, 152.1 mln km iyulda — farq ~5 mln km).
+- Izohlar: yangi yo'q (izoh keshi ~9 soat eski). Direct: 7 kunda xabar yo'q. Buyurtma so'raganlar: yo'q.
