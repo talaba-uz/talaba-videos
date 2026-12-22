@@ -152,3 +152,16 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Eng yaxshi: "Non va tandir" hikoyasi — eng ko'p ko'rish (141) va eng uzoq tomosha (15.6 s). Ulashish: faqat o'yin (1).
 - XAVF: 12-22 dan rejalashtirilgan "5 qism kuniga 5 post" — 4- va 5-qism (FINAL) 0 ko'rish olishi mumkin. Egasiga kuniga 3 qismga (9:00, 13:20, 18:00) o'tishni taklif qilindi.
 - Izohlar: yangi yo'q. Direct: yo'q. Buyurtma so'raganlar: yo'q.
+
+## Kunlik xulosa — 2026-12-21 (ertalab 2026-12-22 08:50 da yakuniy o'lchov)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 09:00 | chamadon v3 | animatsiya (qizil+qor, shchedryk) | 128 | 115 | 0 | 0 | 0 | 5.7 | 57.0 | 0 |
+| 13:20 | Non va tandir | HIKOYA, 86 s | 142 | 130 | 0 | 0 | 0 | 15.4 | 55.6 | 0 |
+| 15:00 | Rost yoki yolg'on | animatsiya o'yin, 34 s | 126 | 105 | 0 | 1 | 0 | 6.7 | 65.2 | 0 |
+| 16:30 / 18:00 / 19:00 | eshik / eng uzun tun / ko'r nuqta | — | 0–1 (o'chirildi) | — | — | — | — | — | — | — |
+- Sahifa: reach 12-21 — 238 (12-20 — 490, 12-19 — 1194). Profil ko'rish, havola bosish, obunachi — API null.
+- Eng foydali: hikoya ("Non va tandir") — eng ko'p ko'rish va tomosha (15.4 s); yagona ulashish — 15:00 o'yin. Animatsiya vs hikoya: hikoya tomoshasi 2.5x uzun, skip deyarli bir xil (55–57%).
+- 13:20 vs 18:00 sinovi: 12-21 dagi 18:00 videosi kunning 5-posti bo'lib 0 oldi — solishtirib bo'lmadi; 12-20 18:00 (103) vs 12-21 13:20 (142).
+- Izohlar: yangi yo'q (izoh keshi ~18 soat eski; "💩" — 12-19 dagi, javobsiz). Direct: yo'q. Buyurtma so'raganlar: yo'q.
+- Bugun (12-22): "Sandiq siri" seriyasi 5 qism (9:00, 13:20, 15:00, 16:30, 18:00). Kuzatiladi: 1-qism tomosha s va 2-qismga o'tish; 4-5-qism 0 olsa — kuniga 3 qismga o'tish kerak.
