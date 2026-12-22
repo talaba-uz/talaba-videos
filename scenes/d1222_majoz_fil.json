@@ -1,0 +1,22 @@
+[
+ {"sc":"fil","emoji":"🐘","label":"","text":"","voice":"Bu ulkan filni ingichka bir arqon ushlab turibdi.",
+  "cap":["BU ULKAN *FILNI*","INGICHKA BIR *ARQON*","USHLAB *TURIBDI*"]},
+ {"sc":"qoziq","emoji":"🐘","label":"","text":"","voice":"U xohlasa, bu arqonni bir zumda uzib yuboradi. Lekin hech qachon urinib ko'rmaydi.",
+  "cap":["U *XOHLASA*","BIR *ZUMDA*","UZIB YUBORADI","LEKIN *HECH QACHON*","URINIB *KO'RMAYDI*"]},
+ {"sc":"bola_tortadi","emoji":"🐘","label":"","text":"","voice":"Chunki u kichkinaligida aynan shu arqonga bog'langan edi. Kunlab tortdi. Kuchi yetmadi.",
+  "cap":["CHUNKI U *KICHKINALIGIDA*","AYNAN SHU *ARQONGA*","BOG'LANGAN EDI","KUNLAB *TORTDI*","KUCHI *YETMADI*"]},
+ {"sc":"bola_yotadi","emoji":"🐘","label":"","text":"","voice":"Bir kuni u taslim bo'ldi. Va miyasiga bitta fikr o'rnashib qoldi: men buni uza olmayman.",
+  "cap":["BIR KUNI U","*TASLIM* BO'LDI","MIYASIGA BITTA FIKR","*O'RNASHIB* QOLDI","MEN BUNI","*UZA OLMAYMAN*"]},
+ {"sc":"yillar","emoji":"🐘","label":"","text":"","voice":"Yillar o'tdi. Fil ulkan bo'ldi. Arqon esa o'sha-o'sha. Uni arqon emas, o'sha fikr ushlab turibdi.",
+  "cap":["YILLAR *O'TDI*","FIL *ULKAN* BO'LDI","ARQON ESA *O'SHA-O'SHA*","UNI ARQON *EMAS*","O'SHA *FIKR*","USHLAB TURIBDI"]},
+ {"sc":"imtihon","emoji":"📝","label":"","text":"","voice":"Biz ham shundaymiz. Bir marta imtihondan yiqildik, va o'zimizga dedik: menda qobiliyat yo'q.",
+  "cap":["BIZ HAM *SHUNDAYMIZ*","BIR MARTA","IMTIHONDAN *YIQILDIK*","O'ZIMIZGA DEDIK","MENDA *QOBILIYAT YO'Q*"]},
+ {"sc":"telefon","emoji":"📱","label":"","text":"","voice":"Kimdir, sendan hech narsa chiqmaydi, dedi. Biz ishondik. Endi kechasi telefonga qarab, orzularimizni boshqalarning hayotida ko'ramiz.",
+  "cap":["KIMDIR *SENDAN*","HECH NARSA *CHIQMAYDI*","DEDI","BIZ *ISHONDIK*","ENDI KECHASI *TELEFONGA* QARAB","ORZULARIMIZNI","*BOSHQALARNING* HAYOTIDA","KO'RAMIZ"]},
+ {"sc":"eshik","emoji":"🚪","label":"","text":"","voice":"Lekin u arqon allaqachon chirib bo'lgan. Uni faqat bir marta tortib ko'rish kerak.",
+  "cap":["LEKIN U ARQON","ALLAQACHON *CHIRIB* BO'LGAN","UNI FAQAT","*BIR MARTA*","TORTIB *KO'RISH* KERAK"]},
+ {"sc":"ozod","emoji":"🐘","label":"","text":"","voice":"Sizni ushlab turgan arqon, faqat sizning xayolingizda.",
+  "cap":["SIZNI USHLAB TURGAN","*ARQON*","FAQAT SIZNING","*XAYOLINGIZDA*"]},
+ {"sc":"yubor","emoji":"📩","label":"","text":"","voice":"Buni o'zini kuchsiz deb o'ylaydigan do'stingizga yuboring.",
+  "cap":["BUNI O'ZINI","*KUCHSIZ* DEB O'YLAYDIGAN","DO'STINGIZGA *YUBORING* 📩"]}
+]
