@@ -56,7 +56,7 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - JOYLANDI ✅ (reel 17898924411618196 + story 18140392204861487, qayta joylama): 2026-12-22 13:20 — seriya/2026-12-22_sandiq_siri/qism2.mp4 (HIKOYA "Sandiq siri" 2/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova2.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif2.txt)
 - JOYLANDI ✅ (reel 18462770950120230 + story, qayta joylama): 2026-12-22 15:00 — seriya/2026-12-22_sandiq_siri/qism3.mp4 (HIKOYA "Sandiq siri" 3/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova3.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif3.txt)
 - joylanadi: 2026-12-22 16:30 — seriya/2026-12-22_sandiq_siri/qism4.mp4 (HIKOYA "Sandiq siri" 4/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova4.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif4.txt; bu qismni 16:15 dagi qo`shimcha vazifa joylaydi)
-- joylanadi: 2026-12-22 18:00 — seriya/2026-12-22_sandiq_siri/qism5.mp4 (HIKOYA "Sandiq siri" 5/5 FINAL; cover_url: seriya/2026-12-22_sandiq_siri/muqova5.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif5.txt)
+- JOYLANDI ✅ (reel 17952763905072403 + story 18660208393053472, qayta joylama): 2026-12-22 18:00 — seriya/2026-12-22_sandiq_siri/qism5.mp4 (HIKOYA "Sandiq siri" 5/5 FINAL; cover_url: seriya/2026-12-22_sandiq_siri/muqova5.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif5.txt)
 - JOYLANDI ✅ (reel 18120005048031404): 2026-12-21 13:20 — d1221_1320_non_tandir.mp4 (hikoya "Non va tandir", sahifa egasi rasmlari, ASOSIY ovoz, hikoya musiqasi, 86 s; story uchun 60 s dan uzun — story'ga JOYLAMA, faqat Reels). Yangi video yasama, aynan shuni joyla. thumb_offset=9000.
   Tavsif:
   📩 Buni do'stingizga yuboring — u qaysi o'g'il ekan? 😄

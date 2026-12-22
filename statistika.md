@@ -182,3 +182,14 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - *Windsor keshi ~6 soat eski (yangilash tarifda yo'q) — 2-qism ko'rsatkichlari hali kelmagan; ertalab yakuniy o'lchanadi.
 - 15:00: Sandiq siri 3/5 joylanadi — kunning 3-posti (1-3-postlar odatda ~120-140 oladi).
 - Izohlar: yangi yo'q. Direct: yo'q. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-22 17:50 (18:00 vazifasi)
+| Vaqt | Video | Views | Reach | Like | Share | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|
+| 09:00 | Sandiq siri 1/5 | 125 | 115 | 0 | 0 | 8.2 | 56.5 | 0 |
+| 15:00 | Sandiq siri 3/5 | 116 | 105 | 0 | 0 | 5.4 | 62.9 | 0 |
+| 16:30 | Sandiq siri 4/5 | 80 | 68 | 1 | 0 | 7.7 | 40.3 | 0 |
+| 17:28 | Sandiq siri 2/5 (yana bir nusxa, reel 18169118638433515 — joylanganlar.md da yo'q, jonli sessiyadan bo'lsa kerak) | 0* | 0* | 0 | 0 | — | — | 0 |
+- *hali hisoblanmagan. 4-qism skip 40% — seriyada eng past (qiziqqanlar davom etyapti), lekin ko'rish kamaydi (kunning 4+-posti).
+- 18:00: Sandiq siri 5/5 FINAL joylandi (reel 17952763905072403 + story 18660208393053472).
+- Izohlar: yangi yo'q (izoh keshi ~9 soat eski). Direct: yo'q. Buyurtma so'raganlar: yo'q. Profil/obunachi — API null.
