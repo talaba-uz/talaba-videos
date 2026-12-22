@@ -48,6 +48,12 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 - **Mavzu**: faqat "Yangi yil" va "talaba" bo'lib qolmaslik. ARALASHTIR, HAMMAGA qiziq mavzular: inson tanasi/miya, psixologiya faktlari, pul va boylik, hayvonlar, kosmos, rekordlar, "1% odam topadi" mantiqiy savollar/topishmoqlar, "agar ... bo'lsa nima bo'ladi", O'zbekiston haqida hayratlanarli faktlar, kundalik hayotdagi sirlar. Kuniga ko'pi bilan 1 ta video Yangi yil mavzusida. Faqat tekshirilgan faktlar.
 - Hook: birinchi soniyada shok/savol ("Buni 99% odam bilmaydi", "Telefoningiz sizni ...?"), 20-25 s.
 
+## YANGI YO'NALISH — "IQ 200 / KATTA AURA" (sahifa egasi, 2026-12-22 kech)
+Egasi 2 ta namuna yubordi va "IQ 200 darajali, katta auraga ega videolar o'ylab top" dedi:
+1) PAUZA O'YINI — 6-8 s halqa, narsa faqat bir lahzada joyiga tushadi, "... da pauza qiling ⏸️". Vosita: `python3 tools/pauza.py <out.mp4> <seed>` (namuna: d1222_pauza_qutqar.mp4). Ekranda reklama YO'Q, reklama faqat tavsif va hashtagda.
+2) CHUQUR MAJOZ (allegoriya) — sekin, kinematografik, qorong'i ranglar, matn so'zma-so'z KATTA HARFDA, kalit so'zlar qizil; qadimiy rivoyat → bugungi hayot (masalan telefonga qaramlik) bilan bog'lanadi; oxirida "tushungan 1% ..." xulosa.
+Tayyor zaxira: scenes/d1222_1930_iq200.json ("IQ 200 darajali hayvonlar": qarg'a yong'oqni mashinaga chaqtiradi, sakkizoyoq kokos po'chog'ini uy qiladi, dengiz qunduzi qo'ltig'ida tosh saqlaydi — manbalar: J-STAGE/PBS, National Geographic 2009, NOAA) — hali joylanmagan.
+
 ## TAYYOR VIDEO NAVBATI (avtomatik vazifa shu yerga qaraydi)
 > **2026-12-22 DAN YANGI REJIM: kuniga 5 video = bitta hikoyaning 5 qismi. Qoidalar: seriya/README.md (o'qish shart).** Vazifa matnidagi "9:00 fakt / 13:20 asosiy / 15:00 o'yin / 18:00 trend" rejasi 12-21 bilan tugadi, endi faqat zaxira. Quyidagi qatorda fayl bo'lsa — AYNAN shuni joyla.
 > Joylashda: cover_url = muqovaN.jpg (thumb_offset BERMA), caption = tavsifN.txt matni aynan, keyin story.
