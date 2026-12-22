@@ -1,0 +1,117 @@
+[
+ {
+  "sc": "d_qirgoq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Minglab dengiz yulduzi qirg'oqda qurib yotibdi. Bitta bola ularni qutqara oladimi?",
+  "cap": [
+   "MINGLAB *DENGIZ YULDUZI*",
+   "QIRG'OQDA",
+   "*QURIB* YOTIBDI",
+   "BITTA BOLA",
+   "ULARNI *QUTQARA* OLADIMI?"
+  ]
+ },
+ {
+  "sc": "d_bola",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bola ularni birma-bir olib, dengizga qaytara boshladi.",
+  "cap": [
+   "BOLA ULARNI",
+   "*BIRMA-BIR* OLIB",
+   "DENGIZGA *QAYTARA*",
+   "BOSHLADI"
+  ]
+ },
+ {
+  "sc": "d_chol",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir chol kulib dedi: bolam, bu yerda minglab yulduz bor. Hammasini qutqara olmaysan. Nima farqi bor?",
+  "cap": [
+   "BIR CHOL *KULIB* DEDI",
+   "BOLAM, BU YERDA",
+   "*MINGLAB* YULDUZ BOR",
+   "HAMMASINI",
+   "QUTQARA *OLMAYSAN*",
+   "NIMA *FARQI* BOR?"
+  ]
+ },
+ {
+  "sc": "d_ot",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bola egilib, yana bittasini oldi. Uni dengizga otdi va dedi: mana shunisi uchun, farqi bor.",
+  "cap": [
+   "BOLA EGILIB",
+   "YANA *BITTASINI* OLDI",
+   "DENGIZGA OTDI",
+   "VA DEDI",
+   "\"MANA *SHUNISI* UCHUN",
+   "FARQI BOR\""
+  ]
+ },
+ {
+  "sc": "m_yolgiz",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham ko'pincha o'ylaymiz: men bir o'zim nima ham qila olardim?",
+  "cap": [
+   "BIZ HAM KO'PINCHA",
+   "O'YLAYMIZ",
+   "MEN *BIR O'ZIM*",
+   "NIMA HAM",
+   "*QILA OLARDIM*?"
+  ]
+ },
+ {
+  "sc": "m_yolgiz",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin yolg'iz qolgan do'stingizga yozilgan bitta xabar. Charchagan onangizga aytilgan bitta rahmat. Bu, o'sha dengiz yulduzi.",
+  "cap": [
+   "YOLG'IZ DO'STINGIZGA",
+   "BITTA *XABAR*",
+   "CHARCHAGAN ONANGIZGA",
+   "BITTA *RAHMAT*",
+   "BU — O'SHA",
+   "*DENGIZ YULDUZI*"
+  ]
+ },
+ {
+  "sc": "d_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Dunyoni o'zgartira olmasligingiz mumkin. Lekin bitta odamning dunyosini o'zgartira olasiz.",
+  "cap": [
+   "DUNYONI",
+   "O'ZGARTIRA *OLMASLIGINGIZ*",
+   "MUMKIN",
+   "LEKIN *BITTA ODAMNING*",
+   "DUNYOSINI",
+   "O'ZGARTIRA *OLASIZ*"
+  ]
+ },
+ {
+  "sc": "d_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni sizning dunyongizni o'zgartirgan do'stingizga yuboring. Ertaga, yangi saboq, soat to'qqizda.",
+  "cap": [
+   "BUNI *DUNYONGIZNI*",
+   "O'ZGARTIRGAN",
+   "DO'STINGIZGA *YUBORING* 📩",
+   "ERTAGA — YANGI SABOQ",
+   "SOAT *9:00* DA"
+  ]
+ }
+]

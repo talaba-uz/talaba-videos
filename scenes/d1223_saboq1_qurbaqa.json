@@ -1,0 +1,143 @@
+[
+ {
+  "sc": "q_issiq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Qaynoq suvdan qochib qutulgan qurbaqa, nega iliq suvdan chiqa olmaydi?",
+  "cap": [
+   "QAYNOQ SUVDAN *QOCHGAN*",
+   "QURBAQA",
+   "NEGA *ILIQ* SUVDAN",
+   "CHIQA *OLMAYDI*?"
+  ]
+ },
+ {
+  "sc": "q_sakra",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Uni qaynoq suvga tashlasangiz, bir zumda sakrab chiqib ketadi.",
+  "cap": [
+   "UNI *QAYNOQ* SUVGA",
+   "TASHLASANGIZ",
+   "BIR ZUMDA",
+   "*SAKRAB* CHIQADI"
+  ]
+ },
+ {
+  "sc": "q_iliq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin uni iliq suvga solib, olovni sekin-asta kuchaytirsangiz, u qochmaydi.",
+  "cap": [
+   "LEKIN *ILIQ* SUVGA",
+   "SOLIB",
+   "OLOVNI *SEKIN-ASTA*",
+   "KUCHAYTIRSANGIZ",
+   "U *QOCHMAYDI*"
+  ]
+ },
+ {
+  "sc": "q_iliq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Suv har daqiqada bir oz isiydi. Qurbaqa esa har safar moslashadi, va o'ziga aytadi: hali chidasa bo'ladi.",
+  "cap": [
+   "SUV HAR DAQIQADA",
+   "BIR OZ *ISIYDI*",
+   "QURBAQA ESA",
+   "*MOSLASHADI*",
+   "O'ZIGA AYTADI",
+   "HALI *CHIDASA* BO'LADI"
+  ]
+ },
+ {
+  "sc": "q_issiq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Sakrash kerakligini tushunganida esa, oyoqlarida kuch qolmagan bo'ladi. Uni qaynoq suv emas, hali vaqt bor, degan fikr yengdi.",
+  "cap": [
+   "SAKRASH KERAKLIGINI",
+   "TUSHUNGANIDA",
+   "OYOQLARIDA *KUCH*",
+   "QOLMAGAN BO'LADI",
+   "UNI QAYNOQ SUV *EMAS*",
+   "\"HALI *VAQT BOR*\"",
+   "DEGAN FIKR *YENGDI*"
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham shundaymiz. Bitta video, keyin yana bittasi. Bir qarasak, soat uch bo'libdi.",
+  "cap": [
+   "BIZ HAM *SHUNDAYMIZ*",
+   "BITTA *VIDEO*",
+   "KEYIN YANA *BITTASI*",
+   "BIR QARASAK",
+   "SOAT *UCH* BO'LIBDI"
+  ]
+ },
+ {
+  "sc": "m_kalendar",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ertaga boshlayman, deymiz. Bir hafta o'tadi. Bir oy. Bir yil.",
+  "cap": [
+   "*ERTAGA*",
+   "BOSHLAYMAN DEYMIZ",
+   "BIR *HAFTA* O'TADI",
+   "BIR *OY*",
+   "BIR *YIL*"
+  ]
+ },
+ {
+  "sc": "q_iliq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Yomon odat hech qachon birdan kelmaydi. U xuddi shu suv kabi, sekin-asta isiydi. Shuning uchun sezmaymiz.",
+  "cap": [
+   "YOMON ODAT",
+   "HECH QACHON *BIRDAN*",
+   "KELMAYDI",
+   "U SHU SUV KABI",
+   "*SEKIN-ASTA* ISIYDI",
+   "SHUNING UCHUN *SEZMAYMIZ*"
+  ]
+ },
+ {
+  "sc": "m_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Sakrash uchun eng to'g'ri vaqt, suv hali iliq paytida. Ya'ni, hozir.",
+  "cap": [
+   "SAKRASH UCHUN",
+   "ENG TO'G'RI *VAQT*",
+   "SUV HALI *ILIQ* PAYTIDA",
+   "YA'NI",
+   "*HOZIR*"
+  ]
+ },
+ {
+  "sc": "q_sakra",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni, ertaga boshlayman, deydigan do'stingizga yuboring. Keyingi saboq, soat o'n uch yigirmada.",
+  "cap": [
+   "BUNI \"*ERTAGA*\" DEYDIGAN",
+   "DO'STINGIZGA *YUBORING* 📩",
+   "KEYINGI SABOQ",
+   "SOAT *13:20* DA"
+  ]
+ }
+]

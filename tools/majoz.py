@@ -2,7 +2,9 @@
 Ekranda reklama yo'q. Usage: python3 tools/majoz.py scenes.json base.mp4 out.mp4
  - base.mp4 = make_video.py natijasi (ovoz + musiqa; sahna uzunliklari base_work/p{i}.mp4 dan).
  - Har sahnada "sc" (rasm turi) va "cap" (yozuv bo'laklari, *qizil*) bo'ladi. Bo'laklar ovoz davomida so'z uzunligiga qarab taqsimlanadi.
- - sc: fil, qoziq, bola_tortadi, bola_yotadi, yillar, imtihon, telefon, eshik, ozod, yubor
+ - sc: fil, qoziq, bola_tortadi, bola_yotadi, yillar, imtihon, telefon, eshik, ozod, yubor + tools/majoz_sahna.js dagi yangi sahnalar
+ - ENV: ACCENT=qizil|sariq (kalit so'z rangi), SERIYA="HAYOT SABOQLARI" QISM="1/5" (boshida katta, keyin tepada kichik),
+        COVER=muqova.jpg COVER_AT="i:t" COVER_TITLE="QURBAQA VA|ILIQ SUV" (muqova kadri), PREVIEW="0:1.5,3:2"
 """
 import json, sys, os, subprocess
 from playwright.sync_api import sync_playwright
@@ -15,7 +17,7 @@ FONT = "file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[
 SC = [{"sc": s["sc"], "cap": s["cap"], "d": D[i]} for i, s in enumerate(spec)]
 PAGE = r"""<html><head><style>@font-face{font-family:M;src:url('%s')}body{margin:0;background:#000}</style></head>
 <body><canvas id=c width=1080 height=1920></canvas><script>
-const S=%s;const c=document.getElementById('c'),g=c.getContext('2d');
+const S=%s;/*EXTRA*/const c=document.getElementById('c'),g=c.getContext('2d');
 let seed=7;const R=()=>{seed=(seed*16807)%%2147483647;return seed/2147483647};
 const stars=[...Array(120)].map(()=>[R()*1080,R()*1100,R()*2+.4,R()*6]);
 const dust=[...Array(70)].map(()=>[R()*1080,R()*1920,R()*3+1,R()*.6+.2,R()*6]);
@@ -70,9 +72,10 @@ function cap(t,sc){const ch=sc.cap;const L=ch.map(s=>s.replace(/\*/g,'').length+
  let sz=70;if(W>960){sz=70*960/W;g.font='900 '+sz+'px M';W=960;}
  g.save();g.translate(540,1480);const sc2=.82+.18*ease(p);g.scale(sc2,sc2);g.globalAlpha=p;g.textBaseline='middle';
  let x=-W/2;g.font='900 '+sz+'px M';for(let i=0;i<parts.length;i++){const w=g.measureText(parts[i]).width;g.lineWidth=10;g.strokeStyle='rgba(0,0,0,.85)';g.lineJoin='round';g.strokeText(parts[i],x,0);
-  g.fillStyle=i%%2?'#ef4444':'#ffffff';g.fillText(parts[i],x,0);x+=w;}g.restore();}
+  g.fillStyle=i%%2?AC:'#ffffff';g.fillText(parts[i],x,0);x+=w;}g.restore();}
 function scene(n,t,d){const p=t/d;
  g.save();const z=1.0+.08*ease(p);g.translate(540,960);g.scale(z,z);g.translate(-540,-960);
+ if(typeof SAHNA!='undefined'&&SAHNA[n])SAHNA[n](t,d,p);
  if(n=='fil'||n=='yillar'||n=='qoziq'){sky('#03050f','#0c1638','#05070f',[800,420],t);fog(1180,.18);ground(1200,'#04050a','rgba(140,160,220,.35)');
   if(n=='qoziq'){g.restore();g.save();const z2=1.0+.12*ease(p);g.translate(540,1150);g.scale(z2,z2);g.translate(-540,-1150);
    sky('#03050f','#0c1638','#05070f',null,t);ground(1250,'#05060b','rgba(140,160,220,.35)');
@@ -117,16 +120,34 @@ function setT(i,t,gt){g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(
  scene(S[i].sc,t,S[i].d);
  if(t<.35){g.globalAlpha=1-t/.35;g.fillStyle='#000';g.fillRect(0,0,1080,1920);g.globalAlpha=1;}
  if(S[i].d-t<.25&&i<S.length-1){g.globalAlpha=1-(S[i].d-t)/.25;g.fillStyle='#000';g.fillRect(0,0,1080,1920);g.globalAlpha=1;}
+ if(SER){const bg=g.createLinearGradient(0,1330,0,1640);bg.addColorStop(0,'rgba(0,0,0,0)');bg.addColorStop(.5,'rgba(0,0,0,.38)');bg.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=bg;g.fillRect(0,1330,1080,310);}
  cap(t,S[i]);
- g.font='700 28px M';g.textAlign='left';g.fillStyle='rgba(255,255,255,.55)';g.textBaseline='alphabetic';g.fillText('@talaba__uz',70,150);}
+ g.font='700 28px M';g.textAlign='left';g.fillStyle='rgba(255,255,255,.55)';g.textBaseline='alphabetic';g.fillText('@talaba__uz',70,150);
+ if(SER){const a=i==0?1-E((t-2.6)/.4):0;if(a>0){g.save();g.globalAlpha=a;g.fillStyle='rgba(0,0,0,.55)';g.beginPath();g.roundRect(170,300,740,300,40);g.fill();
+   g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';g.font='900 64px M';g.fillText(SER,540,380);g.fillStyle=AC;g.font='900 150px M';g.fillText(QISM,540,510);g.restore();}
+  if(a<1){g.save();g.globalAlpha=1-a;g.textAlign='right';g.textBaseline='alphabetic';g.font='800 30px M';g.fillStyle='rgba(255,255,255,.75)';g.fillText(SER+'  ',1010-g.measureText(QISM).width-6,150);g.fillStyle=AC;g.font='900 34px M';g.fillText(QISM,1010,150);g.restore();}}}
+function cover(i,t,title){g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,1080,1920);scene(S[i].sc,t,S[i].d);
+ g.fillStyle='rgba(0,0,0,.35)';g.fillRect(0,0,1080,1920);g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+ const T=(s,y,sz,col)=>{g.font='900 '+sz+'px M';let w=g.measureText(s).width;if(w>980){sz=sz*980/w;g.font='900 '+sz+'px M';}g.lineWidth=14;g.strokeStyle='rgba(0,0,0,.9)';g.strokeText(s,540,y);g.fillStyle=col;g.fillText(s,540,y);};
+ g.fillStyle=AC;g.beginPath();g.roundRect(240,330,600,90,45);g.fill();g.font='900 52px M';g.fillStyle='#111';g.fillText(SER,540,377);
+ T(QISM.replace('/',' / '),620,230,AC);T(title[0],1060,96,'#fff');if(title[1])T(title[1],1180,96,'#fff');
+ g.font='700 34px M';g.fillStyle='rgba(255,255,255,.8)';g.fillText('@talaba__uz',540,1700);}
+window.cover=cover;
 window.setT=setT;window.ready=Promise.all([document.fonts.load('900 70px M'),document.fonts.load('700 28px M')]);
 </script></body></html>""" % (FONT, json.dumps(SC, ensure_ascii=False))
+_acc = {"qizil": "#ef4444", "sariq": "#facc15"}.get(os.environ.get("ACCENT", "qizil"), os.environ.get("ACCENT", "#ef4444"))
+_js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "majoz_sahna.js")).read()
+PAGE = PAGE.replace("/*EXTRA*/", "const AC=%s,SER=%s,QISM=%s;" % (json.dumps(_acc), json.dumps(os.environ.get("SERIYA", "")), json.dumps(os.environ.get("QISM", ""))))
+PAGE = PAGE.replace("window.setT=setT;", _js + "\nwindow.setT=setT;")
 open(fr + "/page.html", "w").write(PAGE)
 starts = [sum(D[:i]) for i in range(len(D))]
 ONLY = os.environ.get("PREVIEW")  # "i:t,i:t" — faqat shu kadrlar (tekshirish)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
     pg.goto("file://" + fr + "/page.html"); pg.evaluate("window.ready"); pg.wait_for_timeout(500)
+    if os.environ.get("COVER"):  # COVER=out.jpg COVER_AT="i:t" COVER_TITLE="1-qator|2-qator"
+        i, t = os.environ.get("COVER_AT", "0:1.5").split(":"); pg.evaluate("cover(%s,%s,%s)" % (i, t, json.dumps(os.environ.get("COVER_TITLE", "").split("|"))))
+        pg.screenshot(path=os.environ["COVER"], type="jpeg", quality=90); b.close(); sys.exit(0)
     if ONLY:
         for k, it in enumerate(ONLY.split(",")):
             i, t = it.split(":"); pg.evaluate(f"setT({i},{t},0)"); pg.screenshot(path=f"{fr}/prev{k}.jpg", type="jpeg", quality=80)

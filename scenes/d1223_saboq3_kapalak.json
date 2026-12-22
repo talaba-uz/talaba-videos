@@ -1,0 +1,127 @@
+[
+ {
+  "sc": "k_pilla",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir odam kapalakka yordam bermoqchi bo'ldi. Va shu yordam, uni bir umrga uchishdan mahrum qildi.",
+  "cap": [
+   "BIR ODAM KAPALAKKA",
+   "*YORDAM* BERMOQCHI BO'LDI",
+   "VA SHU YORDAM",
+   "UNI BIR UMRGA",
+   "*UCHISHDAN* MAHRUM QILDI"
+  ]
+ },
+ {
+  "sc": "k_pilla",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Pilla yorildi. Ichidagi kapalak tor tirqishdan chiqishga urinardi. Soatlab. Juda qiynalib.",
+  "cap": [
+   "PILLA *YORILDI*",
+   "KAPALAK",
+   "TOR TIRQISHDAN",
+   "CHIQISHGA *URINARDI*",
+   "SOATLAB",
+   "JUDA *QIYNALIB*"
+  ]
+ },
+ {
+  "sc": "k_qaychi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Odamning rahmi keldi. Qaychini olib, pillani kesib qo'ydi.",
+  "cap": [
+   "ODAMNING *RAHMI* KELDI",
+   "QAYCHINI OLIB",
+   "PILLANI *KESIB* QO'YDI"
+  ]
+ },
+ {
+  "sc": "k_yiqil",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Kapalak osongina chiqdi. Lekin qanotlari kichkina va bujmaygan edi. U hech qachon ucha olmadi.",
+  "cap": [
+   "KAPALAK *OSONGINA* CHIQDI",
+   "LEKIN QANOTLARI",
+   "KICHKINA VA *BUJMAYGAN*",
+   "U HECH QACHON",
+   "*UCHA OLMADI*"
+  ]
+ },
+ {
+  "sc": "k_yiqil",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Chunki o'sha og'ir urinish, qanotlarga kuch beradigan yagona yo'l edi. Odam uni qiyinchilikdan emas, kuchdan qutqardi.",
+  "cap": [
+   "CHUNKI O'SHA",
+   "*OG'IR* URINISH",
+   "QANOTLARGA *KUCH*",
+   "BERADIGAN YAGONA YO'L EDI",
+   "UNI QIYINCHILIKDAN *EMAS*",
+   "*KUCHDAN* QUTQARDI"
+  ]
+ },
+ {
+  "sc": "m_kitob",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham qiyin masalaga duch kelsak, darrov oson yo'l izlaymiz. Og'ir kunni tezroq o'tkazib yuborgimiz keladi.",
+  "cap": [
+   "BIZ HAM *QIYIN* MASALADA",
+   "DARROV *OSON YO'L*",
+   "IZLAYMIZ",
+   "OG'IR KUNNI *TEZROQ*",
+   "O'TKAZIB YUBORGIMIZ KELADI"
+  ]
+ },
+ {
+  "sc": "m_zina",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin bizni sindirayotgandek tuyulgan o'sha kunlar, aslida bizni yasayapti.",
+  "cap": [
+   "LEKIN BIZNI",
+   "*SINDIRAYOTGANDEK*",
+   "TUYULGAN KUNLAR",
+   "ASLIDA BIZNI",
+   "*YASAYAPTI*"
+  ]
+ },
+ {
+  "sc": "k_uch",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Hayotdagi har bir og'ir kun, qanotingizga qo'shilgan kuch.",
+  "cap": [
+   "HAYOTDAGI HAR BIR",
+   "*OG'IR KUN*",
+   "QANOTINGIZGA",
+   "QO'SHILGAN *KUCH*"
+  ]
+ },
+ {
+  "sc": "k_uch",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni hozir qiyin kunlarni boshidan o'tkazayotgan do'stingizga yuboring. Keyingi saboq, soat o'n olti o'ttizda.",
+  "cap": [
+   "BUNI HOZIR *QIYIN* KUNLARNI",
+   "BOSHIDAN O'TKAZAYOTGAN",
+   "DO'STINGIZGA *YUBORING* 📩",
+   "KEYINGI SABOQ",
+   "SOAT *16:30* DA"
+  ]
+ }
+]

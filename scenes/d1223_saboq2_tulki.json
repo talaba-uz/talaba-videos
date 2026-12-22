@@ -1,0 +1,141 @@
+[
+ {
+  "sc": "t_uzum",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bu tulki hozir hayotidagi eng katta yolg'onni aytadi. Va bu yolg'onni biz ham har kuni aytamiz.",
+  "cap": [
+   "BU TULKI HOZIR",
+   "HAYOTIDAGI ENG KATTA",
+   "*YOLG'ONNI* AYTADI",
+   "VA UNI *BIZ HAM*",
+   "HAR KUNI AYTAMIZ"
+  ]
+ },
+ {
+  "sc": "t_sakra",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U baland shoxdagi uzumni ko'rdi. Sakradi. Yetmadi. Yana sakradi. Yana yetmadi.",
+  "cap": [
+   "BALAND SHOXDA",
+   "*UZUM*",
+   "SAKRADI",
+   "*YETMADI*",
+   "YANA SAKRADI",
+   "YANA *YETMADI*"
+  ]
+ },
+ {
+  "sc": "t_ket",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Oxiri u burnini ko'tarib, ketayotib dedi: baribir u uzum nordon edi. Menga kerak ham emas.",
+  "cap": [
+   "OXIRI U",
+   "BURNINI *KO'TARIB*",
+   "DEDI",
+   "BARIBIR U UZUM",
+   "*NORDON* EDI",
+   "MENGA *KERAK HAM EMAS*"
+  ]
+ },
+ {
+  "sc": "t_shom",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Uzum esa shirin edi. Nordon bo'lgani, faqat tulkining bahonasi edi.",
+  "cap": [
+   "UZUM ESA",
+   "*SHIRIN* EDI",
+   "NORDON BO'LGANI",
+   "FAQAT TULKINING",
+   "*BAHONASI* EDI"
+  ]
+ },
+ {
+  "sc": "imtihon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham shunday deymiz. Imtihondan o'ta olmasak: baribir bu fan menga kerak emas.",
+  "cap": [
+   "BIZ HAM",
+   "*SHUNDAY* DEYMIZ",
+   "IMTIHONDAN O'TA OLMASAK",
+   "\"BARIBIR BU FAN",
+   "MENGA *KERAK EMAS*\""
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Orzumizga yeta olmasak: bu meniki emas ekan. Boy bo'la olmasak: pul baxt emas.",
+  "cap": [
+   "ORZUMIZGA *YETA OLMASAK*",
+   "\"BU MENIKI *EMAS* EKAN\"",
+   "BOY BO'LA OLMASAK",
+   "\"PUL *BAXT EMAS*\""
+  ]
+ },
+ {
+  "sc": "m_zina",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bahona og'riqni yengillashtiradi. Lekin hech qachon uzumga yetkazmaydi.",
+  "cap": [
+   "*BAHONA*",
+   "OG'RIQNI YENGILLASHTIRADI",
+   "LEKIN HECH QACHON",
+   "*UZUMGA* YETKAZMAYDI"
+  ]
+ },
+ {
+  "sc": "t_sakra",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Balki o'n birinchi sakrashda yetardi. Lekin u o'zini aldashni tanladi.",
+  "cap": [
+   "BALKI *O'N BIRINCHI*",
+   "SAKRASHDA YETARDI",
+   "LEKIN U",
+   "O'ZINI *ALDASHNI*",
+   "TANLADI"
+  ]
+ },
+ {
+  "sc": "t_shom",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Eng xavfli yolg'on, boshqalarga emas, o'zingga aytgan yolg'oning.",
+  "cap": [
+   "ENG *XAVFLI* YOLG'ON",
+   "BOSHQALARGA *EMAS*",
+   "*O'ZINGGA*",
+   "AYTGAN YOLG'ONING"
+  ]
+ },
+ {
+  "sc": "t_uzum",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni doim bahona topadigan do'stingizga yuboring. Keyingi saboq, soat o'n beshda.",
+  "cap": [
+   "BUNI DOIM *BAHONA*",
+   "TOPADIGAN DO'STINGIZGA",
+   "*YUBORING* 📩",
+   "KEYINGI SABOQ",
+   "SOAT *15:00* DA"
+  ]
+ }
+]

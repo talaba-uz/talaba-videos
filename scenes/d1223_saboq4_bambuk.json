@@ -1,0 +1,146 @@
+[
+ {
+  "sc": "b_yer",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bu odam to'rt yil davomida bo'sh yerga suv quydi. Beshinchi yili esa, hamma hayratdan qotib qoldi.",
+  "cap": [
+   "BU ODAM *TO'RT YIL*",
+   "BO'SH YERGA",
+   "SUV QUYDI",
+   "BESHINCHI YILI ESA",
+   "HAMMA *HAYRATDAN*",
+   "QOTIB QOLDI"
+  ]
+ },
+ {
+  "sc": "b_yer",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U bambuk urug'ini ekdi. Har kuni suv quydi. Birinchi yil, yerdan hech narsa chiqmadi.",
+  "cap": [
+   "U *BAMBUK*",
+   "URUG'INI EKDI",
+   "HAR KUNI SUV QUYDI",
+   "BIRINCHI YIL",
+   "*HECH NARSA* CHIQMADI"
+  ]
+ },
+ {
+  "sc": "b_kulgi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Qo'shnilar kulishdi: bo'sh yerga suv quyib nima qilasan? Vaqtingni behuda sarflayapsan.",
+  "cap": [
+   "QO'SHNILAR *KULISHDI*",
+   "BO'SH YERGA",
+   "SUV QUYIB *NIMA* QILASAN?",
+   "VAQTINGNI",
+   "*BEHUDA* SARFLAYAPSAN"
+  ]
+ },
+ {
+  "sc": "b_fasl",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U to'xtamadi. Qishda ham, yomg'irda ham. Ikkinchi yil. Uchinchi. To'rtinchi. Hech narsa.",
+  "cap": [
+   "U *TO'XTAMADI*",
+   "QISHDA HAM",
+   "YOMG'IRDA HAM",
+   "IKKINCHI YIL",
+   "UCHINCHI",
+   "TO'RTINCHI",
+   "*HECH NARSA*"
+  ]
+ },
+ {
+  "sc": "b_osdi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Beshinchi yili yerdan nihol chiqdi. Va bir necha hafta ichida, yigirma metrdan oshib ketdi.",
+  "cap": [
+   "BESHINCHI YILI",
+   "*NIHOL* CHIQDI",
+   "BIR NECHA HAFTADA",
+   "*20 METRDAN*",
+   "OSHIB KETDI"
+  ]
+ },
+ {
+  "sc": "b_ildiz",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U to'rt yil uxlamagan edi. Yer ostida, hech kim ko'rmaydigan joyda, ildiz otayotgan edi.",
+  "cap": [
+   "U TO'RT YIL",
+   "*UXLAMAGAN* EDI",
+   "YER OSTIDA",
+   "HECH KIM *KO'RMAYDIGAN*",
+   "JOYDA",
+   "*ILDIZ* OTAYOTGAN EDI"
+  ]
+ },
+ {
+  "sc": "m_kitob",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Siz ham kitob o'qiyapsiz, til o'rganyapsiz, harakat qilyapsiz. Natija esa ko'rinmaydi.",
+  "cap": [
+   "SIZ HAM *KITOB* O'QIYAPSIZ",
+   "TIL O'RGANYAPSIZ",
+   "HARAKAT QILYAPSIZ",
+   "NATIJA ESA",
+   "*KO'RINMAYDI*"
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Boshqalar allaqachon yutyapti. Siz esa joyingizda turgandeksiz.",
+  "cap": [
+   "BOSHQALAR",
+   "ALLAQACHON *YUTYAPTI*",
+   "SIZ ESA",
+   "JOYINGIZDA *TURGANDEKSIZ*"
+  ]
+ },
+ {
+  "sc": "b_odam",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin siz joyingizda turganingiz yo'q. Siz ildiz otyapsiz. Ildiz qancha chuqur bo'lsa, daraxt shuncha baland bo'ladi.",
+  "cap": [
+   "LEKIN SIZ",
+   "JOYINGIZDA *TURMAYAPSIZ*",
+   "SIZ *ILDIZ* OTYAPSIZ",
+   "ILDIZ QANCHA *CHUQUR*",
+   "BO'LSA",
+   "DARAXT SHUNCHA *BALAND*"
+  ]
+ },
+ {
+  "sc": "b_osdi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni natija kutib charchagan do'stingizga yuboring. Keyingi saboq, soat o'n sakkizda.",
+  "cap": [
+   "BUNI NATIJA KUTIB",
+   "*CHARCHAGAN*",
+   "DO'STINGIZGA *YUBORING* 📩",
+   "KEYINGI SABOQ",
+   "SOAT *18:00* DA"
+  ]
+ }
+]

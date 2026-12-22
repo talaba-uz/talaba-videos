@@ -52,7 +52,7 @@ Odamlar ~6 s da ketyapti, oxiridagi reklama sahnasini ko'pchilik ko'rmaydi. Shun
 Egasi 2 ta namuna yubordi va "IQ 200 darajali, katta auraga ega videolar o'ylab top" dedi:
 1) PAUZA O'YINI — 6-8 s halqa, narsa faqat bir lahzada joyiga tushadi, "... da pauza qiling ⏸️". Vosita: `python3 tools/pauza.py <out.mp4> <seed>` (namuna: d1222_pauza_qutqar.mp4). Ekranda reklama YO'Q, reklama faqat tavsif va hashtagda.
 2) CHUQUR MAJOZ (allegoriya) — sekin, kinematografik, qorong'i ranglar, matn so'zma-so'z KATTA HARFDA, kalit so'zlar qizil; qadimiy rivoyat → bugungi hayot (masalan telefonga qaramlik) bilan bog'lanadi; oxirida "tushungan 1% ..." xulosa.
-**2026-12-23 DAN (egasi, yakuniy: "odamlarni hayron qoldiradigan, gaplarida ma'no bor videolar; shu shablon bo'yicha 5 qismli video tayyorlashda davom et; pauza o'yini bo'ldi, boshqa qilmaymiz"):** fakt videolari va PAUZA O'YINLARI TO'XTATILDI. Har kuni 5 qismli seriya "HAYOT SABOQLARI" (9:00, 13:20, 15:00, 16:30, 18:00): har qism alohida MAJOZ (rivoyat → bugungi hayot → kuchli xulosa), 45-75 s, ASOSIY ovoz, tools/majoz.py (namuna: d1222_majoz_fil.mp4 "Fil va arqon"). Ekranda reklama YO'Q — reklama tavsif va hashtagda. Fayllar: kun/<YYYY-MM-DD>/, "joylanadi" qatorlari pastdagi navbatda. Kechki 20:41 vazifasi tayyorlaydi.
+**2026-12-23 DAN (egasi, yakuniy: "odamlarni hayron qoldiradigan, gaplarida ma'no bor videolar; shu shablon bo'yicha 5 qismli video tayyorlashda davom et; pauza o'yini bo'ldi, boshqa qilmaymiz"):** fakt videolari va PAUZA O'YINLARI TO'XTATILDI. Har kuni 5 qismli seriya "HAYOT SABOQLARI" (9:00, 13:20, 15:00, 16:30, 18:00): har qism alohida MAJOZ (rivoyat → bugungi hayot → kuchli xulosa), 45-75 s, ASOSIY ovoz, tools/majoz.py (namuna: d1222_majoz_fil.mp4 "Fil va arqon"). Ekranda reklama YO'Q — reklama tavsif va hashtagda. Fayllar: kun/<YYYY-MM-DD>/, "joylanadi" qatorlari pastdagi navbatda. Kechki 20:41 vazifasi tayyorlaydi. Yangi sahnalar tools/majoz_sahna.js da (qurbaqa, tulki, kapalak, bambuk, dengiz yulduzi, zamonaviy: m_kalendar m_tong m_kitob m_yolgiz m_zina); ENV: ACCENT=qizil|sariq, SERIYA="HAYOT SABOQLARI" QISM="N/5", muqova: COVER=muqovaN.jpg COVER_AT="i:t" COVER_TITLE="1-qator|2-qator". Ishlatilgan mavzular: fil va arqon, burgut va qarg'a, bo'ri va pichoq, qurbaqa va iliq suv, tulki va uzum, kapalak va pilla, bambuk, dengiz yulduzlari.
 Eski zaxira (ishlatilmaydi, fakt): scenes/d1222_1930_iq200.json ("IQ 200 darajali hayvonlar": qarg'a yong'oqni mashinaga chaqtiradi, sakkizoyoq kokos po'chog'ini uy qiladi, dengiz qunduzi qo'ltig'ida tosh saqlaydi — manbalar: J-STAGE/PBS, National Geographic 2009, NOAA) — hali joylanmagan.
 
 ## DIRECT: VIDEO TABRIK BUYURTMALARI (2026-12-22 dan, 31-dekabrgacha)
@@ -62,33 +62,12 @@ Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan;
 > **2026-12-22 DAN YANGI REJIM: kuniga 5 video = bitta hikoyaning 5 qismi. Qoidalar: seriya/README.md (o'qish shart).** Vazifa matnidagi "9:00 fakt / 13:20 asosiy / 15:00 o'yin / 18:00 trend" rejasi 12-21 bilan tugadi, endi faqat zaxira. Quyidagi qatorda fayl bo'lsa — AYNAN shuni joyla.
 > Joylashda: cover_url = muqovaN.jpg (thumb_offset BERMA), caption = tavsifN.txt matni aynan, keyin story.
 > **KUTISHDA — JOYLAMA (egasi, 2026-12-21 kech):** d1222_eshik_v2.mp4, d1222_uzuntun_v2.mp4, d1222_kornuqta_v2.mp4 (12-21 da 0 ko'rish olib o'chirilgan videolarning tuzatilgan nusxalari). Qachon qo'yishni egasi o'zi aytadi; hech bir vazifa ularni zaxira sifatida ham joylamasin. 12-22 da faqat "Sandiq siri" 5 qismi chiqadi.
-- JOYLANDI ✅ (reel 18476498770136412, qayta joylama): 2026-12-22 09:00 — seriya/2026-12-22_sandiq_siri/qism1.mp4 (HIKOYA "Sandiq siri" 1/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova1.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif1.txt)
-- JOYLANDI ✅ (reel 17898924411618196 + story 18140392204861487, qayta joylama): 2026-12-22 13:20 — seriya/2026-12-22_sandiq_siri/qism2.mp4 (HIKOYA "Sandiq siri" 2/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova2.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif2.txt)
-- JOYLANDI ✅ (reel 18462770950120230 + story, qayta joylama): 2026-12-22 15:00 — seriya/2026-12-22_sandiq_siri/qism3.mp4 (HIKOYA "Sandiq siri" 3/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova3.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif3.txt)
-- joylanadi: 2026-12-22 16:30 — seriya/2026-12-22_sandiq_siri/qism4.mp4 (HIKOYA "Sandiq siri" 4/5; cover_url: seriya/2026-12-22_sandiq_siri/muqova4.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif4.txt; bu qismni 16:15 dagi qo`shimcha vazifa joylaydi)
-- JOYLANDI ✅ (reel 17952763905072403 + story 18660208393053472, qayta joylama): 2026-12-22 18:00 — seriya/2026-12-22_sandiq_siri/qism5.mp4 (HIKOYA "Sandiq siri" 5/5 FINAL; cover_url: seriya/2026-12-22_sandiq_siri/muqova5.jpg; tavsif: seriya/2026-12-22_sandiq_siri/tavsif5.txt)
-- JOYLANDI ✅ (reel 18120005048031404): 2026-12-21 13:20 — d1221_1320_non_tandir.mp4 (hikoya "Non va tandir", sahifa egasi rasmlari, ASOSIY ovoz, hikoya musiqasi, 86 s; story uchun 60 s dan uzun — story'ga JOYLAMA, faqat Reels). Yangi video yasama, aynan shuni joyla. thumb_offset=9000.
-  Tavsif:
-  📩 Buni do'stingizga yuboring — u qaysi o'g'il ekan? 😄
-  Siz qaysi o'g'ilsiz: 1 yoki 2? Izohda yozing 👇
-  🔔 Obuna bo'ling — har kuni yangi hikoya va faktlar
-
-  🍞 "Non bersang — bir kun to'yadi. Hunar bersang — bir umr."
-
-  📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot
-  🎁 Birinchi buyurtmaga sovg'a
-
-  #hikoya #ibratlihikoya #hayotiyhikoya #motivatsiya #hunar #non #oʻzbekiston #uzbekistan #reels
-
-- JOYLANDI ✅ (2026-12-21 09:00, qayta joylama): 2026-12-21 09:00 — d1221_odatlar_v3.mp4 (v2 dagi "10 KUN" yorlig'i "11 KUN" ga tuzatildi) (sahifa egasi so'radi: 12-20 15:00 dagi "chamadon" videosi 0 ko'rish oldi, boshqacha qilib qayta yasaldi — animatsiya, qizil+qor, shchedryk, "Qaysi davlat? 3 soniya" o'yin elementi, 31 s). Yangi video yasama, 9:00 da aynan shuni joyla (Reels + story), thumb_offset=1500. Bu kunning yagona Yangi yil videosi.
-  Tavsif:
-  📩 Sayohatni orzu qiladigan do'stingizga yuboring — chamadonini tayyorlasin! 🧳😂
-  Qaysi davlat ekanini topdingizmi? Izohda yozing 👇
-  🔔 Obuna bo'ling — har kuni yangi
-
-  📚 Mustaqil ish, slayd, referat — 👆 profildagi havola → bot 🎁 Birinchi buyurtmaga sovg'a
-
-  #yangiyil #yangiyil2027 #faktlar #bilasizmi #odatlar #sayohat #oʻzbekiston #uzbekistan #reels
+- joylanadi: 2026-12-23 09:00 — kun/2026-12-23/qism1.mp4 (HAYOT SABOQLARI 1/5; cover_url: kun/2026-12-23/muqova1.jpg; tavsif: kun/2026-12-23/tavsif1.txt)
+- joylanadi: 2026-12-23 13:20 — kun/2026-12-23/qism2.mp4 (HAYOT SABOQLARI 2/5; cover_url: kun/2026-12-23/muqova2.jpg; tavsif: kun/2026-12-23/tavsif2.txt)
+- joylanadi: 2026-12-23 15:00 — kun/2026-12-23/qism3.mp4 (HAYOT SABOQLARI 3/5; cover_url: kun/2026-12-23/muqova3.jpg; tavsif: kun/2026-12-23/tavsif3.txt)
+- joylanadi: 2026-12-23 16:30 — kun/2026-12-23/qism4.mp4 (HAYOT SABOQLARI 4/5; cover_url: kun/2026-12-23/muqova4.jpg; tavsif: kun/2026-12-23/tavsif4.txt)
+- joylanadi: 2026-12-23 18:00 — kun/2026-12-23/qism5.mp4 (HAYOT SABOQLARI 5/5; cover_url: kun/2026-12-23/muqova5.jpg; tavsif: kun/2026-12-23/tavsif5.txt)
+  (2026-12-23 seriyasi: 1 Qurbaqa va iliq suv 68 s, 2 Tulki va uzum 65 s, 3 Kapalak va pilla 62 s, 4 Bambuk daraxti 73 s, 5 Bola va dengiz yulduzlari 54 s — faqat 5-qism 60 s dan qisqa, story'ga faqat u joylanadi; ekranda reklama yo'q)
 
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
 
