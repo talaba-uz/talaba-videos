@@ -16,6 +16,6 @@ Kuniga 5 video = bitta hikoyaning 5 qismi. Bu vazifa faqat **16:30 da 4-qismni**
 Joylash: cover_url=muqova4.jpg (thumb_offset BERMA), caption=tavsif4.txt aynan ("Keyingi qism" qatorini o'zgartirma), keyin story.
 | Sana | Vaqt | Fayl | Holat |
 |---|---|---|---|
-| 2026-12-22 | 16:30 | seriya/2026-12-22_sandiq_siri/qism4.mp4 (+ muqova4.jpg, tavsif4.txt) | tayyor |
+| 2026-12-22 | 16:30 | seriya/2026-12-22_sandiq_siri/qism4.mp4 (+ muqova4.jpg, tavsif4.txt) | joylandi 2026-12-22 16:30 reel 17893805460478688 + story 18019151531971737 |
 Keyingi kunlar: seriya/<sana>_*/qism4.mp4. Fayl bo'lmasa — zaxira: miya mavzusidagi yakka video (stories/miya/seriya.md, 3-6 fakt).
 Eski 6 qismli stories/sandiq/ssenariy.md BEKOR: hikoya 5 qismga qayta yozildi, ChatGPT rasmlari kerak emas.
