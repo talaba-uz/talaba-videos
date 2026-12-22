@@ -173,3 +173,12 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 1-qism ~4 soatda 124 ko'rish — 12-21 9:00 (128) darajasida; tomosha 8.3 s (animatsiyadan 1.5x uzun, "Non va tandir" 15.4 s dan qisqa). Profilga kirish/obunachi — API null.
 - 13:20: Sandiq siri 2/5 joylandi (reel 17898924411618196 + story). Bu kunning 2-posti.
 - Izohlar: yangi yo'q (izoh keshi ~22 soat eski). Direct: yo'q. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-22 14:50 (15:00 vazifasi)
+| Vaqt | Video | Views | Reach | Share | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|
+| 09:00 | Sandiq siri 1/5 (HIKOYA, 48 s) | 124 | 114 | 0 | 8.3 | 57.0 | 0 |
+| 13:20 | Sandiq siri 2/5 (HIKOYA, 47 s) | 0* | 0* | 0 | — | — | 0 |
+- *Windsor keshi ~6 soat eski (yangilash tarifda yo'q) — 2-qism ko'rsatkichlari hali kelmagan; ertalab yakuniy o'lchanadi.
+- 15:00: Sandiq siri 3/5 joylanadi — kunning 3-posti (1-3-postlar odatda ~120-140 oladi).
+- Izohlar: yangi yo'q. Direct: yo'q. Buyurtma so'raganlar: yo'q.
