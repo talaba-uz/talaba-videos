@@ -165,3 +165,11 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00 sinovi: 12-21 dagi 18:00 videosi kunning 5-posti bo'lib 0 oldi — solishtirib bo'lmadi; 12-20 18:00 (103) vs 12-21 13:20 (142).
 - Izohlar: yangi yo'q (izoh keshi ~18 soat eski; "💩" — 12-19 dagi, javobsiz). Direct: yo'q. Buyurtma so'raganlar: yo'q.
 - Bugun (12-22): "Sandiq siri" seriyasi 5 qism (9:00, 13:20, 15:00, 16:30, 18:00). Kuzatiladi: 1-qism tomosha s va 2-qismga o'tish; 4-5-qism 0 olsa — kuniga 3 qismga o'tish kerak.
+
+## Tezkor — 2026-12-22 12:50 (13:20 vazifasi)
+| Vaqt | Video | Views | Reach | Share | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|
+| 09:00 | Sandiq siri 1/5 (HIKOYA, 48 s) | 124 | 114 | 0 | 8.3 | 57.0 | 0 |
+- 1-qism ~4 soatda 124 ko'rish — 12-21 9:00 (128) darajasida; tomosha 8.3 s (animatsiyadan 1.5x uzun, "Non va tandir" 15.4 s dan qisqa). Profilga kirish/obunachi — API null.
+- 13:20: Sandiq siri 2/5 joylandi (reel 17898924411618196 + story). Bu kunning 2-posti.
+- Izohlar: yangi yo'q (izoh keshi ~22 soat eski). Direct: yo'q. Buyurtma so'raganlar: yo'q.
