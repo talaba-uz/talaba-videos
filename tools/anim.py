@@ -57,7 +57,7 @@ html,body{margin:0;background:#000}
 </style></head><body><div id="c"><div id="pp"></div>
 <div id="fl"><span>🔔 Obuna bo'ling — har kuni yangi</span></div>
 <div id="cn"><small>%(cnl)s</small><span id="cv">0</span></div>
-<div id="st"></div><div id="h">@talaba__uz</div><div id="bn">📚 Mustaqil ish, slayd 👉 profilda</div><div id="pb"></div></div>
+<div id="st"></div><div id="h">@talaba__uz</div><div id="bn">%(bnr)s</div><div id="pb"></div></div>
 <script>
 const S=%(scenes)s, LOGO="%(logo)s", RATE=%(rate)s, TOTAL=%(total)s, PART="%(part)s";
 let cur=-1; const P=[];
@@ -86,7 +86,7 @@ function setT(i,t,g){ if(i!=cur){setScene(i);cur=i}
  document.getElementById('pb').style.width=(1080*g/TOTAL)+'px';
 }
 </script></body></html>""" % dict(font=FONT, bg=BG, cnd="block" if cnt else "none", cnl=(cnt or {}).get("label",""),
-    scenes=json.dumps(scenes, ensure_ascii=False), logo=LOGO, rate=(cnt or {}).get("rate",0), total=TOTAL, part=PART)
+    scenes=json.dumps(scenes, ensure_ascii=False), logo=LOGO, rate=(cnt or {}).get("rate",0), total=TOTAL, part=PART, bnr=os.environ.get("BANNER","📚 Mustaqil ish, slayd 👉 profilda"))
 open(f"{fr}/page.html","w").write(PAGE)
 starts = [sum(D[:i]) for i in range(len(D))]
 N = int(TOTAL * FPS)
