@@ -97,8 +97,8 @@ with sync_playwright() as p:
     for k in range(N):
         g = k / FPS; i = max(j for j in range(len(D)) if starts[j] <= g + 1e-9)
         pg.evaluate(f"setT({i},{g-starts[i]:.4f},{g:.4f})")
-        pg.screenshot(path=f"{fr}/f{k:05d}.jpg", type="jpeg", quality=88)
+        pg.screenshot(path=f"{fr}/f{k:05d}.jpg", type="jpeg", quality=97)
     b.close()
 subprocess.run(["ffmpeg","-y","-v","error","-framerate",str(FPS),"-i",f"{fr}/f%05d.jpg","-i",base,"-map","0:v","-map","1:a",
-    "-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","copy","-shortest","-movflags","+faststart",out],check=True)
+    "-c:v","libx264","-preset","slow","-crf","16","-pix_fmt","yuv420p","-c:a","copy","-shortest","-movflags","+faststart",out],check=True)
 print(out, dur(out))

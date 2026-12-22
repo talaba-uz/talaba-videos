@@ -30,3 +30,8 @@ Papka: seriya/<YYYY-MM-DD>_<nom>/ — qismN.mp4, muqovaN.jpg, tavsifN.txt. Yangi
 4) mp4, muqova, tavsif, hikoya.json ni commit qil (build/ emas), README.md navbatiga "joylanadi" qatorlarini yoz.
 Joylar (bg): qora, ustaxona, qishloq, choyxona, yol, shahar, hovli (qo'shimcha: "tun":1, "kech":1, "tong":1). Qahramonlar (who): yigit, bobo, dost, ona, qiz, bola, boy, siluet; mood: oddiy, kulgi, hayrat, xavotir, xafa, yosh, jiddiy, charchoq; l/r — qo'l nuqtasi [x,y]; "point":1; "kiyim":"#rang"; sahnada "gap": gapirayotgan qahramon raqami (-1 = hech kim; berilmasa yigit).
 Narsalar (k): sandiq(locks "yyo", open, glow), kalit(zang, burash, spark, glow), singan, telefon(x_), randa, surat, suratorqa(t), choy(steam), chiroqlar, avtobus, nur, xat(t), varaq(t), emoji(e). Yetmaganini seriya.html ga o'zing chizib qo'sh (yangi joy, qahramon, narsa) — hikoyalar bir-biriga o'xshab qolmasin. sfx: boom, click, click2.
+
+## SIFAT (sahifa egasi, 2026-12-22: "oddiy multfilm bo'lib qolgan — iloji boricha tiniq, real qil, sen eng zo'r mobilografsan")
+- Eng yaxshi yo'l: kinodagidek REAL rasmlar (egasi ChatGPT'da chiqaradi; namuna promt: stories/sandiq/Sandiq siri - real rasmlar.txt) + tools/story.py (sekin kamera, yorug'lik). Ertangi hikoya uchun shunday promt faylini tayyorlab, egasiga kechqurun yubor; rasmlar kelsa — rasmli video, kelmasa — seriya.py.
+- seriya.py ishlatilsa ham sodda multfilm bo'lmasin: seriya.html da qahramon/joyni boyit (soya, yorug'lik, fon detallari, chuqurlik, chang/zarrachalar, kamera zoom/pan), har kadrni Read bilan "telefonda tiniq va jonli ko'rinadimi?" deb tekshir.
+- Kodlash: libx264 -preset slow -crf 16, kadr jpeg quality 97 (vositalarda o'rnatildi, pasaytirma).

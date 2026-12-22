@@ -64,9 +64,9 @@ def video(n):
     p, b, pg = browser(); pg.goto("file://"+f); pg.wait_for_timeout(500)
     ff = subprocess.Popen(["ffmpeg","-y","-v","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-","-i",f"{B}/q{n}_base.mp4","-i",f"{B}/q{n}_sfx.wav",
         "-filter_complex","[2:a]volume=0.8[s];[1:a][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]","-map","0:v","-map","[a]",
-        "-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{P}/qism{n}.mp4"], stdin=subprocess.PIPE)
+        "-c:v","libx264","-preset","slow","-crf","16","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{P}/qism{n}.mp4"], stdin=subprocess.PIPE)
     for k in range(N):
-        pg.evaluate(f"draw({k/FPS:.4f})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=88))
+        pg.evaluate(f"draw({k/FPS:.4f})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=97))
     ff.stdin.close(); assert ff.wait() == 0
     pg.evaluate("cover()"); pg.screenshot(path=f"{P}/muqova{n}.jpg", type="jpeg", quality=90)
     b.close(); p.stop(); print("tayyor", f"{P}/qism{n}.mp4", round(dur(f"{P}/qism{n}.mp4"),1), "s")
@@ -95,7 +95,7 @@ elif cmd == "video":
     for n in ([int(sys.argv[3])] if len(sys.argv) > 3 else range(1, NQ+1)): video(n)
 elif cmd in ("kadr","varaq"):
     n = int(sys.argv[3]); f, D = page(n); p, b, pg = browser(); pg.goto("file://"+f); pg.wait_for_timeout(500)
-    if cmd == "kadr": pg.evaluate(f"draw({float(sys.argv[4])})"); pg.screenshot(path=sys.argv[5], type="jpeg", quality=88)
+    if cmd == "kadr": pg.evaluate(f"draw({float(sys.argv[4])})"); pg.screenshot(path=sys.argv[5], type="jpeg", quality=97)
     else:
         d = tempfile.mkdtemp(); st = 0
         for i, x in enumerate(D):

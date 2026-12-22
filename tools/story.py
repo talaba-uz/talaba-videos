@@ -44,7 +44,7 @@ with sync_playwright() as p:
         if s.get("ad"):
             subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",f"{work}/s{i}.png","-filter_complex",
                 f"scale=1188:2112,zoompan=z='min(1+on*0.0012,1.1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps=30,format=yuv420p",
-                "-frames:v",str(n),"-c:v","libx264","-preset","veryfast","-crf","20",o],check=True)
+                "-frames:v",str(n),"-c:v","libx264","-preset","slow","-crf","16",o],check=True)
         else:
             img = sorted(glob.glob(f"{imgdir}/{s['img']}.*"))[0]
             ov = f"{sw}/o{i}.png"; overlay(s, ov)
@@ -62,7 +62,7 @@ with sync_playwright() as p:
                 fc = (f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,crop=2160:3840,zoompan=z='{z}':x='{x}':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps=30[v0];"
                       f"[1:v]format=rgba,fade=in:st=0.25:d=0.4:alpha=1[ov];[v0][ov]overlay=0:0,format=yuv420p,fade=in:st=0:d=0.25")
             subprocess.run(["ffmpeg","-y","-v","error","-loop","1","-i",img,"-loop","1","-i",ov,"-filter_complex",fc,
-                "-frames:v",str(n),"-r","30","-c:v","libx264","-preset","veryfast","-crf","19",o],check=True)
+                "-frames:v",str(n),"-r","30","-c:v","libx264","-preset","slow","-crf","16",o],check=True)
         parts.append(o)
     b.close()
 open(f"{sw}/list.txt","w").write("".join(f"file '{x}'\n" for x in parts))
