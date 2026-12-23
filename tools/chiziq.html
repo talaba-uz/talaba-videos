@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf')}
+@font-face{font-family:GV;src:url('fonts/GreatVibes.woff2')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#f7f5f0;font-family:M}
+#art{position:absolute;left:90px;top:330px;width:900px;height:900px}
+#cap{position:absolute;left:80px;right:80px;top:1330px;text-align:center;font-size:64px;font-weight:700;line-height:1.25;color:#2f2f2f}
+#cap span{display:inline-block;margin:0 9px;opacity:0;transform:translateY(18px)}
+#cap span.o{color:#ef9a0a}
+#hd{position:absolute;left:0;right:0;top:190px;text-align:center;font-size:34px;font-weight:600;letter-spacing:6px;color:#9b968c}
+#h{position:absolute;left:0;right:0;bottom:120px;text-align:center;font-size:32px;font-weight:600;color:#b3aea4;letter-spacing:2px}
+#end{position:absolute;left:0;right:0;top:1290px;text-align:center;opacity:0}
+#end .a{font-size:60px;font-weight:800;color:#2f2f2f}
+#end .b{display:inline-block;margin-top:40px;background:#ef9a0a;color:#fff;font-size:50px;font-weight:800;padding:22px 48px;border-radius:60px}
+#end .c{margin-top:34px;font-size:42px;font-weight:600;color:#6b665c}
+#gv{position:absolute;left:0;right:0;top:640px;text-align:center;font-family:GV;font-size:150px;color:#3a3a3a;opacity:0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0.4  0 0 0 0 0.38  0 0 0 0 0.33  0 0 0 0.06 0"/></filter></svg>
+<svg style="position:absolute;left:0;top:0" width="1080" height="1920"><rect width="1080" height="1920" filter="url(#grain)"/></svg>
+<div id="hd"></div>
+<svg id="art" viewBox="0 0 600 600"><g id="g"></g><circle id="pen" r="3.2" fill="#2b2b2b" opacity="0"/></svg>
+<div id="gv">talaba.uz</div>
+<div id="cap"></div>
+<div id="end"><div class="a">📚 Mustaqil ish, slayd,<br>referat, kurs ishi</div><div class="b">👆 Profildagi havola → bot</div><div class="c">🎁 Birinchi buyurtmaga sovg'a</div></div>
+<div id="h">@talaba__uz</div>
+<script>
+const INK="#383838", OR="#ef9a0a", BG="#f7f5f0";
+// --- yordamchilar ---
+function cap(ax,ay,bx,by,r){const L=Math.hypot(bx-ax,by-ay)||1,dx=(bx-ax)/L,dy=(by-ay)/L,nx=-dy*r,ny=dx*r;
+ return `M${ax+nx} ${ay+ny} L${bx+nx} ${by+ny} A${r} ${r} 0 0 0 ${bx-nx} ${by-ny} L${ax-nx} ${ay-ny} A${r} ${r} 0 0 0 ${ax+nx} ${ay+ny} Z`}
+function circ(x,y,r){return `M${x+r} ${y} A${r} ${r} 0 1 1 ${x-r} ${y} A${r} ${r} 0 1 1 ${x+r} ${y} Z`}
+const L=(d,o={})=>Object.assign({d,k:"line"},o);          // chiziq (ichi fon rangida — orqadagini yopadi)
+const A=(d,o={})=>Object.assign({d,k:"acc"},o);            // to'q sariq urg'u (chiziq + keyin to'ladi)
+const O=(d,o={})=>Object.assign({d,k:"open"},o);           // ochiq chiziq (to'ldirilmaydi)
+function person(j,s=1){ // j: head, sh, hip, af:[elbow,hand], ab, lf:[knee,foot], lb, dir(1 o'ngga)
+ // "qalin chiziq" usuli: tashqi siyoh + ichki fon — bo'g'imlarda chok yo'q, silliq kontur
+ const R=a=>a*s, dir=j.dir||1, P=a=>a.map(q=>q.join(" ")).join(" L"), T=(pts,w)=>({d:"M"+P(pts),k:"thick",w:R(w)});
+ const [sx,sy]=j.sh,[hx,hy]=j.hip, foot=f=>T([[f[0]-R(4)*dir,f[1]-R(3)],[f[0]+R(9)*dir,f[1]-R(2)]],8);
+ const out=[T([j.sh,...j.ab],10.5), T([j.hip,...j.lb],15), foot(j.lb[1]),
+  T([[sx,sy+R(9)],[hx,hy-R(6)]],29), T([j.hip,...j.lf],15), foot(j.lf[1]),
+  T([[sx,sy],[j.head[0],j.head[1]+R(8)]],9), L(circ(j.head[0],j.head[1],R(13))),
+  O(`M${j.head[0]-R(13)} ${j.head[1]-R(2)} Q${j.head[0]-R(10)} ${j.head[1]-R(16)} ${j.head[0]+R(2)} ${j.head[1]-R(14)} Q${j.head[0]+R(12)} ${j.head[1]-R(13)} ${j.head[0]+R(13)} ${j.head[1]-R(3)}`),
+  T([j.sh,...j.af],10.5)];
+ return out;}
+const DIG={1:"M30 25 L56 8 L56 100 M34 100 H78",2:"M22 32 C22 2 80 2 80 32 C80 56 40 70 22 100 H82",
+ 3:"M24 18 C42 0 80 6 77 30 C74 50 52 52 46 52 C74 52 84 70 79 84 C72 108 30 106 20 88",4:"M64 102 V8 L16 72 H86",
+ 5:"M78 10 H32 L26 50 C42 38 82 40 82 72 C82 104 36 108 20 88"};
+function digit(n){return {d:DIG[n],k:"dig",tr:"translate(30 318) scale(1.5)"}}
+// --- rasmlar (600x600, yer ~470) ---
+const SC={
+ qumsoat:()=>[O("M60 500 C200 494 400 506 540 500"),
+  L("M200 96 H400 V116 H200 Z"),L("M200 484 H400 V504 H200 Z"),O("M222 116 V484 M378 116 V484"),
+  O("M240 116 C240 230 292 262 292 300 C292 338 240 370 240 484"),O("M360 116 C360 230 308 262 308 300 C308 338 360 370 360 484"),
+  A("M262 200 C282 240 300 262 300 292 C300 262 318 240 338 200 Z"),A("M298 296 V446",{w:3}),A("M252 484 Q300 412 348 484 Z")],
+ telefon:()=>[O("M170 470 H580"),
+  L("M232 170 h96 a20 20 0 0 1 20 20 v240 a20 20 0 0 1 -20 20 h-96 a20 20 0 0 1 -20 -20 v-240 a20 20 0 0 1 20 -20 Z"),
+  O("M266 192 H294"),L(circ(280,428,9)),O("M262 262 h22 l-22 26 h22 M292 238 h14 l-14 17 h14 M312 220 h9 l-9 11 h9"),
+  A("M400 470 A75 75 0 0 1 550 470 Z"),O("M475 372 V350 M410 400 L394 384 M540 400 L556 384 M380 450 H358 M570 450 H592")],
+ kitob:()=>[O("M170 470 H580"),
+  L("M375 300 C335 280 285 280 245 295 V440 C285 425 335 425 375 445 Z"),L("M375 300 C415 280 465 280 505 295 V440 C465 425 415 425 375 445 Z"),
+  O("M240 300 V448 C285 433 335 433 375 453 C415 433 465 433 510 448 V300"),
+  O("M262 320 C290 312 330 312 358 324 M262 345 C290 337 330 337 358 349 M262 370 C290 362 330 362 358 374 M262 395 C290 387 320 387 345 397"),
+  O("M392 324 C420 312 460 312 488 320 M392 349 C420 337 460 337 488 345 M392 374 C420 362 460 362 488 370"),
+  A("M420 288 V362 L432 350 L444 362 V285 Z"),O("M520 470 C516 430 524 410 520 395"),A("M520 410 C500 400 494 382 500 370 C516 376 522 392 520 410 Z"),A("M521 425 C540 418 548 402 544 390 C528 394 520 410 521 425 Z")],
+ daftar:()=>[O("M170 490 H580"),
+  L("M240 150 H460 V470 H240 Z"),O("M268 140 V165 M308 140 V165 M348 140 V165 M388 140 V165 M428 140 V165"),
+  L("M266 214 h28 v28 h-28 Z"),O("M312 228 H430"),L("M266 290 h28 v28 h-28 Z"),O("M312 304 H410"),L("M266 366 h28 v28 h-28 Z"),O("M312 380 H422"),
+  A("M270 226 l9 10 l18 -22",{w:6,open:1}),A("M270 302 l9 10 l18 -22",{w:6,open:1}),A("M270 378 l9 10 l18 -22",{w:6,open:1}),
+  A("M510 250 L536 262 L470 430 L452 450 L446 418 Z"),O("M446 418 L470 430")],
+ yurish:()=>[O("M170 470 C300 462 420 478 590 466"),
+  ...person({head:[330,262],sh:[330,292],hip:[328,372],af:[[346,334],[358,362]],ab:[[314,332],[302,360]],lf:[[350,416],[362,462]],lb:[[318,418],[296,458]]},1.15),
+  O("M520 468 C518 420 522 390 520 356"),L("M520 360 C470 362 466 300 494 294 C494 252 548 252 552 290 C586 292 584 360 520 360 Z"),
+  A(circ(230,170,28)),O("M230 126 V112 M190 140 L180 130 M270 140 L280 130 M184 176 H170 M276 176 H290")],
+ zina:()=>[O("M160 470 H240 V410 H320 V350 H400 V290 H480 V230 H570 V470 H160"),
+  A("M322 350 H398",{w:8,open:1}),
+  ...person({head:[356,226],sh:[356,252],hip:[354,304],af:[[376,234],[394,214]],ab:[[344,278],[340,300]],lf:[[362,327],[366,346]],lb:[[348,327],[342,346]]},0.95),
+  O("M548 230 V166"),A("M548 166 L584 179 L548 192 Z"),O("M200 470 V500 M520 470 V500")],
+ samolyot:()=>[O("M110 470 C150 455 140 420 175 400",{dash:1}),
+  L("M170 380 L480 220 L330 330 Z"),A("M330 330 L480 220 L360 440 Z"),L("M330 330 L338 398 L360 440 Z"),
+  O("M460 160 C470 150 485 150 490 162 C495 150 510 150 518 160 C528 178 490 200 490 205 C490 200 452 178 460 160 Z")],
+ end:()=>[L("M300 150 C430 150 480 200 480 260 C480 320 430 370 300 370 C270 370 245 367 225 362 L170 400 L190 345 C140 325 120 295 120 260 C120 200 170 150 300 150 Z")]
+};
+let S=[],CUR=-1,els=[],tot=0;
+function setup(spec){S=spec;}
+function build(i){
+ const g=document.getElementById("g"); g.innerHTML=""; els=[]; tot=0; CUR=i;
+ const s=S[i]; let list=SC[s.draw](); if(s.num) list.unshift(digit(s.num));
+ const centered = !s.num && s.draw!=="end";
+ g.setAttribute("transform", centered? "translate(-40 0)":"");
+ for(const e of list){
+  const p=document.createElementNS("http://www.w3.org/2000/svg","path"); p.setAttribute("d",e.d);
+  if(e.tr) p.setAttribute("transform",e.tr);
+  p.setAttribute("stroke-linecap","round"); p.setAttribute("stroke-linejoin","round");
+  if(e.k==="thick"){p.setAttribute("stroke",INK);p.setAttribute("stroke-width",e.w+6.4);p.setAttribute("fill","none");
+   const q=p.cloneNode(); q.setAttribute("stroke",BG); q.setAttribute("stroke-width",e.w); e.inner=q;}
+  else if(e.k==="dig"){p.setAttribute("stroke",OR);p.setAttribute("stroke-width",11);p.setAttribute("fill","none");}
+  else{p.setAttribute("stroke",INK);p.setAttribute("stroke-width",e.w||3.2);
+   p.setAttribute("fill", e.k==="line"?BG:"none"); p.setAttribute("fill-opacity",0);}
+  if(e.k==="acc"&&e.open){p.setAttribute("stroke",OR);}
+  g.appendChild(p); if(e.inner){g.appendChild(e.inner); e.inner.setAttribute("pathLength",1); e.inner.style.strokeDasharray="1 1";}
+  const len=p.getTotalLength()*(e.tr?1.5:1);
+  p.setAttribute("pathLength",1); p.style.strokeDasharray=e.dash?"0.02 0.03":"1 1"; p.style.strokeDashoffset=e.dash?0:1;
+  els.push({p,e,len,a:tot}); tot+=len;
+ }
+ // caption
+ const c=document.getElementById("cap"); c.innerHTML="";
+ const txt=s.text||""; const parts=txt.split(/(<o>.*?<\/o>)/);
+ for(const part of parts){ if(!part) continue; const o=part.startsWith("<o>");
+  for(const w of part.replace(/<\/?o>/g,"").split(/\s+/).filter(Boolean)){const sp=document.createElement("span");sp.textContent=w;if(o)sp.className="o";c.appendChild(sp);} }
+ document.getElementById("end").style.opacity=0; document.getElementById("gv").style.opacity=0;
+}
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+function render(i,lt,D){
+ if(i!==CUR) build(i);
+ const s=S[i], drawT=Math.min(Math.max(D*0.55,1.6),3.4), p=Math.min(lt/drawT,1);
+ const pos=tot*(1-Math.pow(1-p,1.6)); let tip=null;
+ for(const o of els){ const f=Math.max(0,Math.min(1,(pos-o.a)/o.len));
+  if(!o.e.dash) o.p.style.strokeDashoffset=1-f; if(o.e.inner) o.e.inner.style.strokeDashoffset=1-f; else o.p.style.opacity=f>0?1:0;
+  if(f>0&&f<1){const pt=o.p.getPointAtLength(o.p.getTotalLength()*f); tip=o.e.tr?null:pt;}
+  if(o.e.k==="line") o.p.setAttribute("fill-opacity",f>=1?1:0);
+  if(o.e.k==="acc"&&!o.e.open){const k=ease((lt-drawT*(o.a+o.len)/tot)/0.5); o.p.setAttribute("fill",OR); o.p.setAttribute("fill-opacity",f>=1?k:0);}
+ }
+ const pen=document.getElementById("pen"); if(tip){pen.setAttribute("cx",tip.x+(CUR>=0&&!S[i].num&&S[i].draw!=="end"?-40:0));pen.setAttribute("cy",tip.y);pen.setAttribute("opacity",.85);} else pen.setAttribute("opacity",0);
+ // nafas (sekin zoom) va chiqish
+ const out=ease((lt-(D-0.35))/0.35), sc=1+0.02*Math.min(lt/D,1);
+ const art=document.getElementById("art"); art.style.transform=`scale(${sc})`; art.style.opacity=1-out;
+ const spans=[...document.querySelectorAll("#cap span")];
+ spans.forEach((sp,k)=>{const q=ease((lt-0.15-k*0.12)/0.35); sp.style.opacity=q*(1-out); sp.style.transform=`translateY(${18*(1-q)}px)`;});
+ if(s.draw==="end"){const q=ease((lt-0.5)/0.5); document.getElementById("end").style.opacity=q; document.getElementById("gv").style.opacity=ease((lt-0.6)/0.6);}
+}
+</script></body></html>

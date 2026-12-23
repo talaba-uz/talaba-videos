@@ -1,0 +1,9 @@
+[
+ {"draw":"qumsoat","num":0,"emoji":"⏳","label":"","text":"Bu <o>5 odat</o> hayotingizni jimgina o'zgartiradi","voice":"Bu besh odat hayotingizni jimgina o'zgartiradi.","pad":0.4},
+ {"draw":"telefon","num":1,"emoji":"📵","label":"","text":"Uyg'ongach <o>30 daqiqa</o> telefonga qaramang","voice":"Birinchi. Uyg'onganingizdan keyin yarim soat telefonga qaramang. Kuningizni o'zingiz boshlang, telefon emas.","pad":0.5},
+ {"draw":"kitob","num":2,"emoji":"📖","label":"","text":"Har kuni <o>10 bet</o> kitob — yiliga ~15 ta kitob","voice":"Ikkinchi. Har kuni o'n bet kitob o'qing. Bir yilda bu taxminan o'n beshta kitob degani.","pad":0.5},
+ {"draw":"daftar","num":3,"emoji":"📝","label":"","text":"Kechqurun ertangi <o>3 ta</o> muhim ishni yozing","voice":"Uchinchi. Kechqurun ertangi uchta eng muhim ishingizni yozib qo'ying. Ertalab nima qilishni o'ylab o'tirmaysiz.","pad":0.5},
+ {"draw":"yurish","num":4,"emoji":"🚶","label":"","text":"Har kuni <o>20 daqiqa</o> piyoda yuring","voice":"To'rtinchi. Har kuni yigirma daqiqa piyoda yuring. Eng yaxshi fikrlar ko'pincha yo'lda keladi.","pad":0.5},
+ {"draw":"zina","num":5,"emoji":"🪜","label":"","text":"O'zingizni <o>kechagi</o> o'zingiz bilan solishtiring","voice":"Beshinchi. O'zingizni boshqalar bilan emas, kechagi o'zingiz bilan solishtiring.","pad":0.6},
+ {"draw":"samolyot","num":0,"emoji":"📩","label":"","text":"Buni <o>do'stingizga</o> yuboring","voice":"Buni o'zgarishni xohlaydigan do'stingizga yuboring.","pad":0.3}
+]
