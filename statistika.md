@@ -213,3 +213,15 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00: 12-22 13:20 qismi qayta joylangani uchun o'lchanmadi; sinov 12-23 da davom etadi.
 - Izohlar: 1 yangi (Fil va arqon: "Pp bosin qaytadi" — obunaga obuna, javob berildi). Direct: o'qib bo'lmadi (API xatosi 'messages'). Buyurtma so'raganlar: yo'q. Haqorat: yo'q.
 - Kichik yaxshilanish (bugun sinaladi): 9:00 qismi muqova + tavsifda do'st tipi ("ertaga boshlayman" deydigan) — ulashish ulushini Fil (0/1211) bilan solishtiramiz.
+
+## Tezkor — 2026-12-23 12:47 (13:20 vazifasi)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|
+| 06:00 | Video tabrik "Malika" v3 | 1250 | 1065 | 15 | **7** | 0 | 3.8 | 65.1 | 0 |
+| 09:00 | HAYOT SABOQLARI 1/5 Qurbaqa (majoz, 71 s) | 144 | 121 | 4 | 1 | 1 | **20.8** | **28.7** | 1 |
+| 11:09 | Video tabrik "Marjona" v2 | 521 | 457 | 3 | 1 | 2 | 3.6 | 72.1 | 2 |
+| (12-22 19:50) | Fil va arqon (majoz) | 1231 | 1115 | 33 | 0 | 1 | 14.6 | 31.4 | 2 |
+- Qurbaqa: skip 28.7% va 20.8 s tomosha — hozircha eng yaxshi ushlab turish; do'st tipli tavsif sinovi: 1 ulashish/144 (Fil: 0/1231). Ko'rishlar kesh ~4 soat eski, yakuniy o'lchov ertalab.
+- Tabrik namunalari ulashishda yetakchi (Malika 7) — lekin skip yuqori (65-72%).
+- 13:20: HAYOT SABOQLARI 2/5 "Tulki va uzum" joylanadi (13:20 vs 18:00 sinovi: bugun ikkalasi ham majoz → toza taqqoslash).
+- Izohlar: kesh ~4 soat eski, yangi izoh ko'rinmadi (Qurbaqa 1, Marjona 2 izohi keshda hali yo'q). Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q.
