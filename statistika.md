@@ -193,3 +193,23 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - *hali hisoblanmagan. 4-qism skip 40% — seriyada eng past (qiziqqanlar davom etyapti), lekin ko'rish kamaydi (kunning 4+-posti).
 - 18:00: Sandiq siri 5/5 FINAL joylandi (reel 17952763905072403 + story 18660208393053472).
 - Izohlar: yangi yo'q (izoh keshi ~9 soat eski). Direct: yo'q. Buyurtma so'raganlar: yo'q. Profil/obunachi — API null.
+
+## Kunlik xulosa — 2026-12-22 (ertalab 2026-12-23 08:47 da yakuniy o'lchov)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 09:00 | Sandiq siri 1/5 | HIKOYA, 48 s | 127 | 116 | 0 | 0 | 0 | 8.1 | 55.6 | 0 |
+| 13:20 | Sandiq siri 2/5 | HIKOYA (o'chirilgan/qayta joylangan — ma'lumotda yo'q) | — | — | — | — | — | — | — | — |
+| 15:00 | Sandiq siri 3/5 | HIKOYA, 45 s | 122 | 110 | 0 | 0 | 0 | 5.3 | 62.2 | 0 |
+| 16:30 | Sandiq siri 4/5 | HIKOYA, 51 s | 123 | 111 | 1 | 0 | 0 | 6.8 | 48.7 | 0 |
+| 17:28 | Sandiq siri 2/5 (nusxa) | — | 1 | 1 | 0 | 0 | 0 | — | — | 3 (o'zimiz) |
+| 18:00 | Sandiq siri 5/5 FINAL | HIKOYA, 56 s | 157 | 144 | 1 | 0 | 0 | 10.4 | 45.8 | 0 |
+| 19:27 | Pauza o'yini | 8 s loop | 171 | 121 | 0 | 0 | 0 | 6.2 | 50.0 | 0 |
+| **19:50** | **MAJOZ "Fil va arqon"** | **majoz shablon, 65 s** | **1211** | **1100** | **33** | 0 | 1 | **14.6** | **31.5** | 1 |
+| 12-23 06:00 | Video tabrik namunasi v3 | kinematografik | 1159 (3 soatda) | 879 | 13 | **3** | 0 | 3.7 | 57.2 | 0 |
+- Sahifa reach: 12-22 — **2525** (rekord; 12-21 — 348, 12-19 — 1194). Havola bosish 0. followers_count = 4. Profil ko'rish / media_profile_visits / media_follows — API null.
+- ENG FOYDALI: "Fil va arqon" majozi — 10x ko'rish, skip 31.5% (eng past), 14.6 s tomosha, 33 like. Kunning 7-posti bo'lsa ham tarqaldi → "4-postdan keyin 0" farazi rad etildi; hal qiluvchi — kontent (majoz shablon). 12-23 dagi HAYOT SABOQLARI seriyasi aynan shu shablonda — to'g'ri yo'nalish.
+- Ulashish: faqat tabrik namunasi (3). Majoz ko'p like oldi, lekin ulashilmadi → tavsif/oxirida aniq do'st tipini kuchaytirish kerak.
+- Sandiq siri seriyasi: 122–157, final eng yaxshisi (157, skip 45.8%). Seriya formatining o'zi qo'shimcha o'sish bermadi.
+- 13:20 vs 18:00: 12-22 13:20 qismi qayta joylangani uchun o'lchanmadi; sinov 12-23 da davom etadi.
+- Izohlar: 1 yangi (Fil va arqon: "Pp bosin qaytadi" — obunaga obuna, javob berildi). Direct: o'qib bo'lmadi (API xatosi 'messages'). Buyurtma so'raganlar: yo'q. Haqorat: yo'q.
+- Kichik yaxshilanish (bugun sinaladi): 9:00 qismi muqova + tavsifda do'st tipi ("ertaga boshlayman" deydigan) — ulashish ulushini Fil (0/1211) bilan solishtiramiz.
