@@ -58,6 +58,11 @@ Eski zaxira (ishlatilmaydi, fakt): scenes/d1222_1930_iq200.json ("IQ 200 darajal
 ## DIRECT: VIDEO TABRIK BUYURTMALARI (2026-12-22 dan, 31-dekabrgacha)
 Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan; oilaviy paket bor; 24 soatda tayyor). NARX HECH QAYERDA YOZILMAYDI. Buyurtma va narx — BOTDA (egasi, 2026-12-22: "meni ko'rsatganingdan ko'ra botimizga yo'naltir"): "Buyurtma va narxi — botda 👉 t.me/mustaqil_ish_slayd_bot (profildagi havola)". Egasining shaxsiy lichkasi/ismi HECH QAYERDA ko'rsatilmaydi. Direct yoki izohda "tabrik", "video tabrik", ism yuborish, narx so'rash kelsa — BOT shablonini YUBORMA, bunday javob ber: "Assalomu alaykum! 🎄 Rahmat! Kimga atalganini (ismi, kim bo'ladi: farzand/ona/sevgili) yozing — buyurtma va narxi botimizda 👉 t.me/mustaqil_ish_slayd_bot 😊". So'ng HAR SAFAR sahifa egasiga qisqa PushNotification: "Video tabrik buyurtmasi: @<username> — <qisqa matn>". statistika.md ga yoz.
 
+## CHIZIQLI USLUB (2026-12-23 09:30, sahifa egasi namuna video yubordi: "iloji boricha keyingi videolar ham shu ko'rinishda, shunday ovozda")
+- Ko'rinish: oq/krem fon, rasmlar o'zi chizilib boradi, to'q sariq urg'u, katta 1-5 raqamlar, pastda so'zma-so'z yozuv, oxirida ovozsiz talaba.uz kartasi. Vosita: tools/chiziq.py + tools/chiziq.html (namuna: kun/namuna/chiziq_5odat.mp4, RATE=-4%, MUSIC=lofi, BANNER=0).
+- Holat: namuna egasiga yuborildi, javob kutilmoqda. 2026-12-23 dagi HAYOT SABOQLARI 2-5 qismlari egasining so'zi bilan ESKI ko'rinishda chiqaveradi.
+- Ovoz: egasi namunadagi diktor ovozini so'radi. Begona odam ovozi klonlanmaydi; 3 yo'l taklif qilindi (1 tayyor litsenziyali TTS ovozi — egasi o'zi yozdirib fayl yuboradi, 2 rozi bo'lgan diktor namunasi, 3 egasining ovozi sokinroq). Qaror bo'lmaguncha VOICE=ASOSIY.
+
 ## TAYYOR VIDEO NAVBATI (avtomatik vazifa shu yerga qaraydi)
 > **2026-12-22 DAN YANGI REJIM: kuniga 5 video = bitta hikoyaning 5 qismi. Qoidalar: seriya/README.md (o'qish shart).** Vazifa matnidagi "9:00 fakt / 13:20 asosiy / 15:00 o'yin / 18:00 trend" rejasi 12-21 bilan tugadi, endi faqat zaxira. Quyidagi qatorda fayl bo'lsa — AYNAN shuni joyla.
 > Joylashda: cover_url = muqovaN.jpg (thumb_offset BERMA), caption = tavsifN.txt matni aynan, keyin story.
