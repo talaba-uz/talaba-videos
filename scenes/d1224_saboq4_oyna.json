@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "boy_odam",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BOY, LEKIN <o>BAXTSIZ</o>",
+  "voice": "Boy, lekin baxtsiz bir odam donishmandning oldiga keldi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "deraza",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "DERAZADA — <o>ODAMLAR</o>",
+  "voice": "Donishmand uni derazaga olib bordi: nima ko'ryapsan? Odamlarni. Bolalar o'ynayapti.",
+  "pad": 0.45
+ },
+ {
+  "draw": "oyna",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "OYNADA — <o>FAQAT MEN</o>",
+  "voice": "Keyin oynaga olib bordi: endi-chi? Faqat o'zimni.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kumush",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "FARQI — <o>KUMUSH</o>",
+  "voice": "Ikkalasi ham shisha. Farqi, oynaning orqasida yupqa kumush qatlam bor.",
+  "pad": 0.45
+ },
+ {
+  "draw": "boshqalar",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BOSHQALAR <o>KO'RINMAYDI</o>",
+  "voice": "Shishaga ozgina kumush qo'shilsa, odam boshqalarni ko'rmay qo'yadi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "qora_ekran",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QORA EKRAN — <o>OYNA</o>",
+  "voice": "Bugun ko'pchilikning kumushi telefon. Ekran o'chsa, unda faqat o'z aksingiz qoladi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "bosh_kotar",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BOSHINGIZNI <o>KO'TARING</o>",
+  "voice": "Baxt oynada emas, derazada. Boshingizni ko'taring.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni boshini telefondan ko'tarmaydigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

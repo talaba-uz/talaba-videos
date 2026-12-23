@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "eshak_quduq",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "ESHAK <o>QUDUQQA</o> TUSHDI",
+  "voice": "Bir kuni qari eshak chuqur quduqqa yiqilib tushdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "quduq_odam",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QUDUQNI <o>KO'MISH</o> KERAK",
+  "voice": "Egasi uni chiqara olmay, quduqni ko'mib tashlashga qaror qildi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "tuproq",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "TUPROQ <o>YOG'ILDI</o>",
+  "voice": "Odamlar tuproq tashlay boshlashdi. Eshak avval baqirdi, keyin jim qoldi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "eshak_silkin",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SILKITDI VA <o>CHIQDI</o>",
+  "voice": "Pastga qarashsa, eshak har bir tuproqni silkitib tashlab, ustiga chiqib turibdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "eshak_chiqdi",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "U <o>CHIQIB</o> KETDI",
+  "voice": "Oxiri quduq labiga yetdi va yurib chiqib ketdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "telefon_izoh",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "MASXARA. <o>TANQID.</o>",
+  "voice": "Sizga ham tuproq otishadi: masxara, tanqid, sendan chiqmaydi degan gaplar.",
+  "pad": 0.45
+ },
+ {
+  "draw": "zina",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "TUPROQ — <o>ZINAPOYA</o>",
+  "voice": "Sizni ko'mmoqchi bo'lgan tuproq, aslida chiqib ketishingiz uchun zinapoya.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni ustidan kulishgan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

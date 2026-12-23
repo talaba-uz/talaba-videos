@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "mix_xalta",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BIR XALTA <o>MIX</o>",
+  "voice": "Jahldor bir bolaga otasi bir xalta mix berdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "devor_mix",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "JAHL = <o>BITTA MIX</o>",
+  "voice": "Har safar jahli chiqsa, devorga bitta mix qoqishi kerak edi. Birinchi kuni o'ttiz to'rtta mix qoqildi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "devor_kam",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "JAHL <o>KAMAYDI</o>",
+  "voice": "Haftalar o'tib, mixlar kamaydi. Jahlni tutish mix qoqishdan osonroq ekan.",
+  "pad": 0.45
+ },
+ {
+  "draw": "devor_teshik",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "FAQAT <o>TESHIKLAR</o> QOLDI",
+  "voice": "Endi har sabrli kuni bitta mixni sug'urdi. Oxiri mix qolmadi. Faqat teshiklar qoldi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "devor_teshik",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "AVVALGIDEK <o>BO'LMAYDI</o>",
+  "voice": "Ota dedi: qara, bu devor endi hech qachon avvalgidek bo'lmaydi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "xabar",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "O'CHIRILDI... LEKIN <o>O'QILDI</o>",
+  "voice": "Jahl ustida yozilgan xabarni o'chirsa bo'ladi. Lekin u allaqachon o'qilgan.",
+  "pad": 0.45
+ },
+ {
+  "draw": "yurak_iz",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "IZ <o>QOLADI</o>",
+  "voice": "Uzr mixni sug'uradi. Teshik esa qoladi.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni jahli tez, lekin yuragi toza do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

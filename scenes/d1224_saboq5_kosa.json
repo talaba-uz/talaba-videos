@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "kosa_tosh",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "KOSA <o>TO'LDIMI?</o>",
+  "voice": "Ustoz kosani katta toshlar bilan to'ldirdi. To'ldimi? To'ldi, dedi talabalar.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kosa_shagal",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "YANA <o>JOY</o> BOR",
+  "voice": "U mayda shag'al sepdi. Shag'al toshlar orasiga kirdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kosa_qum",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QUM HAM <o>SIG'DI</o>",
+  "voice": "Keyin qum quydi. Qum har bir bo'shliqni egalladi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "uch_tosh",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "OILA. SOG'LIQ. <o>ORZU.</o>",
+  "voice": "Toshlar, oilangiz, sog'lig'ingiz, orzuingiz. Shag'al, ish va o'qish. Qum, qolgan mayda-chuyda.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kosa_xato",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "AVVAL QUM — <o>JOY YO'Q</o>",
+  "voice": "Agar kosaga avval qum solsangiz, toshlarga joy qolmaydi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "qum_lenta",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QUM — <o>CHEKSIZ LENTA</o>",
+  "voice": "Bugun eng ko'p qum, cheksiz lenta. U kunning har bir bo'shlig'iga sizib kiradi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "tong_tosh",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "AVVAL <o>TOSHLAR</o>",
+  "voice": "Ertalab birinchi bo'lib toshingizni soling. Qum baribir o'ziga joy topadi.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni doim vaqti yetmaydigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

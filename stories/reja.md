@@ -20,3 +20,4 @@ Joylash: cover_url=muqova4.jpg (thumb_offset BERMA), caption=tavsif4.txt aynan (
 | 2026-12-23 | 16:30 | kun/2026-12-23/qism4.mp4 (HAYOT SABOQLARI 4/5 "Bambuk daraxti", 73 s; + muqova4.jpg, tavsif4.txt) — 60 s dan uzun: faqat Reels, story'ga JOYLAMA | joylandi 2026-12-23 16:30 reel 18180148270459007 (story yo'q — 76 s) |
 Keyingi kunlar: kun/<sana>/qism4.mp4 (2026-12-23 dan; avval seriya/<sana>_*/qism4.mp4). Fayl bo'lmasa — zaxira: miya mavzusidagi yakka video (stories/miya/seriya.md, 3-6 fakt).
 Eski 6 qismli stories/sandiq/ssenariy.md BEKOR: hikoya 5 qismga qayta yozildi, ChatGPT rasmlari kerak emas.
+| 2026-12-24 | 16:30 | kun/2026-12-24/qism4.mp4 (HAYOT SABOQLARI 4/5 "Oyna va deraza", 56 s, chiziqli uslub; + muqova4.jpg, tavsif4.txt) — 60 s dan qisqa: Reels + story | joylanadi |

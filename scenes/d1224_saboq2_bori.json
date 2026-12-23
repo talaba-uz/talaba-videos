@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "gulxan",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "ICHIMIZDA <o>IKKI BO'RI</o> BOR",
+  "voice": "Bobo nevarasiga dedi: har birimizning ichimizda ikki bo'ri olishadi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "bori_qora",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>G'AZAB</o> VA HASAD",
+  "voice": "Biri g'azab, hasad va dangasalik.",
+  "pad": 0.45
+ },
+ {
+  "draw": "bori_oq",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SABR VA <o>MEHR</o>",
+  "voice": "Ikkinchisi sabr, mehr va umid.",
+  "pad": 0.45
+ },
+ {
+  "draw": "ikki_bori",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QAYSI BIRI <o>YUTADI?</o>",
+  "voice": "Nevara so'radi: qaysi biri yutadi? Bobo jilmaydi: sen qaysi birini boqsang, o'shasi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "lenta",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "HAR VIDEO — <o>YEM</o>",
+  "voice": "Bugun biz bo'rilarni telefon orqali boqamiz. Har bir video, har bir izoh qaysidir bo'riga yem.",
+  "pad": 0.45
+ },
+ {
+  "draw": "tun_telefon",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QAYSI BO'RI <o>UYG'ONADI?</o>",
+  "voice": "Yarim tunda janjal va g'iybat ko'rsangiz, ertalab qaysi bo'ri uyg'onishini bilasiz.",
+  "pad": 0.45
+ },
+ {
+  "draw": "bori_yem",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "UNI <o>SIZ</o> BOQASIZ",
+  "voice": "Bo'rilar o'z-o'zidan kuchaymaydi. Ularni siz boqasiz.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni yaxshi bo'rini boqayotgan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]
