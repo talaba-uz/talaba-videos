@@ -71,7 +71,7 @@ Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan;
 > **2026-12-22 DAN YANGI REJIM: kuniga 5 video = bitta hikoyaning 5 qismi. Qoidalar: seriya/README.md (o'qish shart).** Vazifa matnidagi "9:00 fakt / 13:20 asosiy / 15:00 o'yin / 18:00 trend" rejasi 12-21 bilan tugadi, endi faqat zaxira. Quyidagi qatorda fayl bo'lsa — AYNAN shuni joyla.
 > Joylashda: cover_url = muqovaN.jpg (thumb_offset BERMA), caption = tavsifN.txt matni aynan, keyin story.
 > **KUTISHDA — JOYLAMA (egasi, 2026-12-21 kech):** d1222_eshik_v2.mp4, d1222_uzuntun_v2.mp4, d1222_kornuqta_v2.mp4 (12-21 da 0 ko'rish olib o'chirilgan videolarning tuzatilgan nusxalari). Qachon qo'yishni egasi o'zi aytadi; hech bir vazifa ularni zaxira sifatida ham joylamasin. 12-22 da faqat "Sandiq siri" 5 qismi chiqadi.
-- joylanadi: 2026-12-23 20:00 — stories/oxirgi_kecha/oxirgi_kecha.mp4 (KOLLAJ-HIKOYA "Oxirgi kecha", MUSIC=ilhom — egasi tanladi; thumb_offset=1500; tavsif: stories/oxirgi_kecha/tavsif.txt; 94 s — story yo'q). Jonli sessiya joylaydi.
+- JOYLANDI 20:39: stories/oxirgi_kecha/oxirgi_kecha.mp4 (KOLLAJ-HIKOYA "Oxirgi kecha", MUSIC=ilhom — egasi tanladi; thumb_offset=1500; tavsif: stories/oxirgi_kecha/tavsif.txt; 94 s — story yo'q). Jonli sessiya joylaydi.
 - joylanadi: 2026-12-23 09:00 — kun/2026-12-23/qism1.mp4 (HAYOT SABOQLARI 1/5; cover_url: kun/2026-12-23/muqova1.jpg; tavsif: kun/2026-12-23/tavsif1.txt)
 - joylanadi: 2026-12-23 13:20 — kun/2026-12-23/qism2.mp4 (HAYOT SABOQLARI 2/5; cover_url: kun/2026-12-23/muqova2.jpg; tavsif: kun/2026-12-23/tavsif2.txt)
 - joylanadi: 2026-12-23 15:00 — kun/2026-12-23/qism3.mp4 (HAYOT SABOQLARI 3/5; cover_url: kun/2026-12-23/muqova3.jpg; tavsif: kun/2026-12-23/tavsif3.txt)
