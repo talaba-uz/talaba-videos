@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf')}
+@font-face{font-family:B;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/bitter/Bitter[wght].ttf')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#efe6d3;font-family:M}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#paper{background:radial-gradient(ellipse at 50% 40%,#f5eedf 0%,#ece1cb 70%,#e2d4b8 100%)}
+#imgw{overflow:hidden}
+#img{position:absolute;left:-100px;top:0;width:1280px;height:1920px;transform-origin:50% 50%}
+#vig{background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%);pointer-events:none}
+.strip{position:absolute;left:50px;right:50px;top:150px;padding:26px 34px 30px;background:#f7f1e3;color:#232019;
+ font-family:B;font-weight:800;font-size:54px;line-height:1.18;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.strip r,.r{color:#c0392b}.strip g,.g{color:#1f7a3f}
+.tag{position:absolute;padding:16px 30px 16px 54px;background:#fbf6ea;color:#232019;font-weight:800;font-size:44px;border-radius:10px;
+ box-shadow:0 8px 18px rgba(0,0,0,.3);white-space:nowrap}
+.tag:before{content:"";position:absolute;left:20px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#cbbfa6;box-shadow:inset 0 2px 3px rgba(0,0,0,.35)}
+.tag.green{color:#1f7a3f}.tag.red{color:#c0392b}
+.stamp{position:absolute;padding:14px 34px;border:9px solid;border-radius:14px;font-family:B;font-weight:900;font-size:66px;letter-spacing:3px;white-space:nowrap;
+ background:rgba(250,245,232,.82);mix-blend-mode:normal}
+.stamp.red{color:#c0392b;border-color:#c0392b}.stamp.green{color:#1f7a3f;border-color:#1f7a3f}
+#src{position:absolute;left:60px;right:60px;bottom:150px;text-align:center;font-size:30px;font-weight:600;color:#6d6455;font-style:italic}
+#badge{position:absolute;right:46px;bottom:46px;width:96px;height:96px;border-radius:50%;box-shadow:0 4px 12px rgba(0,0,0,.35);border:4px solid #f7f1e3}
+#tear{background:#efe6d3;z-index:50}
+#card{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.note{position:absolute;background:#fbf7ec;box-shadow:0 14px 34px rgba(0,0,0,.22);border-radius:6px}
+.big{font-family:B;font-weight:900}
+.lbl{font-size:40px;font-weight:700;color:#4a443a}
+.bar{position:absolute;height:64px;border-radius:8px}
+.chk{font-size:52px;white-space:nowrap;font-weight:800;color:#232019;display:flex;align-items:center;margin:34px 0}
+.chk .bx{width:70px;height:70px;border:6px solid #232019;border-radius:10px;margin-right:30px;position:relative;flex:none}
+.chk .bx b{position:absolute;left:4px;top:-30px;font-size:96px;color:#1f7a3f}
+</style></head><body>
+<div id="paper" class="full"></div>
+<div id="imgw" class="full"><img id="img"></div>
+<div id="vig" class="full"></div>
+<div id="card"></div>
+<div id="st" class="full"></div>
+<div id="stripw"></div>
+<div id="src"></div>
+<img id="badge" src="talaba_uz_profil.png">
+<svg width="0" height="0" style="position:absolute"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.22  0 0 0 0.09 0"/></filter></svg>
+<svg class="full" style="pointer-events:none;z-index:40"><rect width="1080" height="1920" filter="url(#grain)"/></svg>
+<div id="tear" class="full"></div>
+<script>
+let S=[],CUR=-1,IMGDIR="";
+let sd=7;const R=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+const E=x=>x<0?0:x>1?1:x, ease=x=>{x=E(x);return x*x*(3-2*x)}, back=x=>{x=E(x);const s=1.7;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+function jag(top,bottom){ // yirtilgan qirra clip-path
+ const p=[];const n=26;
+ if(top){for(let i=0;i<=n;i++)p.push(`${i/n*100}% ${(R()*2.2).toFixed(2)}%`);}else{p.push("0% 0%","100% 0%");}
+ if(bottom){for(let i=n;i>=0;i--)p.push(`${i/n*100}% ${(97.8+R()*2.2).toFixed(2)}%`);}else{p.push("100% 100%","0% 100%");}
+ return `polygon(${p.join(",")})`;}
+function setup(spec,dir){S=spec;IMGDIR=dir;}
+function cardHTML(s){
+ if(s.card==="taqqos") return `<div class="note" style="left:90px;top:470px;width:900px;height:880px;transform:rotate(-1deg)">
+  <div class="lbl" style="position:absolute;left:60px;top:70px">Talabalar taxmini</div><div class="bar" id="b1" style="left:60px;top:140px;background:#9bb6a3;width:0"></div>
+  <div class="big" style="position:absolute;right:60px;top:126px;font-size:76px;color:#232019"><span data-c="0,34,0"></span> kun</div>
+  <div class="lbl" style="position:absolute;left:60px;top:300px">Aslida</div><div class="bar" id="b2" style="left:60px;top:370px;background:#c0392b;width:0"></div>
+  <div class="big" style="position:absolute;right:60px;top:356px;font-size:76px;color:#c0392b"><span data-c="0,55,0"></span> kun</div>
+  <div class="big" id="k3" style="position:absolute;left:0;right:0;top:560px;text-align:center;font-size:62px;color:#232019;opacity:0">Vaqtida ulgurgan:<br><span class="r" style="font-size:110px">10 tadan 3 tasi</span></div></div>`;
+ if(s.card==="alkogol") return `<div class="note" style="left:90px;top:470px;width:900px;height:880px;transform:rotate(1deg)">
+  <div class="big" style="position:absolute;left:0;right:0;top:80px;text-align:center;font-size:150px;color:#232019"><span data-c="0,17,0"></span>–<span data-c="0,19,0"></span></div>
+  <div class="lbl" style="position:absolute;left:0;right:0;top:270px;text-align:center;font-size:52px">soat uxlamaslik</div>
+  <div class="big" id="k1" style="position:absolute;left:0;right:0;top:370px;text-align:center;font-size:120px;color:#c0392b;opacity:0">≈</div>
+  <div class="big" id="k2" style="position:absolute;left:0;right:0;top:500px;text-align:center;font-size:150px;color:#c0392b;opacity:0"><span data-c="0,0.05,2"></span>%</div>
+  <div class="lbl" id="k3" style="position:absolute;left:40px;right:40px;top:700px;text-align:center;font-size:46px;opacity:0">qonida alkogol bor odamnikidek natija</div></div>`;
+ if(s.card==="xotira") return `<div class="note" style="left:90px;top:470px;width:900px;height:880px;transform:rotate(-1.2deg)">
+  <div style="position:absolute;left:0;right:0;top:60px;text-align:center;font-size:170px">🧠</div>
+  <div class="lbl" style="position:absolute;left:60px;top:330px;font-size:46px">Yangi narsani eslab qolish</div>
+  <div style="position:absolute;left:60px;top:410px;width:780px;height:80px;border-radius:10px;background:#e3dccb"></div>
+  <div class="bar" id="b1" style="left:60px;top:410px;height:80px;background:#1f7a3f;width:780px"></div>
+  <div class="big" style="position:absolute;left:0;right:0;top:540px;text-align:center;font-size:170px;color:#c0392b">−<span data-c="0,40,0"></span>%</div>
+  <div class="lbl" style="position:absolute;left:0;right:0;top:740px;text-align:center;font-size:46px">gacha — uyqusiz tundan keyin</div></div>`;
+ if(s.card==="qadam") return `<div class="note" style="left:80px;top:470px;width:920px;height:900px;transform:rotate(.8deg);padding:90px 70px;box-sizing:border-box">
+  <div class="chk" id="c0"><div class="bx"><b>✓</b></div>Ishni <span class="r">&nbsp;3 ga&nbsp;</span> bo'ling</div>
+  <div class="chk" id="c1"><div class="bx"><b>✓</b></div>Bugun <span class="r">&nbsp;15 daqiqa&nbsp;</span> boshlang</div>
+  <div class="chk" id="c2"><div class="bx"><b>✓</b></div>Muddat — <span class="r">&nbsp;2 kun oldin</span></div></div>`;
+ if(s.card==="cta") return `<div class="note" style="left:110px;top:560px;width:860px;height:700px;transform:rotate(-1.5deg)">
+  <div style="position:absolute;left:0;right:0;top:80px;text-align:center;font-size:200px">📩</div>
+  <div class="big" style="position:absolute;left:40px;right:40px;top:360px;text-align:center;font-size:66px;color:#232019;line-height:1.2">«Ertaga boshlayman» deydigan<br><span class="r">do'stingizga</span> yuboring</div></div>`;
+ if(s.card==="end") return `<div class="note" style="left:110px;top:520px;width:860px;height:860px;transform:rotate(1deg);text-align:center">
+  <img src="talaba_uz_profil.png" style="width:230px;height:230px;border-radius:50%;margin-top:70px">
+  <div class="big" style="font-size:62px;color:#232019;margin-top:40px;line-height:1.2">Vaqtingiz yo'qmi?<br>Mustaqil ish, slayd,<br>referat — <span class="r">biz yozamiz</span></div>
+  <div style="display:inline-block;margin-top:40px;background:#c0392b;color:#fff;font-size:46px;font-weight:800;padding:20px 44px;border-radius:50px">👆 Profildagi havola → bot</div></div>`;
+ return "";}
+function build(i){
+ CUR=i;const s=S[i];sd=11+i*97;
+ const img=document.getElementById("img");
+ if(s.kind==="img"){img.src=IMGDIR+"/"+s.img;img.style.display="block";}else img.style.display="none";
+ document.getElementById("vig").style.display=s.kind==="img"?"block":"none";
+ document.getElementById("card").innerHTML=s.kind==="card"?cardHTML(s):"";
+ const sw=document.getElementById("stripw");sw.innerHTML="";
+ if(s.strip){const d=document.createElement("div");d.className="strip";d.innerHTML=s.strip;d.style.clipPath=jag(true,true);d.style.transform=`rotate(${(R()-.5)*2.4}deg)`;sw.appendChild(d);}
+ const st=document.getElementById("st");st.innerHTML="";
+ for(const k of (s.st||[])){const d=document.createElement("div");d.className=(k.t==="tag"?"tag":"stamp")+" "+(k.c||"");d.textContent=k.txt;d.style.left=k.x+"px";d.style.top=k.y+"px";d.dataset.r=k.r||0;d.dataset.at=k.at||0;d.dataset.t=k.t;d.style.opacity=0;st.appendChild(d);}
+ document.getElementById("src").textContent=s.src?("Manba: "+s.src):"";
+ document.getElementById("tear").style.clipPath=jag(false,true);
+}
+function render(i,t,D){
+ if(i!==CUR) build(i);
+ const s=S[i];
+ // yirtilgan qog'oz o'tishi
+ const tr=document.getElementById("tear"); const q=ease(t/0.45); tr.style.transform=`translateY(${-q*105}%)`; tr.style.display=(i===0&&t>0.45)||q>=1?"none":"block";
+ if(i===0) tr.style.display="none";
+ if(s.kind==="img"){const p=s.pan||[0,0,1,1.06];const k=E(t/D);const sc=p[2]+(p[3]-p[2])*k;
+  document.getElementById("img").style.transform=`translate(${p[0]*k}px,${p[1]*k}px) scale(${sc})`;}
+ const sw=document.querySelector(".strip");if(sw){const a=back((t-0.15)/0.4);sw.style.opacity=E((t-0.15)/0.2);sw.style.transform=`rotate(${-1+0.5*Math.sin(i)}deg) scale(${0.85+0.15*a})`;}
+ for(const d of document.querySelectorAll("#st > div")){const at=+d.dataset.at,k=t-at;
+  if(d.dataset.t==="stamp"){const a=E(k/0.18);d.style.opacity=a;d.style.transform=`rotate(${d.dataset.r}deg) scale(${2.2-1.2*ease(k/0.18)})`;}
+  else{const a=back(k/0.35);d.style.opacity=E(k/0.15);d.style.transform=`rotate(${d.dataset.r}deg) scale(${a})`;}}
+ // karta animatsiyalari
+ const cd=document.querySelector("#card .note");if(cd){cd.style.opacity=E((t-0.1)/0.3);}
+ const cnt=(el,k)=>{const [a,b,dec]=el.dataset.c.split(",").map(Number);const v=a+(b-a)*ease(k);el.textContent=dec?v.toFixed(dec).replace(".",","):Math.round(v);};
+ const cs=[...document.querySelectorAll("[data-c]")];
+ if(s.card==="taqqos"){const b1=document.getElementById("b1"),b2=document.getElementById("b2");
+  const k1=E((t-0.6)/1.2),k2=E((t-2.6)/1.4);b1.style.width=(34/55*480*ease(k1))+"px";b2.style.width=(480*ease(k2))+"px";cnt(cs[0],k1);cnt(cs[1],k2);
+  document.getElementById("k3").style.opacity=E((t-(D*0.7))/0.4);}
+ if(s.card==="alkogol"){cnt(cs[0],E((t-0.4)/1));cnt(cs[1],E((t-0.4)/1));document.getElementById("k1").style.opacity=E((t-1.6)/.3);
+  document.getElementById("k2").style.opacity=E((t-2.0)/.3);cnt(cs[2],E((t-2.0)/1.2));document.getElementById("k3").style.opacity=E((t-3.0)/.4);}
+ if(s.card==="xotira"){const k=E((t-0.8)/1.6);document.getElementById("b1").style.width=(780*(1-0.4*ease(k)))+"px";cnt(cs[0],k);}
+ if(s.card==="qadam"){const tt=[0.4,D*0.33,D*0.62];for(let j=0;j<3;j++){const c=document.getElementById("c"+j);const k=E((t-tt[j])/0.35);c.style.opacity=.25+.75*k;c.querySelector("b").style.opacity=E((t-tt[j]-0.3)/0.2);}}
+ if(s.card==="end"){cd&&(cd.style.transform=`rotate(1deg) scale(${0.9+0.1*back(t/0.5)})`);}
+ // chiqish
+}
+</script></body></html>
