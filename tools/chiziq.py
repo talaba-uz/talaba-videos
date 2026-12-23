@@ -3,7 +3,7 @@ Oq/krem fon, rasmlar bitta chiziq bilan o'zi chizilib boradi, to'q sariq urg'u, 
 oxirida OVOZSIZ talaba.uz kartasi (3 s, faqat musiqa).
 Usage:
   1) MUSIC=lofi VOICE=ASOSIY VOICE_KEY=.. RATE=-9% SEED=.. BANNER=0 python3 tools/make_video.py x.json x_base.mp4   (ovoz+musiqa)
-  2) HEADER="5 ODAT" python3 tools/chiziq.py x.json x_base.mp4 x.mp4
+  2) HEADER="5 ODAT" [NAME=Marjona ENDK=tabrik] python3 tools/chiziq.py x.json x_base.mp4 x.mp4
 JSON sahna: {"draw":"<tools/chiziq.html dagi SC kaliti>","num":0..5,"text":"... <o>urg'u</o> ...","voice":"...","pad":0.5}
 Yangi rasm kerak bo'lsa tools/chiziq.html ichidagi SC ga qo'shing (L=yopiq chiziq, O=ochiq chiziq, A=to'q sariq urg'u, person()=odam).
 """
@@ -20,7 +20,7 @@ spec2 = spec + [{"draw": "end", "num": 0, "text": ""}]; D2 = D + [END]
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
     pg.goto("file://" + T + "/chiziq.html"); pg.wait_for_timeout(600)
-    pg.evaluate("s=>setup(s)", spec2)
+    pg.evaluate("a=>setup(a[0],a[1],a[2])", [spec2, os.environ.get("NAME", ""), os.environ.get("ENDK", "xizmat")])
     pg.evaluate("h=>document.getElementById('hd').textContent=h", os.environ.get("HEADER", ""))
     n = 0
     for i, d in enumerate(D2):

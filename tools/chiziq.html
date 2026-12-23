@@ -44,7 +44,9 @@ function person(j,s=1){ // j: head, sh, hip, af:[elbow,hand], ab, lf:[knee,foot]
  return out;}
 const DIG={1:"M30 25 L56 8 L56 100 M34 100 H78",2:"M22 32 C22 2 80 2 80 32 C80 56 40 70 22 100 H82",
  3:"M24 18 C42 0 80 6 77 30 C74 50 52 52 46 52 C74 52 84 70 79 84 C72 108 30 106 20 88",4:"M64 102 V8 L16 72 H86",
- 5:"M78 10 H32 L26 50 C42 38 82 40 82 72 C82 104 36 108 20 88"};
+ 5:"M78 10 H32 L26 50 C42 38 82 40 82 72 C82 104 36 108 20 88",
+ 0:"M50 8 C12 8 12 104 50 104 C88 104 88 8 50 8 Z",7:"M18 10 H82 L40 104"};
+function dg(n,x,y,sc){return {d:DIG[n],k:"dig",tr:`translate(${x} ${y}) scale(${sc})`,sc}}
 function digit(n){return {d:DIG[n],k:"dig",tr:"translate(30 318) scale(1.5)"}}
 // --- rasmlar (600x600, yer ~470) ---
 const SC={
@@ -78,19 +80,45 @@ const SC={
  samolyot:()=>[O("M110 470 C150 455 140 420 175 400",{dash:1}),
   L("M170 380 L480 220 L330 330 Z"),A("M330 330 L480 220 L360 440 Z"),L("M330 330 L338 398 L360 440 Z"),
   O("M460 160 C470 150 485 150 490 162 C495 150 510 150 518 160 C528 178 490 200 490 205 C490 200 452 178 460 160 Z")],
+ // --- video tabrik (2026-12-23) ---
+ sovga:()=>[O("M120 470 H480"),L("M200 300 H400 V470 H200 Z"),L("M185 258 H415 V300 H185 Z"),A("M290 258 H310 V470 H290 Z"),
+  A("M300 256 C262 206 226 236 262 256 Z"),A("M300 256 C338 206 374 236 338 256 Z"),
+  O("M150 220 l10 10 m0 -10 l-10 10 M450 200 l12 12 m0 -12 l-12 12 M440 330 l8 8 m0 -8 l-8 8 M300 150 V185 M250 165 L262 192 M350 165 L338 192")],
+ ism:()=>[{k:"name"},A("M150 395 C250 418 360 372 470 398",{w:6,open:1}),
+  O("M120 200 l10 10 m0 -10 l-10 10 M480 230 l12 12 m0 -12 l-12 12"),A("M470 470 C450 450 440 435 455 425 C465 418 470 428 470 432 C470 428 475 418 485 425 C500 435 490 450 470 470 Z")],
+ sanoq:()=>[dg(2,90,250,1),dg(0,195,250,1),dg(2,300,250,1),dg(7,405,250,1),
+  O("M140 160 L120 120 M160 150 L160 105 M180 160 L200 120 M120 180 L85 165 M200 180 L235 165"),
+  O("M450 150 L430 110 M470 140 L470 95 M490 150 L510 110 M430 170 L395 155 M510 170 L545 155"),
+  A(circ(160,175,7)),A(circ(470,165,7)),O("M60 470 H540")],
+ tilak:()=>[O("M60 470 C200 460 400 480 540 468"),O("M470 120 C430 130 420 190 460 210 C430 215 400 180 410 150 C415 130 440 118 470 120 Z"),
+  A("M250 330 C238 270 322 270 310 330 L300 372 H260 Z"),O("M262 372 C262 382 298 382 298 372"),
+  A("M360 250 C351 205 413 205 404 250 L397 282 H367 Z"),A("M150 230 C143 196 191 196 184 230 L179 254 H155 Z"),
+  O("M110 120 l8 8 m0 -8 l-8 8 M330 140 l8 8 m0 -8 l-8 8 M520 300 l8 8 m0 -8 l-8 8")],
+ archa:()=>[O("M100 470 H500"),L("M300 110 L232 220 H266 L202 320 H246 L172 430 H428 L354 320 H398 L334 220 H368 Z"),L("M284 430 H316 V468 H284 Z"),
+  A("M300 70 L309 92 L332 92 L314 106 L321 128 L300 115 L279 128 L286 106 L268 92 L291 92 Z"),
+  O("M250 210 C285 228 320 228 352 206 M226 310 C280 336 330 336 382 306 M196 420 C270 440 340 440 410 416"),
+  A(circ(262,232,7)),A(circ(338,244,7)),A(circ(240,340,7)),A(circ(300,352,7)),A(circ(360,330,7)),A(circ(210,430-14,7)),A(circ(390,425-12,7))],
  end:()=>[L("M300 150 C430 150 480 200 480 260 C480 320 430 370 300 370 C270 370 245 367 225 362 L170 400 L190 345 C140 325 120 295 120 260 C120 200 170 150 300 150 Z")]
 };
+let NAME="Marjona",ENDK="xizmat";
+const ENDS={xizmat:'<div class="a">📚 Mustaqil ish, slayd,<br>referat, kurs ishi</div><div class="b">👆 Profildagi havola → bot</div><div class="c">🎁 Birinchi buyurtmaga sovg\'a</div>',
+ tabrik:'<div class="a">🎄 Yaqiningizni ISMI bilan<br>shunday tabriklang!</div><div class="b">👆 Buyurtma — profildagi bot</div><div class="c">⚡ 24 soatda tayyor · 31-dekabrgacha</div>'};
 let S=[],CUR=-1,els=[],tot=0;
-function setup(spec){S=spec;}
+function setup(spec,name,endk){S=spec;if(name)NAME=name;if(endk)ENDK=endk;document.getElementById("end").innerHTML=ENDS[ENDK];}
 function build(i){
  const g=document.getElementById("g"); g.innerHTML=""; els=[]; tot=0; CUR=i;
  const s=S[i]; let list=SC[s.draw](); if(s.num) list.unshift(digit(s.num));
  const centered = !s.num && s.draw!=="end";
- g.setAttribute("transform", centered? "translate(-40 0)":"");
+ g.setAttribute("transform", "");
  for(const e of list){
   const p=document.createElementNS("http://www.w3.org/2000/svg","path"); p.setAttribute("d",e.d);
   if(e.tr) p.setAttribute("transform",e.tr);
   p.setAttribute("stroke-linecap","round"); p.setAttribute("stroke-linejoin","round");
+  if(e.k==="name"){const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",300);t.setAttribute("y",360);
+   t.setAttribute("text-anchor","middle");t.setAttribute("font-family","GV");t.setAttribute("font-size",(NAME.length>7?118:140));t.setAttribute("fill",INK);t.textContent=NAME;
+   const cp=document.createElementNS("http://www.w3.org/2000/svg","clipPath");cp.id="nc"+i;const r=document.createElementNS("http://www.w3.org/2000/svg","rect");
+   r.setAttribute("x",40);r.setAttribute("y",150);r.setAttribute("height",300);r.setAttribute("width",0);cp.appendChild(r);g.appendChild(cp);t.setAttribute("clip-path",`url(#nc${i})`);
+   g.appendChild(t);e.rect=r;els.push({p:t,e,len:700,a:tot});tot+=700;continue;}
   if(e.k==="thick"){p.setAttribute("stroke",INK);p.setAttribute("stroke-width",e.w+6.4);p.setAttribute("fill","none");
    const q=p.cloneNode(); q.setAttribute("stroke",BG); q.setAttribute("stroke-width",e.w); e.inner=q;}
   else if(e.k==="dig"){p.setAttribute("stroke",OR);p.setAttribute("stroke-width",11);p.setAttribute("fill","none");}
@@ -98,7 +126,7 @@ function build(i){
    p.setAttribute("fill", e.k==="line"?BG:"none"); p.setAttribute("fill-opacity",0);}
   if(e.k==="acc"&&e.open){p.setAttribute("stroke",OR);}
   g.appendChild(p); if(e.inner){g.appendChild(e.inner); e.inner.setAttribute("pathLength",1); e.inner.style.strokeDasharray="1 1";}
-  const len=p.getTotalLength()*(e.tr?1.5:1);
+  const len=p.getTotalLength()*(e.tr?(e.sc||1.5):1);
   p.setAttribute("pathLength",1); p.style.strokeDasharray=e.dash?"0.02 0.03":"1 1"; p.style.strokeDashoffset=e.dash?0:1;
   els.push({p,e,len,a:tot}); tot+=len;
  }
@@ -115,12 +143,13 @@ function render(i,lt,D){
  const s=S[i], drawT=Math.min(Math.max(D*0.55,1.6),3.4), p=Math.min(lt/drawT,1);
  const pos=tot*(1-Math.pow(1-p,1.6)); let tip=null;
  for(const o of els){ const f=Math.max(0,Math.min(1,(pos-o.a)/o.len));
+  if(o.e.k==="name"){o.e.rect.setAttribute("width",520*f);continue;}
   if(!o.e.dash) o.p.style.strokeDashoffset=1-f; if(o.e.inner) o.e.inner.style.strokeDashoffset=1-f; else o.p.style.opacity=f>0?1:0;
   if(f>0&&f<1){const pt=o.p.getPointAtLength(o.p.getTotalLength()*f); tip=o.e.tr?null:pt;}
   if(o.e.k==="line") o.p.setAttribute("fill-opacity",f>=1?1:0);
   if(o.e.k==="acc"&&!o.e.open){const k=ease((lt-drawT*(o.a+o.len)/tot)/0.5); o.p.setAttribute("fill",OR); o.p.setAttribute("fill-opacity",f>=1?k:0);}
  }
- const pen=document.getElementById("pen"); if(tip){pen.setAttribute("cx",tip.x+(CUR>=0&&!S[i].num&&S[i].draw!=="end"?-40:0));pen.setAttribute("cy",tip.y);pen.setAttribute("opacity",.85);} else pen.setAttribute("opacity",0);
+ const pen=document.getElementById("pen"); if(tip){pen.setAttribute("cx",tip.x);pen.setAttribute("cy",tip.y);pen.setAttribute("opacity",.85);} else pen.setAttribute("opacity",0);
  // nafas (sekin zoom) va chiqish
  const out=ease((lt-(D-0.35))/0.35), sc=1+0.02*Math.min(lt/D,1);
  const art=document.getElementById("art"); art.style.transform=`scale(${sc})`; art.style.opacity=1-out;
