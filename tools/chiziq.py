@@ -2,7 +2,7 @@
 Oq/krem fon, rasmlar bitta chiziq bilan o'zi chizilib boradi, to'q sariq urg'u, katta 1-5 raqamlar, pastda so'zma-so'z yozuv,
 oxirida OVOZSIZ talaba.uz kartasi (3 s, faqat musiqa).
 Usage:
-  1) MUSIC=lofi VOICE=ASOSIY VOICE_KEY=.. SEED=.. BANNER=0 python3 tools/make_video.py x.json x_base.mp4   (ovoz+musiqa)
+  1) MUSIC=lofi VOICE=ASOSIY VOICE_KEY=.. RATE=-9% SEED=.. BANNER=0 python3 tools/make_video.py x.json x_base.mp4   (ovoz+musiqa)
   2) HEADER="5 ODAT" python3 tools/chiziq.py x.json x_base.mp4 x.mp4
 JSON sahna: {"draw":"<tools/chiziq.html dagi SC kaliti>","num":0..5,"text":"... <o>urg'u</o> ...","voice":"...","pad":0.5}
 Yangi rasm kerak bo'lsa tools/chiziq.html ichidagi SC ga qo'shing (L=yopiq chiziq, O=ochiq chiziq, A=to'q sariq urg'u, person()=odam).
@@ -29,7 +29,9 @@ with sync_playwright() as p:
             pg.screenshot(path=f"{fr}/{n:05d}.jpg", type="jpeg", quality=95); n += 1
     b.close()
 subprocess.run(["python3", T + "/music.py", str(END + 0.5), fr + "/m.wav", str(int(os.environ.get("SEED", "7")) + 1), os.environ.get("MUSIC", "lofi")], check=True, stdout=subprocess.DEVNULL)
-fc = (f"[1:a]aresample=44100,aformat=channel_layouts=stereo,afade=out:st={sum(D)-0.4}:d=0.4[a0];"
+# SOKIN=1 (standart): egasi tanlagan "sokin diktor" ovozi — ohang ~6% past, iliq EQ, yengil xona aksi (make_video'da RATE=-9% bilan)
+SOK = "asetrate=44100*0.94,aresample=44100,atempo=1.0638,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=4500:t=q:w=1.5:g=-1.5,aecho=0.8:0.5:45|70:0.12|0.07,loudnorm=I=-15:TP=-1.5," if os.environ.get("SOKIN","1")=="1" else ""
+fc = (f"[1:a]{SOK}aresample=44100,aformat=channel_layouts=stereo,afade=out:st={sum(D)-0.4}:d=0.4[a0];"
       f"[2:a]atrim=0:{END},afade=in:st=0:d=0.4,afade=out:st={END-0.9}:d=0.9,volume=0.6,aresample=44100,aformat=channel_layouts=stereo[a1];"
       f"[a0][a1]concat=n=2:v=0:a=1[a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{fr}/%05d.jpg", "-i", base, "-i", fr + "/m.wav",
