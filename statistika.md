@@ -236,3 +236,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - *Kesh ~2 soat eski — 12:47 dagi tezkor bilan bir xil, 13:20 qismi hali kelmagan. Yakuniy o'lchov ertalab.
 - 15:00: HAYOT SABOQLARI 3/5 "Kapalak va pilla" joylandi (reel 17924214024550370; story yo'q — 65 s).
 - Izohlar: yangi javobsiz izoh yo'q (Marjona'dagi "Robiya" ga javob berilgan). Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-23 17:47 (18:00 vazifasi)
+- Kesh ~5 soat eski (media), ~3 soat (izohlar) — 12:47 dagi raqamlar bilan bir xil, 13:20/15:00/16:30 qismlari hali kelmagan. 13:20 vs 18:00 taqqoslash ertalabki hisobotda.
+- 18:00: HAYOT SABOQLARI 5/5 "Bola va dengiz yulduzlari" joylandi (reel 18610561636066537 + story 18108565562057762 — seriyadagi yagona story, 57 s).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
