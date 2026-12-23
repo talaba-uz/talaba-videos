@@ -225,3 +225,14 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Tabrik namunalari ulashishda yetakchi (Malika 7) — lekin skip yuqori (65-72%).
 - 13:20: HAYOT SABOQLARI 2/5 "Tulki va uzum" joylanadi (13:20 vs 18:00 sinovi: bugun ikkalasi ham majoz → toza taqqoslash).
 - Izohlar: kesh ~4 soat eski, yangi izoh ko'rinmadi (Qurbaqa 1, Marjona 2 izohi keshda hali yo'q). Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-23 14:50 (15:00 vazifasi)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|
+| 06:00 | Video tabrik "Malika" v3 | 1250 | 1065 | 15 | 7 | 0 | 3.8 | 65.1 | 0 |
+| 09:00 | HAYOT SABOQLARI 1/5 Qurbaqa | 144 | 121 | 4 | 1 | 1 | 20.8 | 28.7 | 1 |
+| 11:09 | Video tabrik "Marjona" v2 | 521 | 457 | 3 | 1 | 2 | 3.6 | 72.1 | 2 |
+| 13:20 | HAYOT SABOQLARI 2/5 Tulki | —* | — | — | — | — | — | — | — |
+- *Kesh ~2 soat eski — 12:47 dagi tezkor bilan bir xil, 13:20 qismi hali kelmagan. Yakuniy o'lchov ertalab.
+- 15:00: HAYOT SABOQLARI 3/5 "Kapalak va pilla" joylandi (reel 17924214024550370; story yo'q — 65 s).
+- Izohlar: yangi javobsiz izoh yo'q (Marjona'dagi "Robiya" ga javob berilgan). Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q.
