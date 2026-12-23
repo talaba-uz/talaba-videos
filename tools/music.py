@@ -1,5 +1,7 @@
 """Fon musiqa (o'zimiz sintez qilamiz). Usage: python3 music.py seconds out.wav [seed] [style]
-style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan) | shchedryk (Carol of the Bells kuyi, 1916, ommaviy mulk) | pop (o'zimiz yozgan quvnoq ritm) | hikoya (tinch sharqona, dutorga o'xshash — hikoya videolari)"""
+style: lofi (standart) | yangiyil (Jingle Bells kuyi — 1857, ommaviy mulk; qo'ng'iroqchalar) | quiz (soat chiqillashi bilan) | shchedryk (Carol of the Bells kuyi, 1916, ommaviy mulk) | pop (o'zimiz yozgan quvnoq ritm) | hikoya (tinch sharqona, dutorga o'xshash — hikoya videolari)
+ | hujjatli (2026-12-23: tushuntiruvchi/hujjatli video foni — yumshoq pianino arpedjio, iliq torli pad, sekin puls, keyinroq yengil ritm)
+ | ilhom (2026-12-23: ilhomlantiruvchi — pianino + marimba ostinato, yorqinroq, yumshoq baraban)"""
 import sys, numpy as np, wave
 sec = float(sys.argv[1]); out = sys.argv[2]; seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 style = sys.argv[4] if len(sys.argv) > 4 else "lofi"
@@ -135,6 +137,57 @@ elif style == "hikoya":
             s0 = int(tpos*sr); Ln = min(int(0.08*sr), n - s0)
             if Ln > 0: out_sig[s0:s0+Ln] += 0.12*rng.standard_normal(Ln)*np.exp(-np.arange(Ln)/sr/0.02)
         tpos += beat; k += 1
+elif style in ("hujjatli", "ilhom"):
+    out_sig[:] = 0
+    bright = style == "ilhom"
+    bpm = (92 if bright else 80) + 2 * (seed % 3); beat = 60 / bpm; barL = 4 * beat
+    P = [[57,60,64],[53,57,60],[48,52,55],[55,59,62]] if not bright else [[48,52,55],[55,59,62],[57,60,64],[53,57,60]]
+    def piano(s0, m, amp, L=2.2):
+        Ln = min(int(L*sr), n - s0)
+        if Ln <= 0: return
+        pt = np.arange(Ln)/sr; fr = f(m)
+        y = sum((0.6**h) * np.sin(2*np.pi*fr*(h+1)*(1+0.0004*h*h)*pt) * np.exp(-pt*(1.2+0.9*h)) for h in range(6))
+        y *= np.minimum(1, pt/0.004)
+        out_sig[s0:s0+Ln] += amp * y
+    def mallet(s0, m, amp):
+        Ln = min(int(0.5*sr), n - s0)
+        if Ln <= 0: return
+        pt = np.arange(Ln)/sr; fr = f(m)
+        out_sig[s0:s0+Ln] += amp*(np.sin(2*np.pi*fr*pt) + 0.25*np.sin(2*np.pi*fr*4*pt)*np.exp(-pt/0.03))*np.exp(-pt/0.12)
+    nb = int(sec / barL) + 1
+    padsig = np.zeros(n)
+    for b in range(nb):
+        ch = P[b % 4]; s0 = int(b*barL*sr)
+        if s0 >= n: break
+        e = min(n, int((b+1)*barL*sr) + int(0.8*sr)); tt = np.arange(e-s0)/sr
+        env = np.minimum(1, tt/0.8) * np.minimum(1, np.maximum(0, (barL + 0.8 - tt))/0.8)
+        pd = sum(np.sin(2*np.pi*f(m+12)*tt + 0.3*np.sin(2*np.pi*0.2*tt)) + np.sin(2*np.pi*f(m+12)*1.004*tt) for m in ch)
+        padsig[s0:e] += 0.06 * pd * env
+        out_sig[s0:e] += 0.22*np.sin(2*np.pi*f(ch[0]-12)*tt)*np.exp(-tt/2.5)        # bas
+        arp = [0,1,2,1,0,1,2,1] if not bright else [0,2,1,2,0,2,1,2]
+        for k in range(8):                                                           # pianino arpedjio (8-lik)
+            ps = s0 + int(k*beat/2*sr); m = ch[arp[k]] + 12 + (12 if (k == 4 and b % 2) else 0)
+            piano(ps, m, 0.16 if k % 4 else 0.22)
+        if b % 2 == 1: piano(s0 + int(2*beat*sr), ch[2] + 24, 0.10)                # yuqori nota
+        if bright and b >= 2:
+            for k in range(16): mallet(s0 + int(k*beat/4*sr), ch[k % 3] + 24, 0.05 if k % 4 else 0.08)
+        if b >= 4:                                                                    # yumshoq ritm keyinroq kiradi
+            for k in range(4):
+                ks = s0 + int(k*beat*sr); Ln = min(int(0.25*sr), n - ks)
+                if Ln <= 0: continue
+                pt = np.arange(Ln)/sr
+                if k % 2 == 0: out_sig[ks:ks+Ln] += (0.30 if bright else 0.18)*np.sin(2*np.pi*(55+50*np.exp(-pt/0.03))*pt)*np.exp(-pt/0.12)
+                hs = ks + int(beat/2*sr); hl = min(int(0.05*sr), n - hs)
+                if hl > 0: out_sig[hs:hs+hl] += 0.03*rng.standard_normal(hl)*np.exp(-np.arange(hl)/sr/0.012)
+                if bright and k % 2 == 1:
+                    cl = min(int(0.12*sr), n - ks)
+                    if cl > 0: out_sig[ks:ks+cl] += 0.07*rng.standard_normal(cl)*np.exp(-np.arange(cl)/sr/0.03)
+    out_sig += padsig
+    # reverb (eksponensial shovqin IR, FFT konvolyutsiya)
+    irL = int(1.6*sr); ir = rng.standard_normal(irL) * np.exp(-np.arange(irL)/sr/0.45); ir /= np.sqrt(np.sum(ir**2))
+    N2 = 1 << int(np.ceil(np.log2(n + irL)))
+    wet = np.fft.irfft(np.fft.rfft(out_sig, N2) * np.fft.rfft(ir, N2), N2)[:n]
+    out_sig = out_sig + 0.35 * wet / (np.max(np.abs(wet)) + 1e-9) * np.max(np.abs(out_sig))
 out_sig *= 0.6 + 0.4 * np.minimum(1, t / 1.5) * np.minimum(1, (sec - t) / 1.5).clip(0)
 out_sig = out_sig / np.max(np.abs(out_sig)) * 0.8
 st = np.stack([out_sig, np.roll(out_sig, 300)], 1)
