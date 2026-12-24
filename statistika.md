@@ -262,3 +262,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Izohlar: 12-23 dagi "Raxmat ❤️🔥" (Marjona) ga 12-24 08:50 da javob berildi. "Osiyo" (tabrik uchun ism, @dildora15aripova) va "Robiya" so'rovlariga sahifa egasi o'zi javob bergan. Direct: bo'sh. Buyurtma (mustaqil ish) so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugungi kichik yaxshilanish: 9:00 "Quduqdagi eshak" — tavsif 1-qatorida savol-hook (davomini bilish uchun ko'rish) + aniq do'st tipi; skip'ni Ikki bo'ri (52.8%) bilan solishtiramiz.
 - 2026-12-24: "Quduqdagi eshak" (9:00, chiziqli uslub) — sahifa egasi o'chirdi ("bo'lmadi"). Qayta joylanmaydi: bugungi jadval to'liq, chiziqli uslubda skip 53-58% (majozda 30%). Xulosa: chiziqli uslubdagi saboqlarga birinchi 2 soniyada kuchliroq hook kerak.
+
+## Tezkor — 2026-12-24 12:50 (13:20 vazifasi)
+- Media keshi: 12-23 raqamlari ertalabki bilan deyarli bir xil (Robiya 236 ko'rish / 3 ulashish, Marjona v2 783 / 1). 12-24 Ikki bo'ri: 121 ko'rish, 0 ulashish, skip 53.2%. Fil va arqon (12-22) 1241 ko'rish, 34 like — majoz shabloni eng ko'p like olgan saboq.
+- 13:20: KOLLAJ "Onaning qo'ng'irog'i" (navbatdagi tayyor video, 72.6 s, story yo'q) joylanadi.
+- Izohlar (kesh ~4 soat): yangi javobsiz izoh yo'q. Fil'dagi "Pp bosin qaytadi" — obuna-almashish spami, javob berilmadi. Direct: bo'sh. Buyurtma so'raganlar: yo'q.
