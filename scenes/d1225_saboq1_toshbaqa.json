@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "poyga2",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "IKKINCHI <o>POYGA</o>",
+  "voice": "Bu poygani sizga hech kim aytmagan.",
+  "pad": 0.45
+ },
+ {
+  "draw": "quyon_chop",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QUYON <o>UXLAMADI</o>",
+  "voice": "Yutqazgan quyon bu safar uxlamadi. U yana poyga so'radi va osongina yutdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "toshbaqa_xarita",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "YO'LNI <o>MEN</o> TANLAYMAN",
+  "voice": "Toshbaqa o'ylab dedi: endi yo'lni men tanlayman. Marra daryoning narigi tomonida.",
+  "pad": 0.45
+ },
+ {
+  "draw": "daryo_quyon",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "DARYO <o>TO'SDI</o>",
+  "voice": "Quyon daryo bo'yida to'xtab qoldi. Toshbaqa esa suzib o'tdi va yutdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "birga",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "RAQIB EMAS — <o>JAMOA</o>",
+  "voice": "To'rtinchi poygada ular jamoa bo'lishdi. Quruqlikda quyon toshbaqani ko'tardi, daryoda toshbaqa quyonni.",
+  "pad": 0.45
+ },
+ {
+  "draw": "marra2",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "IKKALASI <o>YUTDI</o>",
+  "voice": "Ikkalasi ham avvalgidan ancha tez yetib keldi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kursdosh",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "KUCHNI <o>QO'SHING</o>",
+  "voice": "Biz ham kursdoshimiz bilan poyga qilamiz. Holbuki siz qiynalgan fanni u biladi, u qiynalganini esa siz.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni birga o'qiydigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

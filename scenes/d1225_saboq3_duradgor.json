@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "qiyshiq_uy",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "ENG YOMON <o>UY</o>",
+  "voice": "U eng yomon uyni qurdi. O'zi uchun.",
+  "pad": 0.45
+ },
+ {
+  "draw": "duradgor",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "QIRQ YIL — <o>UY QURDI</o>",
+  "voice": "Keksa duradgor qirq yil uy qurdi. Endi dam olmoqchi edi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "iltimos",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "OXIRGI <o>BITTA</o> UY",
+  "voice": "Xo'jayin iltimos qildi: oxirgi bitta uyni qurib ber.",
+  "pad": 0.45
+ },
+ {
+  "draw": "taxta",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "ARZON. QIYSHIQ. <o>SHOSHILIB.</o>",
+  "voice": "Ko'ngli yo'q edi. Arzon taxta, qiyshiq mix.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kalit",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BU UY — <o>SENGA</o>",
+  "voice": "Uy bitgach, xo'jayin kalitni uzatdi: bu uy, senga sovg'am.",
+  "pad": 0.45
+ },
+ {
+  "draw": "hayron",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BILGANIDA <o>EDI...</o>",
+  "voice": "Duradgor qotib qoldi. Bilganida, eng yaxshi uyini qurardi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "gisht",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SIZ <o>O'Z UYINGIZNI</o> QURYAPSIZ",
+  "voice": "Biz ham har kuni o'z uyimizni quramiz. Chala ish, bo'ldi-da degan har kun, o'sha uyning g'ishti. Unda esa o'zimiz yashaymiz.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni har ishni astoydil qiladigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

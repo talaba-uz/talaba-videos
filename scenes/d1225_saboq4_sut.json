@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "sariyog",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SUT — <o>SARIYOG'</o>",
+  "voice": "U sutni tepib, sariyog'ga aylantirdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "idish_ikki",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SILLIQ <o>DEVOR</o>",
+  "voice": "Ikki qurbaqa sut to'la idishga tushdi. Devori silliq.",
+  "pad": 0.45
+ },
+ {
+  "draw": "taslim",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "FOYDASI <o>YO'Q</o>",
+  "voice": "Birinchisi: foydasi yo'q, dedi va to'xtadi. U cho'kib ketdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "tepish",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "YANA <o>BIR</o> TEPISH",
+  "voice": "Ikkinchisi esa tepishda davom etdi. Bir daqiqa, o'n daqiqa, bir soat.",
+  "pad": 0.45
+ },
+ {
+  "draw": "chiqdi",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "SUT <o>SARIYOG'</o> BO'LDI",
+  "voice": "Birdan oyog'i qattiq narsaga tegdi: sut sariyog'ga aylangan edi! U sakrab chiqdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "yol_ozi",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "YO'LNI <o>O'ZI YASADI</o>",
+  "voice": "U qutulish yo'lini ko'rmagan edi. Yo'lni tepishlari yasadi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "deyarli",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "TO'XTAMANG — <o>DEYARLI</o> YETDINGIZ",
+  "voice": "Til o'rganasiz, natija yo'q. Sport qilasiz, o'zgarish yo'q. Ko'pchilik shu yerda to'xtaydi. Sariyog'ga bir daqiqa qolganda.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni taslim bo'lay deb turgan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

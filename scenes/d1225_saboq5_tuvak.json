@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "bosh_tuvak",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>BO'SH</o> TUVAK",
+  "voice": "Bo'sh tuvak bilan kelgan bola yutdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "urug_tarqat",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "KIMNING GULI <o>CHIROYLI?</o>",
+  "voice": "Qari podshoh bolalarga urug' berdi: kim eng chiroyli gul o'stirsa, taxt uniki.",
+  "pad": 0.45
+ },
+ {
+  "draw": "unmadi",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "HECH NARSA <o>UNMADI</o>",
+  "voice": "Bir bola urug'ni ekdi, har kuni suv quydi. Uch oy. Hech narsa.",
+  "pad": 0.45
+ },
+ {
+  "draw": "gullar_qator",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "HAMMADA GUL, <o>UNDA BO'SH</o>",
+  "voice": "Bahorda saroy gullarga to'ldi. Bola esa bo'sh tuvak bilan keldi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "toj",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "MEROSXO'R — <o>SHU BOLA</o>",
+  "voice": "Podshoh jilmaydi: merosxo'rim, shu bola.",
+  "pad": 0.45
+ },
+ {
+  "draw": "qaynoq",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "URUG'LAR <o>QAYNATILGAN</o> EDI",
+  "voice": "Chunki urug'lar qaynatilgan edi. Boshqalar ularni almashtirgan edi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "filtr",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "HALOLLIK — <o>ENG NODIR</o> GUL",
+  "voice": "Bugun hamma chiroyli gul ko'rsatadi: filtrli rasm, ko'chirilgan javob. Ishonch esa bo'sh tuvak bilan kelganga.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni yolg'on gapirmaydigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]

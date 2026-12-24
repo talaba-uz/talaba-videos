@@ -1,0 +1,74 @@
+[
+ {
+  "draw": "tuz_hovuch",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "BIR HOVUCH <o>TUZ</o>",
+  "voice": "Bir hovuch tuz, ikki xil ta'm.",
+  "pad": 0.45
+ },
+ {
+  "draw": "stakan_tuz",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "STAKANGA <o>TUZ</o>",
+  "voice": "Shogird doim nolirdi. Ustoz unga tuz berdi: stakanga sol va ich.",
+  "pad": 0.45
+ },
+ {
+  "draw": "achchiq",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>ACHCHIQ!</o>",
+  "voice": "Qalay? Achchiq! dedi shogird va yuzini burishtirdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kol_tuz",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "ENDI — <o>KO'LGA</o>",
+  "voice": "Keyin xuddi shuncha tuzni ko'lga sepdi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kol_ich",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "TUZ <o>BILINMADI</o>",
+  "voice": "Endi ich. Shogird ichdi. Suv toza va salqin edi.",
+  "pad": 0.45
+ },
+ {
+  "draw": "idish",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "OG'RIQ O'SHA — <o>IDISH</o> BOSHQA",
+  "voice": "Hayotdagi og'riq o'sha bir hovuch tuz. U o'zgarmaydi. O'zgaradigani, siz qanday idishsiz.",
+  "pad": 0.45
+ },
+ {
+  "draw": "kengay",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "STAKAN EMAS — <o>KO'L BO'LING</o>",
+  "voice": "Bitta achchiq gap butun kuningizni zaharlasa, dunyongiz stakandek kichik. Uni kengaytiring: do'stlar, kitob, orzu.",
+  "pad": 0.7
+ },
+ {
+  "draw": "samolyot",
+  "num": 0,
+  "emoji": "",
+  "label": "",
+  "text": "<o>DO'STINGIZGA</o> YUBORING",
+  "voice": "Buni kichik narsadan qattiq xafa bo'ladigan do'stingizga yuboring.",
+  "pad": 0.3
+ }
+]
