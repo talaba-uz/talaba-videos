@@ -1,0 +1,129 @@
+[
+ {
+  "sc": "sut_ikki",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biri cho'kdi. Ikkinchisi esa, sutni sariyog'ga aylantirdi.",
+  "cap": [
+   "BIRI *CHO'KDI*",
+   "IKKINCHISI ESA",
+   "SUTNI *SARIYOG'GA*",
+   "AYLANTIRDI"
+  ]
+ },
+ {
+  "sc": "sut_tush",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ikki qurbaqa sut to'la idishga tushib qoldi. Devorlari silliq. Chiqishning iloji yo'q.",
+  "cap": [
+   "IKKI *QURBAQA*",
+   "SUT TO'LA *IDISHGA*",
+   "TUSHIB QOLDI",
+   "DEVORLARI *SILLIQ*",
+   "CHIQISHNING",
+   "*ILOJI YO'Q*"
+  ]
+ },
+ {
+  "sc": "sut_chok",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Birinchisi biroz tepindi va dedi: foydasi yo'q. U to'xtadi, va cho'kib ketdi.",
+  "cap": [
+   "BIRINCHISI",
+   "BIROZ *TEPINDI*",
+   "VA DEDI:",
+   "*FOYDASI YO'Q*",
+   "U *TO'XTADI*",
+   "VA CHO'KIB KETDI"
+  ]
+ },
+ {
+  "sc": "sut_tep",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ikkinchisi esa tepishda davom etdi. Bir daqiqa. O'n daqiqa. Bir soat. Oyoqlari charchadi, lekin to'xtamadi.",
+  "cap": [
+   "IKKINCHISI ESA",
+   "*TEPISHDA* DAVOM ETDI",
+   "BIR *DAQIQA*",
+   "O'N *DAQIQA*",
+   "BIR *SOAT*",
+   "OYOQLARI *CHARCHADI*",
+   "LEKIN *TO'XTAMADI*"
+  ]
+ },
+ {
+  "sc": "sut_yog",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Birdan oyog'i qattiq narsaga tegdi. Sut sariyog'ga aylangan edi. U sakrab chiqdi.",
+  "cap": [
+   "BIRDAN OYOG'I",
+   "*QATTIQ* NARSAGA TEGDI",
+   "SUT *SARIYOG'GA*",
+   "AYLANGAN EDI",
+   "U *SAKRAB* CHIQDI"
+  ]
+ },
+ {
+  "sc": "sut_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U qutulish yo'lini ko'rmagan edi. Bu yo'lni, uning harakati yasadi.",
+  "cap": [
+   "U QUTULISH YO'LINI",
+   "*KO'RMAGAN* EDI",
+   "BU YO'LNI",
+   "UNING *HARAKATI*",
+   "YASADI"
+  ]
+ },
+ {
+  "sc": "m_kitob",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham shundaymiz. Til o'rganamiz, natija yo'q. Sport qilamiz, o'zgarish yo'q.",
+  "cap": [
+   "BIZ HAM *SHUNDAYMIZ*",
+   "TIL O'RGANAMIZ",
+   "*NATIJA YO'Q*",
+   "SPORT QILAMIZ",
+   "*O'ZGARISH YO'Q*"
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ko'pchilik aynan shu yerda to'xtaydi. Sariyog'ga bir daqiqa qolganda.",
+  "cap": [
+   "KO'PCHILIK *AYNAN*",
+   "SHU YERDA *TO'XTAYDI*",
+   "SARIYOG'GA",
+   "*BIR DAQIQA*",
+   "QOLGANDA"
+  ]
+ },
+ {
+  "sc": "sut_ikki",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni taslim bo'lay deb turgan do'stingizga yuboring.",
+  "cap": [
+   "BUNI *TASLIM* BO'LAY",
+   "DEB TURGAN",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]

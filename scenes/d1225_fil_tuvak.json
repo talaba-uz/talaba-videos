@@ -1,0 +1,128 @@
+[
+ {
+  "sc": "tv_toj",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bo'sh tuvak bilan kelgan bola, podshoh bo'ldi.",
+  "cap": [
+   "BO'SH *TUVAK*",
+   "BILAN KELGAN BOLA",
+   "*PODSHOH* BO'LDI"
+  ]
+ },
+ {
+  "sc": "tv_saroy",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Qari podshohning merosxo'ri yo'q edi. U bolalarga bittadan urug' berdi: kim eng chiroyli gul o'stirsa, taxt o'shaniki.",
+  "cap": [
+   "QARI *PODSHOH*",
+   "BOLALARGA",
+   "BITTADAN *URUG'* BERDI",
+   "KIM ENG *CHIROYLI*",
+   "GUL O'STIRSA",
+   "*TAXT* O'SHANIKI"
+  ]
+ },
+ {
+  "sc": "tv_ek",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir bola urug'ni ekdi. Har kuni suv quydi. Bir oy. Ikki oy. Uch oy. Tuvak bo'shligicha qoldi.",
+  "cap": [
+   "BIR BOLA",
+   "URUG'NI *EKDI*",
+   "HAR KUNI *SUV* QUYDI",
+   "BIR OY. IKKI OY",
+   "*UCH OY*",
+   "TUVAK *BO'SH*"
+  ]
+ },
+ {
+  "sc": "tv_gullar",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bahorda saroy gullarga to'ldi. Bola esa bo'sh tuvagini ko'tarib, uyalib keldi.",
+  "cap": [
+   "BAHORDA SAROY",
+   "*GULLARGA* TO'LDI",
+   "BOLA ESA",
+   "*BO'SH* TUVAGINI KO'TARIB",
+   "*UYALIB* KELDI"
+  ]
+ },
+ {
+  "sc": "tv_tanla",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Podshoh gullarga qaramadi. To'g'ri bolaning oldiga keldi va dedi: merosxo'rim shu.",
+  "cap": [
+   "PODSHOH GULLARGA",
+   "*QARAMADI*",
+   "TO'G'RI BOLANING",
+   "OLDIGA KELDI",
+   "*MEROSXO'RIM* SHU"
+  ]
+ },
+ {
+  "sc": "tv_urug",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Chunki hamma urug'lar qaynatilgan edi. Ulardan hech narsa unmasdi. Boshqalar urug'ni almashtirgan edi.",
+  "cap": [
+   "CHUNKI HAMMA URUG'LAR",
+   "*QAYNATILGAN* EDI",
+   "ULARDAN HECH NARSA",
+   "*UNMASDI*",
+   "BOSHQALAR URUG'NI",
+   "*ALMASHTIRGAN* EDI"
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bugun ham ko'pchilik chiroyli gul ko'rsatadi. Filtrli rasm. Katta va'da. Yolg'on bahona.",
+  "cap": [
+   "BUGUN HAM KO'PCHILIK",
+   "*CHIROYLI GUL*",
+   "KO'RSATADI",
+   "*FILTRLI* RASM",
+   "KATTA *VA'DA*",
+   "YOLG'ON *BAHONA*"
+  ]
+ },
+ {
+  "sc": "tv_bola",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin oxirida ishonchni, bo'sh tuvak bilan kelgan rostgo'y odam qozonadi.",
+  "cap": [
+   "LEKIN OXIRIDA",
+   "*ISHONCHNI*",
+   "BO'SH TUVAK BILAN KELGAN",
+   "*ROSTGO'Y* ODAM",
+   "QOZONADI"
+  ]
+ },
+ {
+  "sc": "tv_toj",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni hech qachon yolg'on gapirmaydigan do'stingizga yuboring.",
+  "cap": [
+   "BUNI HECH QACHON",
+   "*YOLG'ON* GAPIRMAYDIGAN",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]

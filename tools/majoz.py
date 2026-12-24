@@ -136,7 +136,8 @@ window.cover=cover;
 window.setT=setT;window.ready=Promise.all([document.fonts.load('900 70px M'),document.fonts.load('700 28px M')]);
 </script></body></html>""" % (FONT, json.dumps(SC, ensure_ascii=False))
 _acc = {"qizil": "#ef4444", "sariq": "#facc15"}.get(os.environ.get("ACCENT", "qizil"), os.environ.get("ACCENT", "#ef4444"))
-_js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "majoz_sahna.js")).read()
+import glob as _g
+_js = "\n".join(open(f).read() for f in sorted(_g.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "majoz_sahna*.js"))))
 PAGE = PAGE.replace("/*EXTRA*/", "const AC=%s,SER=%s,QISM=%s;" % (json.dumps(_acc), json.dumps(os.environ.get("SERIYA", "")), json.dumps(os.environ.get("QISM", ""))))
 PAGE = PAGE.replace("window.setT=setT;", _js + "\nwindow.setT=setT;")
 open(fr + "/page.html", "w").write(PAGE)

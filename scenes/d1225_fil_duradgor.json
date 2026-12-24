@@ -1,0 +1,125 @@
+[
+ {
+  "sc": "dg_uy",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "U eng yomon uyni qurdi. O'zi uchun.",
+  "cap": [
+   "U ENG *YOMON* UYNI",
+   "QURDI",
+   "*O'ZI* UCHUN"
+  ]
+ },
+ {
+  "sc": "dg_qur",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Keksa duradgor qirq yil davomida uy qurdi. Endi dam olmoqchi edi.",
+  "cap": [
+   "KEKSA *DURADGOR*",
+   "*QIRQ YIL*",
+   "UY QURDI",
+   "ENDI *DAM OLMOQCHI*",
+   "EDI"
+  ]
+ },
+ {
+  "sc": "dg_xojayin",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Xo'jayin iltimos qildi: ketishdan oldin, oxirgi bitta uyni qurib ber.",
+  "cap": [
+   "XO'JAYIN",
+   "*ILTIMOS* QILDI",
+   "KETISHDAN OLDIN",
+   "*OXIRGI* BITTA UYNI",
+   "QURIB BER"
+  ]
+ },
+ {
+  "sc": "dg_chala",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Duradgorning ko'ngli yo'q edi. Arzon taxta. Qiyshiq mix. Bo'ldi-da, dedi.",
+  "cap": [
+   "DURADGORNING",
+   "*KO'NGLI* YO'Q EDI",
+   "*ARZON* TAXTA",
+   "*QIYSHIQ* MIX",
+   "\"BO'LDI-DA\" DEDI"
+  ]
+ },
+ {
+  "sc": "dg_kalit",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Uy bitgach, xo'jayin unga kalitni uzatdi: bu uy, senga mening sovg'am.",
+  "cap": [
+   "UY BITGACH",
+   "XO'JAYIN *KALITNI*",
+   "UZATDI:",
+   "BU UY",
+   "*SENGA* SOVG'AM"
+  ]
+ },
+ {
+  "sc": "dg_uy",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Duradgor qotib qoldi. Bilganida edi, umrining eng yaxshi uyini qurardi.",
+  "cap": [
+   "DURADGOR",
+   "*QOTIB* QOLDI",
+   "BILGANIDA EDI",
+   "UMRINING *ENG YAXSHI*",
+   "UYINI QURARDI"
+  ]
+ },
+ {
+  "sc": "m_kitob",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham har kuni o'z uyimizni quramiz. Chala o'qilgan kitob. Bo'ldi-da, deb qilingan ish.",
+  "cap": [
+   "BIZ HAM HAR KUNI",
+   "*O'Z UYIMIZNI*",
+   "QURAMIZ",
+   "*CHALA* O'QILGAN KITOB",
+   "\"BO'LDI-DA\" DEB",
+   "QILINGAN *ISH*"
+  ]
+ },
+ {
+  "sc": "m_zina",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Har bir kun, o'sha uyning bitta g'ishti. Unda esa, o'zimiz yashaymiz.",
+  "cap": [
+   "HAR BIR KUN",
+   "O'SHA UYNING",
+   "BITTA *G'ISHTI*",
+   "UNDA ESA",
+   "*O'ZIMIZ* YASHAYMIZ"
+  ]
+ },
+ {
+  "sc": "dg_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni har ishni astoydil qiladigan do'stingizga yuboring.",
+  "cap": [
+   "BUNI HAR ISHNI",
+   "*ASTOYDIL* QILADIGAN",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]
