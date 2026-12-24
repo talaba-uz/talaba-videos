@@ -267,3 +267,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi: 12-23 raqamlari ertalabki bilan deyarli bir xil (Robiya 236 ko'rish / 3 ulashish, Marjona v2 783 / 1). 12-24 Ikki bo'ri: 121 ko'rish, 0 ulashish, skip 53.2%. Fil va arqon (12-22) 1241 ko'rish, 34 like — majoz shabloni eng ko'p like olgan saboq.
 - 13:20: KOLLAJ "Onaning qo'ng'irog'i" (navbatdagi tayyor video, 72.6 s, story yo'q) joylanadi.
 - Izohlar (kesh ~4 soat): yangi javobsiz izoh yo'q. Fil'dagi "Pp bosin qaytadi" — obuna-almashish spami, javob berilmadi. Direct: bo'sh. Buyurtma so'raganlar: yo'q.
+
+## Tezkor — 2026-12-24 14:47 (15:00 vazifasi)
+- Media keshi ~2 soat eski — 12:50 dagi raqamlar bilan bir xil (Ikki bo'ri 121 ko'rish / skip 53.2%; Onaning qo'ng'irog'i hali ma'lumotda yo'q).
+- 15:00: HAYOT SABOQLARI "Mix va devor" joylandi (reel 17914407771656685 + story 18149143078590380). Kichik yaxshilanish: video 0-soniyada bo'sh ekran bilan boshlanardi → 0–1.5 s ga 1.5-soniyadagi tayyor kadr (rasm + "BIR XALTA MIX") qo'yildi, keyin animatsiya uzluksiz davom etadi. Skip'ni Ikki bo'ri (53%) bilan solishtiramiz.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
