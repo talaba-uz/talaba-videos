@@ -261,3 +261,4 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Kollaj "Oxirgi kecha" (94 s) va chiziqli "Ikki bo'ri" skip 53-58% — majoz shablonidan (30%) yomonroq; birinchi 2 soniya hook kuchaytirilsin.
 - Izohlar: 12-23 dagi "Raxmat ❤️🔥" (Marjona) ga 12-24 08:50 da javob berildi. "Osiyo" (tabrik uchun ism, @dildora15aripova) va "Robiya" so'rovlariga sahifa egasi o'zi javob bergan. Direct: bo'sh. Buyurtma (mustaqil ish) so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugungi kichik yaxshilanish: 9:00 "Quduqdagi eshak" — tavsif 1-qatorida savol-hook (davomini bilish uchun ko'rish) + aniq do'st tipi; skip'ni Ikki bo'ri (52.8%) bilan solishtiramiz.
+- 2026-12-24: "Quduqdagi eshak" (9:00, chiziqli uslub) — sahifa egasi o'chirdi ("bo'lmadi"). Qayta joylanmaydi: bugungi jadval to'liq, chiziqli uslubda skip 53-58% (majozda 30%). Xulosa: chiziqli uslubdagi saboqlarga birinchi 2 soniyada kuchliroq hook kerak.
