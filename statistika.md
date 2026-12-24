@@ -272,3 +272,15 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi ~2 soat eski — 12:50 dagi raqamlar bilan bir xil (Ikki bo'ri 121 ko'rish / skip 53.2%; Onaning qo'ng'irog'i hali ma'lumotda yo'q).
 - 15:00: HAYOT SABOQLARI "Mix va devor" joylandi (reel 17914407771656685 + story 18149143078590380). Kichik yaxshilanish: video 0-soniyada bo'sh ekran bilan boshlanardi → 0–1.5 s ga 1.5-soniyadagi tayyor kadr (rasm + "BIR XALTA MIX") qo'yildi, keyin animatsiya uzluksiz davom etadi. Skip'ni Ikki bo'ri (53%) bilan solishtiramiz.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-24 17:50 (18:00 vazifasi; media ma'lumoti yangi)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 07:27 | Ikki bo'ri (chiziqli, hook tuzatilmagan) | 125 | 112 | 1 | 0 | 0 | 6.8 | 54.0 |
+| 13:21 | KOLLAJ Onaning qo'ng'irog'i (72.6 s) | 12 (4.5 soatda!) | 10 | 0 | 0 | 0 | 5.8 | 50.0 |
+| 15:00 | Mix va devor (chiziqli, 0-s hook kadri) | 117 (~3 soatda) | 103 | 3 | 0 | 1 | 13.5 | **38.1** |
+| 16:30 | Oyna va deraza (chiziqli, 0-s hook kadri) | 65 (~1.3 soatda) | 54 | 0 | 0 | 0 | 10.1 | 41.7 |
+- Kichik yaxshilanish natijasi: 0-soniyaga tayyor rasm+yozuv qo'yish skip'ni 54% → 38-42% ga tushirdi, o'rtacha tomosha 6.8 → 10-13.5 s. Hook qoidasi ishlayapti — davom ettiramiz.
+- Ogohlantirish: 13:20 dagi kollaj "Onaning qo'ng'irog'i" 4.5 soatda atigi 12 ko'rish — Instagram deyarli tarqatmagan (13:20 vaqt sinovi uchun salbiy belgi yoki kollaj/uzunlik muammosi). Ertalabki hisobotda aytilsin.
+- 18:00: "Kosadagi toshlar" (birinchi NEON fon) joylandi — reel 17918872650284592 + story 18118290974127093. Neon vs krem farqini ertaga solishtiramiz.
+- Izohlar (kesh ~3 soat): yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
