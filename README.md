@@ -60,6 +60,11 @@ Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan;
 
 ## KOLLAJ-HIKOYA (2026-12-23): egasi ChatGPT'da 8 ta rasm chizdiradi (men promptlarni yozaman: har biri to'liq, "savol berma, darhol chiz, rasmda yozuv bo'lmasin", qahramon tashqi ko'rinishi har promptda aynan bir xil), tools/kollaj.py qog'oz-kollaj qiladi. Musiqa: MUSIC=ilhom (egasi tanladi; tools/remiks.py bilan almashtirsa bo'ladi). Namuna: stories/oxirgi_kecha/.
 
+## YANGI FON: NEON va CHIZMA (sahifa egasi, 2026-12-24 ~15:30: "fonni o'zgartirish kerak, krem fon yoqmayapti, boshqacha, o'zgacha fon va o'zgacha g'oyalar kerak" → 4 variantdan "4 va 3" ni tanladi)
+- Krem/oq fon ENDI ISHLATILMAYDI. chiziq.py ga `THEME=neon` (qorong'i binafsha fon, chiziqlar neon chiroqdek porlaydi, pushti urg'u) yoki `THEME=chizma` (ko'k muhandis chizmasi, katakli, oq chiziqlar, sariq urg'u) bering. Muqova ham shu THEME bilan (COVER_ONLY=1 THEME=..).
+- Navbat bilan almashtir: neon ↔ chizma (kechki postlarga neon, "formula/reja/qadam" mavzulariga chizma mos). Birinchisi: 2026-12-24 18:00 "Kosadagi toshlar" — NEON.
+- Hook qoidasi o'z kuchida: 0-soniya bo'sh bo'lmasin (tayyor videoda 0–1.5 s ga 1.5-soniyadagi kadrni qo'yish: ffmpeg overlay enable='lt(t,1.5)').
+
 ## CHIZIQLI USLUB — 2026-12-24 DAN ASOSIY KO'RINISH (sahifa egasi, 2026-12-23: "video foni yoqdi", sokin ovoz varianti: "bo'ladi")
 - Ko'rinish: oq/krem fon, rasmlar o'zi chizilib boradi, to'q sariq urg'u, katta 1-5 raqamlar (ro'yxatli mavzuda), pastda so'zma-so'z yozuv, oxirida ovozsiz talaba.uz kartasi. Vosita: tools/chiziq.py + tools/chiziq.html. Namuna: kun/namuna/chiziq_5odat_sokin.mp4.
 - Buyruq: `MUSIC=lofi VOICE=ASOSIY VOICE_KEY=.. RATE=-9% SEED=.. BANNER=0 python3 tools/make_video.py x.json x_base.mp4` → `HEADER=".." SEED=.. python3 tools/chiziq.py x.json x_base.mp4 x.mp4` (SOKIN=1 standart: pastroq, iliq ovoz). endcard.py KERAK EMAS (karta ichida bor).
@@ -78,7 +83,7 @@ Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan;
 - (13:20 da joylandi, reel 18046024421892747) 2026-12-24 13:20 — stories/ona_qongiroq/ona_qongiroq.mp4 (KOLLAJ "Onaning qo'ng'irog'i" — TAYYOR, 72.6 s, MUSIC=ilhom, ASOSIY sokin ovoz; cover_url: stories/ona_qongiroq/muqova.jpg; tavsif: stories/ona_qongiroq/tavsif.txt; 60 s dan uzun → story yo'q). Zaxira kerak emas.
 - (15:00 da joylandi, reel 17914407771656685 + story 18149143078590380) 2026-12-24 15:00 — kun/2026-12-24/qism3.mp4 (HAYOT SABOQLARI: Mix va devor; cover_url: kun/2026-12-24/muqova3.jpg; tavsif: kun/2026-12-24/tavsif3.txt)
 - (16:30 da qism4 "Oyna va deraza" joylandi, reel 18123543593126053 + story 18099705206693931 — bir_foiz.mp4 16:10 gacha tayyor bo'lmadi) eski reja: 2026-12-24 16:30 — KOLLAJ "1% qoidasi" (stories/bir_foiz/bir_foiz.mp4; jonli sessiya yasaydi). 16:10 gacha tayyor bo'lmasa: qism4 hali joylanmagan bo'lsa — shuni, aks holda bu vaqtni O'TKAZIB YUBOR (kun bo'yi baribir 5 video)
-- joylanadi: 2026-12-24 18:00 — kun/2026-12-24/qism5.mp4 (HAYOT SABOQLARI: Kosadagi toshlar; 15:00 vazifasi 0–1.5 s ga tayyor kadr qo'ydi — hook qoidasi, qayta ishlash shart emas; cover_url: kun/2026-12-24/muqova5.jpg; tavsif: kun/2026-12-24/tavsif5.txt)
+- joylanadi: 2026-12-24 18:00 — kun/2026-12-24/qism5.mp4 (HAYOT SABOQLARI: Kosadagi toshlar; NEON fonda qayta yasaldi (egasi), hook tuzatilgan, muqova ham neon — qayta ishlash shart emas; cover_url: kun/2026-12-24/muqova5.jpg; tavsif: kun/2026-12-24/tavsif5.txt)
   (saboqlar — CHIZIQLI USLUB, MUSIC=hikoya, ASOSIY sokin ovoz, 50-58 s, oxirida ovozsiz talaba.uz kartasi; hammasi 60 s dan qisqa → story'ga ham)
 
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.

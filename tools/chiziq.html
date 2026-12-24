@@ -24,7 +24,21 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#f7f5f0
 <div id="end"><div class="a">📚 Mustaqil ish, slayd,<br>referat, kurs ishi</div><div class="b">👆 Profildagi havola → bot</div><div class="c">🎁 Birinchi buyurtmaga sovg'a</div></div>
 <div id="h">@talaba__uz</div>
 <script>
-const INK="#383838", OR="#ef9a0a", BG="#f7f5f0";
+let INK="#383838", OR="#ef9a0a", BG="#f7f5f0";
+// --- MAVZU (THEME) — 2026-12-24, sahifa egasi: "boshqacha, o'zgacha fon" → tanladi: neon va chizma. chiziq.py: THEME=neon|chizma (bo'sh = eski krem)
+const THEMES={
+ neon:{bg:"#120f1c",ink:"#5cf2ff",txt:"#ffffff",acc:"#ff4fd8",hd:"#8a7fb0",
+  css:"html,body{background:radial-gradient(ellipse at 50% 35%,#2a1f45 0%,#120f1c 70%)}#g{filter:url(#neon)}#cap span{text-shadow:0 0 18px rgba(92,242,255,.55)}#cap span.o{text-shadow:0 0 18px #ff4fd8}#end .b{box-shadow:0 0 30px #ff4fd8}#end .a{text-shadow:0 0 16px rgba(92,242,255,.6)}#gv{text-shadow:0 0 20px #5cf2ff}"},
+ chizma:{bg:"#164a86",ink:"#ffffff",txt:"#ffffff",acc:"#ffcf3a",hd:"#a8c6ea",
+  css:"html,body{background-color:#164a86;background-image:linear-gradient(rgba(255,255,255,.18) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.18) 2px,transparent 2px),linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}#hd{font-family:monospace;letter-spacing:10px}#end .b{color:#123a6b}"}};
+(function(){const t=THEMES[location.hash.slice(1)]; if(!t) return;
+ BG=t.bg; INK=t.ink; OR=t.acc;
+ const st=document.createElement("style");
+ st.textContent=`html,body{background:${t.bg}}#cap,#end .a{color:${t.txt}}#cap span.o{color:${t.acc}}#hd,#h,#end .c{color:${t.hd}}#end .b{background:${t.acc}}#gv{color:${t.txt}}`+t.css;
+ document.head.appendChild(st);
+ document.getElementById("pen").setAttribute("fill",t.ink);
+ document.body.insertAdjacentHTML("afterbegin",'<svg width="0" height="0" style="position:absolute"><filter id="neon" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b1"/><feGaussianBlur stdDeviation="9" result="b2"/><feMerge><feMergeNode in="b2"/><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge></filter></svg>');
+})();
 // --- yordamchilar ---
 function cap(ax,ay,bx,by,r){const L=Math.hypot(bx-ax,by-ay)||1,dx=(bx-ax)/L,dy=(by-ay)/L,nx=-dy*r,ny=dx*r;
  return `M${ax+nx} ${ay+ny} L${bx+nx} ${by+ny} A${r} ${r} 0 0 0 ${bx-nx} ${by-ny} L${ax-nx} ${ay-ny} A${r} ${r} 0 0 0 ${ax+nx} ${ay+ny} Z`}

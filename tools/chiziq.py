@@ -19,7 +19,7 @@ END = float(os.environ.get("END", "3.2")); FPS = 30
 spec2 = spec + [{"draw": "end", "num": 0, "text": ""}]; D2 = D + [END]
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
-    pg.goto("file://" + T + "/chiziq.html"); pg.wait_for_timeout(600)
+    pg.goto("file://" + T + "/chiziq.html#" + os.environ.get("THEME", "")); pg.wait_for_timeout(600)
     pg.evaluate("a=>setup(a[0],a[1],a[2])", [spec2, os.environ.get("NAME", ""), os.environ.get("ENDK", "xizmat")])
     pg.evaluate("h=>document.getElementById('hd').textContent=h", os.environ.get("HEADER", ""))
     n = 0
@@ -29,11 +29,11 @@ with sync_playwright() as p:
             pg.screenshot(path=f"{fr}/{n:05d}.jpg", type="jpeg", quality=95); n += 1
     if os.environ.get("COVER"):  # muqova (2026-12-24): COVER=muqova.jpg COVER_I=<sahna> COVER_TITLE="1-QATOR|<o>2-QATOR</o>" COVER_TOP="HAYOT SABOQLARI" COVER_QISM="1-QISM"
         ci = int(os.environ.get("COVER_I", "0")); pg.evaluate(f"render({ci},{D2[ci]-0.5},{D2[ci]})")
-        pg.evaluate("""a=>{const hd=document.getElementById('hd');hd.innerHTML='<div>'+a[0]+'</div>'+(a[1]?'<div style="display:inline-block;margin-top:26px;background:#ef9a0a;color:#fff;font-size:46px;letter-spacing:3px;padding:12px 38px;border-radius:50px">'+a[1]+'</div>':'');
-          hd.style.cssText='position:absolute;left:0;right:0;top:300px;text-align:center;font-size:72px;font-weight:800;letter-spacing:4px;color:#2f2f2f;line-height:1.1';
+        pg.evaluate("""a=>{const hd=document.getElementById('hd');hd.innerHTML='<div>'+a[0]+'</div>'+(a[1]?'<div style="display:inline-block;margin-top:26px;background:'+OR+';color:#fff;font-size:46px;letter-spacing:3px;padding:12px 38px;border-radius:50px">'+a[1]+'</div>':'');
+          hd.style.cssText='position:absolute;left:0;right:0;top:300px;text-align:center;font-size:72px;font-weight:800;letter-spacing:4px;line-height:1.1;color:'+getComputedStyle(document.getElementById('cap')).color;
           const art=document.getElementById('art');art.style.cssText='position:absolute;left:180px;top:520px;width:720px;height:720px;opacity:1;transform:none';
           const c=document.getElementById('cap');c.style.top='1270px';c.style.fontSize='84px';c.style.fontWeight='800';
-          c.innerHTML=a[2].split('|').map(x=>'<div>'+x.replace(/<o>/g,'<b style="color:#ef9a0a;font-weight:800">').replace(/<\\/o>/g,'</b>')+'</div>').join('');}""",
+          c.innerHTML=a[2].split('|').map(x=>'<div>'+x.replace(/<o>/g,'<b style="color:'+OR+';font-weight:800">').replace(/<\\/o>/g,'</b>')+'</div>').join('');}""",
           [os.environ.get("COVER_TOP", "HAYOT SABOQLARI"), os.environ.get("COVER_QISM", ""), os.environ.get("COVER_TITLE", "")])
         pg.screenshot(path=os.environ["COVER"], type="jpeg", quality=92)
         if os.environ.get("COVER_ONLY"): b.close(); print("muqova", os.environ["COVER"]); sys.exit(0)
