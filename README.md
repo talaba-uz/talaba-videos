@@ -78,7 +78,7 @@ Sahifa egasi yangi xizmat boshladi: SHAXSIY VIDEO TABRIK (Yangi yil, ismi bilan;
 - (13:20 da joylandi, reel 18046024421892747) 2026-12-24 13:20 — stories/ona_qongiroq/ona_qongiroq.mp4 (KOLLAJ "Onaning qo'ng'irog'i" — TAYYOR, 72.6 s, MUSIC=ilhom, ASOSIY sokin ovoz; cover_url: stories/ona_qongiroq/muqova.jpg; tavsif: stories/ona_qongiroq/tavsif.txt; 60 s dan uzun → story yo'q). Zaxira kerak emas.
 - (15:00 da joylandi, reel 17914407771656685 + story 18149143078590380) 2026-12-24 15:00 — kun/2026-12-24/qism3.mp4 (HAYOT SABOQLARI: Mix va devor; cover_url: kun/2026-12-24/muqova3.jpg; tavsif: kun/2026-12-24/tavsif3.txt)
 - joylanadi: 2026-12-24 16:30 — KOLLAJ "1% qoidasi" (stories/bir_foiz/bir_foiz.mp4; jonli sessiya yasaydi). 16:10 gacha tayyor bo'lmasa: qism4 hali joylanmagan bo'lsa — shuni, aks holda bu vaqtni O'TKAZIB YUBOR (kun bo'yi baribir 5 video)
-- joylanadi: 2026-12-24 18:00 — kun/2026-12-24/qism5.mp4 (HAYOT SABOQLARI: Kosadagi toshlar; cover_url: kun/2026-12-24/muqova5.jpg; tavsif: kun/2026-12-24/tavsif5.txt)
+- joylanadi: 2026-12-24 18:00 — kun/2026-12-24/qism5.mp4 (HAYOT SABOQLARI: Kosadagi toshlar; 15:00 vazifasi 0–1.5 s ga tayyor kadr qo'ydi — hook qoidasi, qayta ishlash shart emas; cover_url: kun/2026-12-24/muqova5.jpg; tavsif: kun/2026-12-24/tavsif5.txt)
   (saboqlar — CHIZIQLI USLUB, MUSIC=hikoya, ASOSIY sokin ovoz, 50-58 s, oxirida ovozsiz talaba.uz kartasi; hammasi 60 s dan qisqa → story'ga ham)
 
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
