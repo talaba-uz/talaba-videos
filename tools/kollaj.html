@@ -75,6 +75,18 @@ function cardHTML(s){
   <div class="chk" id="c0"><div class="bx"><b>✓</b></div>Ishni <span class="r">&nbsp;3 ga&nbsp;</span> bo'ling</div>
   <div class="chk" id="c1"><div class="bx"><b>✓</b></div>Bugun <span class="r">&nbsp;15 daqiqa&nbsp;</span> boshlang</div>
   <div class="chk" id="c2"><div class="bx"><b>✓</b></div>Muddat — <span class="r">&nbsp;2 kun oldin</span></div></div>`;
+ if(s.card==="hisob") return `<div class="note" style="left:90px;top:470px;width:900px;height:900px;transform:rotate(-1deg)">
+  <div class="lbl" style="position:absolute;left:0;right:0;top:60px;text-align:center;font-size:50px">Yiliga <span class="r">10 kun</span> × <span class="r">20 yil</span></div>
+  <div class="big" style="position:absolute;left:0;right:0;top:140px;text-align:center;font-size:190px;color:#c0392b">= <span data-c="0,200,0"></span></div>
+  <div class="lbl" style="position:absolute;left:0;right:0;top:370px;text-align:center;font-size:50px">kun birga</div>
+  <div class="lbl" style="position:absolute;left:60px;top:470px;font-size:36px">20 yil — 7300 kun</div>
+  <div style="position:absolute;left:60px;top:525px;width:780px;height:70px;border-radius:10px;background:#d9d0bc"></div>
+  <div class="bar" id="b1" style="left:60px;top:525px;height:70px;background:#c0392b;width:0"></div>
+  <div class="lbl" id="k1" style="position:absolute;left:60px;top:610px;font-size:34px;color:#c0392b;opacity:0">▲ birga o'tgan kunlar</div>
+  <div class="big" id="k2" style="position:absolute;left:0;right:0;top:700px;text-align:center;font-size:66px;color:#232019;opacity:0">7 oyga ham <span class="r">yetmaydi</span></div></div>`;
+ if(s.card==="cta2") return `<div class="note" style="left:110px;top:560px;width:860px;height:760px;transform:rotate(-1.5deg)">
+  <div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:190px">${s.icon||"📩"}</div>
+  <div class="big" style="position:absolute;left:40px;right:40px;top:340px;text-align:center;font-size:62px;color:#232019;line-height:1.22">${s.ctext}</div></div>`;
  if(s.card==="cta") return `<div class="note" style="left:110px;top:560px;width:860px;height:700px;transform:rotate(-1.5deg)">
   <div style="position:absolute;left:0;right:0;top:80px;text-align:center;font-size:200px">📩</div>
   <div class="big" style="position:absolute;left:40px;right:40px;top:360px;text-align:center;font-size:66px;color:#232019;line-height:1.2">«Ertaga boshlayman» deydigan<br><span class="r">do'stingizga</span> yuboring</div></div>`;
@@ -119,6 +131,9 @@ function render(i,t,D){
   document.getElementById("k2").style.opacity=E((t-2.0)/.3);cnt(cs[2],E((t-2.0)/1.2));document.getElementById("k3").style.opacity=E((t-3.0)/.4);}
  if(s.card==="xotira"){const k=E((t-0.8)/1.6);document.getElementById("b1").style.width=(780*(1-0.4*ease(k)))+"px";cnt(cs[0],k);}
  if(s.card==="qadam"){const tt=[0.4,D*0.33,D*0.62];for(let j=0;j<3;j++){const c=document.getElementById("c"+j);const k=E((t-tt[j])/0.35);c.style.opacity=.25+.75*k;c.querySelector("b").style.opacity=E((t-tt[j]-0.3)/0.2);}}
+ if(s.card==="hisob"){const k=E((t-0.5)/1.6);cnt(cs[0],k);const k2=E((t-2.0)/1.0);document.getElementById("b1").style.width=(780*200/7300*ease(k2)+ (k2>0?6:0))+"px";
+  document.getElementById("k1").style.opacity=E((t-2.6)/.3);document.getElementById("k2").style.opacity=E((t-(D*0.72))/.4);}
+ if(s.card==="cta2"){cd&&(cd.style.transform=`rotate(-1.5deg) scale(${0.9+0.1*back(t/0.5)})`);}
  if(s.card==="end"){cd&&(cd.style.transform=`rotate(1deg) scale(${0.9+0.1*back(t/0.5)})`);}
  // chiqish
 }
