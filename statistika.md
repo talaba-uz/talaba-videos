@@ -241,3 +241,23 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Kesh ~5 soat eski (media), ~3 soat (izohlar) — 12:47 dagi raqamlar bilan bir xil, 13:20/15:00/16:30 qismlari hali kelmagan. 13:20 vs 18:00 taqqoslash ertalabki hisobotda.
 - 18:00: HAYOT SABOQLARI 5/5 "Bola va dengiz yulduzlari" joylandi (reel 18610561636066537 + story 18108565562057762 — seriyadagi yagona story, 57 s).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: API xatosi ('messages'). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-23 (ertalab 2026-12-24 08:50 da o'lchov; Windsor keshi, yangilash tarifda yo'q)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 06:00 | Video tabrik "Malika" v3 | kinematografik | 1285 | 1100 | 15 | **7** | 0 | 3 | 65.2 | 0 |
+| 09:00 | SABOQ 1/5 Qurbaqa | majoz, 71 s | 150 | 125 | 4 | 1 | 1 | 19 | 30.1 | 1 |
+| 11:09 | Video tabrik "Marjona" v2 | kinematografik | 759 | 651 | 7 | 1 | 2 | 4 | 66.2 | 6 |
+| 13:20 | SABOQ 2/5 Tulki | majoz, 68 s | 127 | 115 | 4 | 0 | 0 | 13 | 37.1 | 0 |
+| 15:00 | SABOQ 3/5 Kapalak | majoz, 65 s | 165 | 136 | 1 | 0 | 0 | 15 | 30.4 | 0 |
+| 16:30 | SABOQ 4/5 Bambuk | majoz, 76 s | 159 | 139 | 3 | 1 | 0 | 18 | 35.3 | 0 |
+| 18:00 | SABOQ 5/5 Dengiz yulduzlari | majoz, 57 s | — | — | — | — | — | — | — | — (ma'lumotda hali yo'q) |
+| 19:08 | Video tabrik "Robiya" | kinematografik | 207 | 189 | 5 | 2 | 0 | 3 | 75.0 | 1 |
+| 20:39 | KOLLAJ "Oxirgi kecha" | kollaj, 94 s | 111 | 103 | 1 | 0 | 0 | 6 | 58.1 | 0 |
+| 12-24 07:27 | Ikki bo'ri (chiziqli) | chiziqli, 52 s | 117 (1.5 soatda) | 106 | 0 | 0 | 0 | 6 | 52.8 | 0 |
+- Sahifa reach: 12-22 — 3370 (yakuniy), 12-23 — 1024. followers_count = 5 (+1). Profil ko'rish, havola bosish, media_profile_visits/follows — API null.
+- ULASHISH: kun bo'yi 12 ta, 10 tasi video tabrik namunalaridan (Malika 7, Robiya 2, Marjona 1). Saboqlar: 2 ulashish/601 ko'rish. Saboqlar eng yaxshi USHLAB TURADI (skip 30-37%, 13-19 s), tabriklar eng ko'p ULASHILADI va ko'rish oladi (skip 65-75%).
+- 13:20 vs 18:00: Tulki 13:20 da 127 (kunning eng kami); 18:00 qismi ma'lumotda yo'q → taqqoslab bo'lmadi. Hozircha 13:20 ning afzalligi tasdiqlanmadi.
+- Kollaj "Oxirgi kecha" (94 s) va chiziqli "Ikki bo'ri" skip 53-58% — majoz shablonidan (30%) yomonroq; birinchi 2 soniya hook kuchaytirilsin.
+- Izohlar: 12-23 dagi "Raxmat ❤️🔥" (Marjona) ga 12-24 08:50 da javob berildi. "Osiyo" (tabrik uchun ism, @dildora15aripova) va "Robiya" so'rovlariga sahifa egasi o'zi javob bergan. Direct: bo'sh. Buyurtma (mustaqil ish) so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugungi kichik yaxshilanish: 9:00 "Quduqdagi eshak" — tavsif 1-qatorida savol-hook (davomini bilish uchun ko'rish) + aniq do'st tipi; skip'ni Ikki bo'ri (52.8%) bilan solishtiramiz.
