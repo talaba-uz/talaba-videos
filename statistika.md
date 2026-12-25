@@ -300,3 +300,13 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Hook qoidasi: Mix va devor'da skip 39% (yaxshi), Oyna va deraza'da 58% (to'liq kunlik ma'lumotda yomonlashdi) — faqat 0-soniya kadri yetarli emas, mavzu/birinchi gap ham muhim.
 - Izohlar: yangi izoh yo'q (12-24 08:50 dan beri). Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-25, egasi qarori): faqat FIL USLUBIDAGI majoz, 3 ta — 9:00 Ikki qurbaqa va sut, 13:20 Bo'sh tuvak, 18:00 Duradgorning oxirgi uyi. Kichik yaxshilanish: Fil uslubi + 0.6-s hook kadri; skip'ni Fil va arqon (31%) bilan solishtiramiz.
+
+## Tezkor — 2026-12-25 12:50 (13:20 vazifasi; media keshi ~4 soat)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 09:01 | FIL USLUBI Ikki qurbaqa va sut (67 s, 0.6-s hook kadri) | 134 (~4 soatda) | 125 | 1 | 0 | 0 | 12.5 | **38.4** |
+| 09:39 | (sahifa egasi joylagan post, t.me/mojiza_photo_video havolasi bilan) | 114 | 101 | 0 | 0 | 0 | 2.2 | 81.0 |
+- Fil uslubi: skip 38% (chiziqli uslubdagi hooksiz 54% dan yaxshi, Fil va arqon 31% ga yaqin). O'rtacha tomosha 12.5 s.
+- 12-24 18:00 "Kosadagi toshlar" (17918872650284592) Windsor ma'lumotida hali ham yo'q.
+- 13:20: FIL USLUBI "Bo'sh tuvak" joylandi — reel 18097457486282848 (70.6 s, story yo'q).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
