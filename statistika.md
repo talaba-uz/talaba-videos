@@ -319,3 +319,13 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 | 13:20 | FIL USLUBI Bo'sh tuvak | 0 (kesh hali yangilanmagan) | — | — | — | — | — | — |
 - Windsor keshi ~6 soat eski (force_refresh tarifda yo'q), raqamlar 12:50 dagiga yaqin.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-25 17:50 (18:00 vazifasi; media keshi ~5 soat)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 09:01 | FIL USLUBI Ikki qurbaqa va sut | 134 | 125 | 1 | 0 | 0 | 12.5 | 38.4 |
+| 09:39 | (sahifa egasi posti) | 114 | 101 | 0 | 0 | 0 | 2.2 | 81.0 |
+| 13:20 | FIL USLUBI Bo'sh tuvak | — (keshda hali yo'q) | — | — | — | — | — | — |
+- 12-24 yakuniy: Mix va devor 120/3 like/1 save (skip 38.9%), Oyna va deraza 112 (58.1%), Ikki bo'ri 126 (54.4%), Onaning qo'ng'irog'i 12. "Kosadagi toshlar" (12-24 18:00) hali ham ma'lumotda yo'q.
+- 18:00: FIL USLUBI "Duradgorning oxirgi uyi" joylandi — reel 17963747508411661 + story 18199808323403806 (59.2 s, cover muqova3.jpg).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
