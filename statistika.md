@@ -284,3 +284,19 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Ogohlantirish: 13:20 dagi kollaj "Onaning qo'ng'irog'i" 4.5 soatda atigi 12 ko'rish — Instagram deyarli tarqatmagan (13:20 vaqt sinovi uchun salbiy belgi yoki kollaj/uzunlik muammosi). Ertalabki hisobotda aytilsin.
 - 18:00: "Kosadagi toshlar" (birinchi NEON fon) joylandi — reel 17918872650284592 + story 18118290974127093. Neon vs krem farqini ertaga solishtiramiz.
 - Izohlar (kesh ~3 soat): yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-24 (ertalab 2026-12-25 08:50 da o'lchov; Windsor keshi)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 07:27 | Ikki bo'ri | chiziqli krem, hooksiz, 52 s | 125 | 112 | 1 | 0 | 0 | 6.8 | 54.0 | 0 |
+| 09:00 | Quduqdagi eshak | chiziqli | — | — | — | — | — | — | — | egasi o'chirdi |
+| 13:21 | KOLLAJ Onaning qo'ng'irog'i | kollaj, 72.6 s | 12 | 11 | 0 | 0 | 0 | 5.1 | 58.3 | 0 |
+| 15:00 | Mix va devor | chiziqli, 0-s hook kadri, 57 s | 119 | 106 | 3 | 0 | 1 | 13.2 | **39.3** | 0 |
+| 16:30 | Oyna va deraza | chiziqli, 0-s hook kadri, 56 s | 112 | 110 | 1 | 0 | 0 | 7.6 | 58.1 | 0 |
+| 18:00 | Kosadagi toshlar | NEON, 58.5 s | — | — | — | — | — | — | — | ma'lumotda hali yo'q |
+- Sahifa: reach 12-24 — 268 (12-23 — 1098, 12-22 — 3370). followers_count = 5 (o'zgarmadi). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- ULASHISH: kun bo'yi 0. Like: 5. Hech bir video 130 ko'rishdan oshmadi; 13:21 kollaj deyarli tarqatilmadi (12 ko'rish) — 13:20 vaqtining afzalligi yana tasdiqlanmadi (12-21 dan beri 13:20 videolari kunning eng kamlari qatorida).
+- Haftaning eng yaxshilari (ko'rish/ulashish): Video tabrik "Malika" 1291/7, Fil va arqon 1241/0 (34 like), Yangi yilga 13 kun 1137/3, "Marjona" 789/1.
+- Hook qoidasi: Mix va devor'da skip 39% (yaxshi), Oyna va deraza'da 58% (to'liq kunlik ma'lumotda yomonlashdi) — faqat 0-soniya kadri yetarli emas, mavzu/birinchi gap ham muhim.
+- Izohlar: yangi izoh yo'q (12-24 08:50 dan beri). Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-25, egasi qarori): faqat FIL USLUBIDAGI majoz, 3 ta — 9:00 Ikki qurbaqa va sut, 13:20 Bo'sh tuvak, 18:00 Duradgorning oxirgi uyi. Kichik yaxshilanish: Fil uslubi + 0.6-s hook kadri; skip'ni Fil va arqon (31%) bilan solishtiramiz.
