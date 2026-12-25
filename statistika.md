@@ -310,3 +310,12 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 12-24 18:00 "Kosadagi toshlar" (17918872650284592) Windsor ma'lumotida hali ham yo'q.
 - 13:20: FIL USLUBI "Bo'sh tuvak" joylandi — reel 18097457486282848 (70.6 s, story yo'q).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-25 14:50 (15:00 vazifasi; egasi qarori bo'yicha 15:00 da video YO'Q)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 09:01 | FIL USLUBI Ikki qurbaqa va sut | 137 | 127 | 1 | 0 | 0 | 12.4 | 38.6 |
+| 09:39 | (sahifa egasi posti) | 115 | 102 | 0 | 0 | 0 | 2.2 | 81.1 |
+| 13:20 | FIL USLUBI Bo'sh tuvak | 0 (kesh hali yangilanmagan) | — | — | — | — | — | — |
+- Windsor keshi ~6 soat eski (force_refresh tarifda yo'q), raqamlar 12:50 dagiga yaqin.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
