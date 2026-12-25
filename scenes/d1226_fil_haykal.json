@@ -1,0 +1,139 @@
+[
+ {
+  "sc": "hk_hook",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Tosh ichida ot yashiringan edi. Uni faqat bitta odam ko'rdi.",
+  "cap": [
+   "TOSH ICHIDA",
+   "*OT* YASHIRINGAN",
+   "EDI",
+   "UNI FAQAT *BITTA*",
+   "ODAM KO'RDI"
+  ]
+ },
+ {
+  "sc": "hk_tosh",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Maydonga ulkan qora tosh keltirishdi. Hamma uni oddiy tosh deb o'yladi.",
+  "cap": [
+   "MAYDONGA",
+   "ULKAN *QORA TOSH*",
+   "KELTIRISHDI",
+   "HAMMA UNI",
+   "*ODDIY* TOSH DEDI"
+  ]
+ },
+ {
+  "sc": "hk_ur",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Keksa usta esa uni har kuni urdi. Tongdan kechgacha. Bir yil.",
+  "cap": [
+   "KEKSA *USTA*",
+   "UNI HAR KUNI",
+   "URDI",
+   "TONGDAN *KECHGACHA*",
+   "*BIR YIL*"
+  ]
+ },
+ {
+  "sc": "hk_chiq",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir kuni tosh ichidan go'zal ot chiqdi. Xuddi hozir chopib ketadigandek.",
+  "cap": [
+   "BIR KUNI",
+   "TOSH ICHIDAN",
+   "GO'ZAL *OT* CHIQDI",
+   "XUDDI *CHOPIB*",
+   "KETADIGANDEK"
+  ]
+ },
+ {
+  "sc": "hk_bola",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir bola so'radi: Ota, toshda ot borligini qayerdan bildingiz?",
+  "cap": [
+   "BIR BOLA SO'RADI:",
+   "OTA, TOSHDA *OT*",
+   "BORLIGINI",
+   "*QAYERDAN* BILDINGIZ?"
+  ]
+ },
+ {
+  "sc": "hk_usta",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Usta jilmaydi: Men otni yasamadim. Ot bo'lmagan hamma narsani olib tashladim, xolos.",
+  "cap": [
+   "MEN OTNI",
+   "*YASAMADIM*",
+   "OT BO'LMAGAN",
+   "HAMMA NARSANI",
+   "*OLIB TASHLADIM*"
+  ]
+ },
+ {
+  "sc": "telefon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz esa o'zimizni topish uchun doim nimadir qo'shamiz. Yana kurs, yana reja.",
+  "cap": [
+   "BIZ ESA",
+   "DOIM NIMADIR",
+   "*QO'SHAMIZ*",
+   "YANA *KURS*",
+   "YANA *REJA*"
+  ]
+ },
+ {
+  "sc": "m_zina",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Kerakli odam allaqachon ichingizda. Uni ortiqcha soatlar, yomon odatlar, abadiy keyinroq yopib turibdi.",
+  "cap": [
+   "KERAKLI ODAM",
+   "*ICHINGIZDA*",
+   "UNI *ORTIQCHA*",
+   "SOATLAR",
+   "YOMON ODATLAR",
+   "*KEYINROQ* YOPGAN"
+  ]
+ },
+ {
+  "sc": "hk_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ortiqchasini olib tashlang. Qolgani, haqiqiy siz.",
+  "cap": [
+   "*ORTIQCHASINI*",
+   "OLIB TASHLANG",
+   "QOLGANI",
+   "*HAQIQIY SIZ*"
+  ]
+ },
+ {
+  "sc": "hk_tong2",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni o'zini izlayotgan do'stingizga yuboring.",
+  "cap": [
+   "BUNI O'ZINI",
+   "*IZLAYOTGAN*",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]

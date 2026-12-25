@@ -1,0 +1,139 @@
+[
+ {
+  "sc": "py_tok",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Choy toshib ketdi. Usta esa quyishda davom etdi.",
+  "cap": [
+   "CHOY *TOSHIB*",
+   "KETDI",
+   "USTA ESA",
+   "*QUYISHDA*",
+   "DAVOM ETDI"
+  ]
+ },
+ {
+  "sc": "py_keldi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir olim donishmand huzuriga keldi: Menga hikmat o'rgating.",
+  "cap": [
+   "BIR *OLIM*",
+   "DONISHMAND",
+   "HUZURIGA KELDI",
+   "MENGA *HIKMAT*",
+   "O'RGATING"
+  ]
+ },
+ {
+  "sc": "py_gap",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Lekin donishmand og'iz ochmasdan, olim o'zi bilganlarini gapirib ketdi.",
+  "cap": [
+   "LEKIN",
+   "DONISHMAND",
+   "OG'IZ OCHMASDAN",
+   "OLIM *O'ZI BILGANLARINI*",
+   "GAPIRIB KETDI"
+  ]
+ },
+ {
+  "sc": "py_quy",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Donishmand jimgina choy quydi. Piyola to'ldi. Choy dasturxonga oqdi.",
+  "cap": [
+   "DONISHMAND",
+   "*JIMGINA* CHOY QUYDI",
+   "PIYOLA *TO'LDI*",
+   "CHOY",
+   "*DASTURXONGA* OQDI"
+  ]
+ },
+ {
+  "sc": "py_tok",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "To'xtang, piyola to'lib ketdi! Donishmand choynakni qo'ydi: Sen ham shu piyolasan.",
+  "cap": [
+   "TO'XTANG!",
+   "PIYOLA *TO'LDI*!",
+   "SEN HAM",
+   "*SHU PIYOLASAN*"
+  ]
+ },
+ {
+  "sc": "py_bosh",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "To'la piyolaga hech narsa sig'maydi. Avval uni bo'shat.",
+  "cap": [
+   "TO'LA PIYOLAGA",
+   "HECH NARSA",
+   "*SIG'MAYDI*",
+   "AVVAL UNI",
+   "*BO'SHAT*"
+  ]
+ },
+ {
+  "sc": "m_bilaman",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham shu olimmiz. Ota-ona maslahat bersa: bilaman. Ustoz xatoni ko'rsatsa: bilaman.",
+  "cap": [
+   "BIZ HAM",
+   "*SHU OLIMMIZ*",
+   "OTA-ONA MASLAHATI:",
+   "*BILAMAN*",
+   "USTOZ TANQIDI:",
+   "*BILAMAN*"
+  ]
+ },
+ {
+  "sc": "eshik",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bilaman, degan so'z eshikni yopadi. Bilmayman, degan so'z esa uni ochadi.",
+  "cap": [
+   "\"BILAMAN\"",
+   "ESHIKNI *YOPADI*",
+   "\"BILMAYMAN\"",
+   "UNI *OCHADI*"
+  ]
+ },
+ {
+  "sc": "py_bosh",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Eng aqlli odam ko'p biladigan emas. Hali o'rganishga joyi bor odam.",
+  "cap": [
+   "ENG *AQLLI* ODAM",
+   "KO'P BILADIGAN",
+   "EMAS",
+   "O'RGANISHGA",
+   "*JOYI BOR* ODAM"
+  ]
+ },
+ {
+  "sc": "py_keldi",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni hamma narsani biladigan do'stingizga yuboring.",
+  "cap": [
+   "BUNI *HAMMA NARSANI*",
+   "BILADIGAN",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]

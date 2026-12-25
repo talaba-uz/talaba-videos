@@ -1,0 +1,145 @@
+[
+ {
+  "sc": "ec_tupolon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Uyi tor edi. Donishmand esa: echkini ham uyga kirit, dedi.",
+  "cap": [
+   "UYI *TOR* EDI",
+   "DONISHMAND ESA",
+   "*ECHKINI* HAM",
+   "UYGA KIRIT, DEDI"
+  ]
+ },
+ {
+  "sc": "ec_tor",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Kichkina kulbada yetti jon yashardi. Qadam bosishga joy yo'q.",
+  "cap": [
+   "KICHKINA KULBADA",
+   "*YETTI* JON",
+   "QADAM BOSISHGA",
+   "JOY *YO'Q*"
+  ]
+ },
+ {
+  "sc": "ec_shikoyat",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ota donishmandga noliydi: Uyim juda tor!",
+  "cap": [
+   "OTA *NOLIYDI*:",
+   "UYIM JUDA *TOR*!"
+  ]
+ },
+ {
+  "sc": "ec_echki",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Donishmand: echkingni uyga olib kir, dedi. Ota hayron, lekin kiritdi.",
+  "cap": [
+   "*ECHKINGNI*",
+   "UYGA OLIB KIR",
+   "OTA *HAYRON*",
+   "LEKIN KIRITDI"
+  ]
+ },
+ {
+  "sc": "ec_tupolon",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Bir hafta to'polon. Echki ma'raydi, bolalar yig'laydi.",
+  "cap": [
+   "BIR HAFTA",
+   "*TO'POLON*",
+   "ECHKI *MA'RAYDI*",
+   "BOLALAR *YIG'LAYDI*"
+  ]
+ },
+ {
+  "sc": "ec_chiqar",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ota yana keldi: Battar bo'ldi! Donishmand: Endi echkini chiqar.",
+  "cap": [
+   "*BATTAR* BO'LDI!",
+   "DONISHMAND:",
+   "ENDI ECHKINI",
+   "*CHIQAR*"
+  ]
+ },
+ {
+  "sc": "ec_keng",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Ertasi kuni ota quvonib keldi: Uyim shunchalik keng ekan!",
+  "cap": [
+   "ERTASI KUNI",
+   "*QUVONIB* KELDI",
+   "UYIM SHUNCHALIK",
+   "*KENG* EKAN!"
+  ]
+ },
+ {
+  "sc": "ec_keng",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Uy bir qarich ham kattalashmadi. Faqat ko'z o'zgardi.",
+  "cap": [
+   "UY BIR QARICH HAM",
+   "*KATTALASHMADI*",
+   "FAQAT",
+   "*KO'Z* O'ZGARDI"
+  ]
+ },
+ {
+  "sc": "m_oila",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Biz ham sog'lig'imizni, ota-onamizni, tinch kunimizni, qo'ldan ketgandagina qadrlaymiz.",
+  "cap": [
+   "*SOG'LIQ*",
+   "*OTA-ONA*",
+   "TINCH KUN",
+   "QO'LDAN",
+   "*KETGANDA*",
+   "QADRLAYMIZ"
+  ]
+ },
+ {
+  "sc": "ec_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Baxt uchun ko'proq narsa kerak emas. Bor narsani ko'ra olish kerak. Echkisiz.",
+  "cap": [
+   "BAXT UCHUN",
+   "*KO'PROQ* KERAK EMAS",
+   "BOR NARSANI",
+   "*KO'RA OLISH* KERAK",
+   "ECHKISIZ"
+  ]
+ },
+ {
+  "sc": "ec_tong",
+  "emoji": "",
+  "label": "",
+  "text": "",
+  "voice": "Buni doim noliydigan do'stingizga yuboring.",
+  "cap": [
+   "BUNI DOIM",
+   "*NOLIYDIGAN*",
+   "DO'STINGIZGA *YUBORING* 📩"
+  ]
+ }
+]
