@@ -344,3 +344,12 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - "Kosadagi toshlar" (12-24 18:00) ham ma'lumotda hali yo'q.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-26): tayyor navbat — 9:00 Tosh ichidagi ot, 13:20 To'la piyola, 18:00 Echki va tor uy (Fil uslubi, hammasi <60 s → story ham). Kichik yaxshilanish: hammasi 60 s dan qisqa (story'ga ham chiqadi) — story orqali obunachilarga yetishni kuzatamiz.
+
+## Tezkor — 2026-12-26 13:20 (13:20 vazifasi; media keshi ~4.5 soat)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 12-25 18:00 | FIL Duradgorning oxirgi uyi | 109 | 107 | 1 | 0 | 0 | 9.9 | 41.6 |
+| 12-25 21:54 | (sahifa egasi posti "Redline Rain game") | 147 | 118 | 1 | 0 | 0 | 6.4 | 58.9 |
+| 12-26 09:00 | FIL Tosh ichidagi ot | — (keshda hali yo'q) | — | — | — | — | — | — |
+- 13:20: FIL USLUBI "To'la piyola" joylandi — reel 18247420693317628 + story 18158577151537449 (58.9 s, cover muqova2.jpg).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
