@@ -329,3 +329,18 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 12-24 yakuniy: Mix va devor 120/3 like/1 save (skip 38.9%), Oyna va deraza 112 (58.1%), Ikki bo'ri 126 (54.4%), Onaning qo'ng'irog'i 12. "Kosadagi toshlar" (12-24 18:00) hali ham ma'lumotda yo'q.
 - 18:00: FIL USLUBI "Duradgorning oxirgi uyi" joylandi — reel 17963747508411661 + story 18199808323403806 (59.2 s, cover muqova3.jpg).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-25 (ertalab 2026-12-26 08:50 da o'lchov)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 09:01 | FIL Ikki qurbaqa va sut | Fil uslubi majoz, 67 s | 140 | 128 | 1 | 0 | 0 | 12.7 | 38.0 | 0 |
+| 09:39 | (sahifa egasi posti, t.me havola) | — | 120 | 107 | 0 | 0 | 0 | 2.3 | 80.2 | 0 |
+| 13:20 | FIL Bo'sh tuvak (18097457486282848) | Fil uslubi, 70.6 s | — | — | — | — | — | — | — | Windsor ma'lumotida yo'q (o'chirilganmi yoki kesh?) |
+| 18:00 | FIL Duradgorning oxirgi uyi | Fil uslubi, 59.2 s | 109 | 107 | 1 | 0 | 0 | 9.9 | 41.6 | 0 |
+| 21:54 | (sahifa egasi posti "Redline Rain game") | — | 147 | 118 | 1 | 0 | 0 | 6.4 | 58.9 | 1 (javob berilgan) |
+- Sahifa: reach 12-25 — 232 (12-24 — 507). followers_count = 6 (+1). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- ULASHISH: kun bo'yi 0. Fil uslubidagi yangi majozlar skip 38-42% (yaxshi ushlaydi), lekin tarqalish 110-140 da qolmoqda — "Fil va arqon" (1244/34 like) darajasiga chiqmadi.
+- 13:20 vs 18:00: 13:20 videosi ma'lumotda yo'q, solishtirib bo'lmadi; 12-21 dan beri 13:20 afzalligi tasdiqlanmagan.
+- "Kosadagi toshlar" (12-24 18:00) ham ma'lumotda hali yo'q.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-26): tayyor navbat — 9:00 Tosh ichidagi ot, 13:20 To'la piyola, 18:00 Echki va tor uy (Fil uslubi, hammasi <60 s → story ham). Kichik yaxshilanish: hammasi 60 s dan qisqa (story'ga ham chiqadi) — story orqali obunachilarga yetishni kuzatamiz.
