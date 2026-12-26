@@ -1,0 +1,9 @@
+[
+ {"emoji":"💥","label":"YANGI YILGA 5 KUN","text":"Eshikka <b>anor</b> urishadi?! 🤯","voice":"Yangi yil kechasi eshik oldida anorni urib sindirishadi! Qaysi davlatda ekan?"},
+ {"emoji":"🤔","label":"TOPING","text":"Qaysi davlat? <b>3 soniya</b> ⏳","timer":3,"pad":2,"voice":"O'ylang... uch, ikki, bir!"},
+ {"emoji":"🇬🇷","label":"JAVOB: GRETSIYA","text":"Uyga <b>anor donasidek</b> ko'p quvonch kirsin deb ✨","tone":"ok","voice":"Gretsiya! Eshik oldida anor sindirishadi — yangi yilda uyga anor donalaridek ko'p quvonch kirsin deb."},
+ {"emoji":"🌊","label":"BRAZILIYA","text":"Oq kiyimda dengizga: <b>7 to'lqin</b> = 7 tilak","voice":"Braziliyada odamlar oq kiyimda dengizga kirib, yetti to'lqindan sakrashadi — har to'lqinda bitta tilak!"},
+ {"emoji":"🔥","label":"EKVADOR","text":"Yarim tunda <b>\"eski yil\"</b> qo'g'irchog'ini yoqishadi","voice":"Ekvadorda esa yarim tunda eski yil qo'g'irchoqlarini yoqishadi — o'tgan yilning yomonliklari ketsin deb."},
+ {"emoji":"📩","label":"YUBORING","text":"\"Yangi yildan boshlayman\" deydigan <b>do'stingizga</b> yuboring 😂","voice":"Har yili yangi yildan boshlayman deydigan do'stingizga yuboring! Ertaga — yangi yilga to'rt kun!"},
+ {"ad":true,"text":"📚 Mustaqil ish yoki <b>slayd</b> kerakmi?","voice":"Mustaqil ish yoki slayd kerakmi? Profildagi havola orqali botimizga yozing, birinchi buyurtmaga sovg'a!"}
+]
