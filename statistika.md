@@ -353,3 +353,12 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 | 12-26 09:00 | FIL Tosh ichidagi ot | — (keshda hali yo'q) | — | — | — | — | — | — |
 - 13:20: FIL USLUBI "To'la piyola" joylandi — reel 18247420693317628 + story 18158577151537449 (58.9 s, cover muqova2.jpg).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-26 15:00 (14:45 vazifasi; 15:00 da navbat bo'yicha video yo'q; media keshi ~6 soat)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 12-25 21:54 | (sahifa egasi posti "Redline Rain game") | 167 | 135 | 1 | 0 | 0 | 6.5 | 54.6 |
+| 12-26 09:00 | FIL Tosh ichidagi ot | 134 | 127 | 3 | 0 | 0 | 14.6 | 27.6 |
+| 12-26 13:20 | FIL To'la piyola (~1 soatlik kesh) | 21 | 14 | 0 | 0 | 0 | 6.8 | 15.8 |
+- "Tosh ichidagi ot": skip 27.6% va o'rtacha tomosha 14.6 s — Fil uslubidagi eng yaxshi ushlash (0–0.55 s hook kadri ishlayapti). Ulashish hali 0.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (7 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
