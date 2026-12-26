@@ -362,3 +362,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 | 12-26 13:20 | FIL To'la piyola (~1 soatlik kesh) | 21 | 14 | 0 | 0 | 0 | 6.8 | 15.8 |
 - "Tosh ichidagi ot": skip 27.6% va o'rtacha tomosha 14.6 s — Fil uslubidagi eng yaxshi ushlash (0–0.55 s hook kadri ishlayapti). Ulashish hali 0.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (7 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-26 18:00 (17:45 vazifasi)
+- Media keshi ~3 soat, 15:00 dagidan yangi raqam yo'q (Tosh ichidagi ot 134 ko'rish, skip 27.6%; To'la piyola hali kesh tufayli 21).
+- 18:00 da majoz o'rniga animatsiyali real fakt "Yangi yilga 5 kun" chiqdi (reel 18036913835916516 + story). Sinov: "Yangi yilga N kun" (13 kun — 1136 ko'rish) seriyasi majozlardan (110-160) ko'proq ulashish/ko'rish beradimi — ertalabki xulosada solishtiriladi.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
