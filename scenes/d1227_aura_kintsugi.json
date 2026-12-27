@@ -1,0 +1,9 @@
+[
+ {"sc":"ki_hook","emoji":"","label":"","text":"","voice":"Yaponlar singan kosani tashlamaydi. Uni oltin bilan tuzatadi.","cap":["YAPONLAR","*SINGAN* KOSANI","TASHLAMAYDI","UNI *OLTIN* BILAN","TUZATADI"]},
+ {"sc":"ki_sinish","emoji":"","label":"","text":"","voice":"Kosa sinsa, biz uni axlatga tashlaymiz. Ular esa bo'laklarni yig'ib oladi.","cap":["KOSA *SINSA*","BIZ UNI","*AXLATGA* TASHLAYMIZ","ULAR ESA","BO'LAKLARNI *YIG'ADI*"]},
+ {"sc":"ki_oltin","emoji":"","label":"","text":"","voice":"Yoriqlarni maxsus lak va oltin kukuni bilan yopishtiradi. Bu san'at kintsugi deyiladi.","cap":["YORIQLARGA","LAK VA","*OLTIN* KUKUNI","BU SAN'AT —","*KINTSUGI*"]},
+ {"sc":"ki_usta","emoji":"","label":"","text":"","voice":"Yoriq yashirilmaydi. U kosaning tarixi bo'lib qoladi.","cap":["YORIQ","*YASHIRILMAYDI*","U KOSANING","*TARIXI* BO'LADI"]},
+ {"sc":"m_yolgiz","emoji":"","label":"","text":"","voice":"Biz esa yoriqlarimizni yashiramiz. Yiqilgan imtihon. Aytilmagan gap. Ketib qolgan odam.","cap":["BIZ ESA","YORIQLARIMIZNI","*YASHIRAMIZ*","YIQILGAN *IMTIHON*","AYTILMAGAN GAP","*KETGAN* ODAM"]},
+ {"sc":"ki_odam","emoji":"","label":"","text":"","voice":"Lekin sizni sindirgan narsa sizni yo'q qilmadi. Siniq joyingiz — eng qimmat joyingiz.","cap":["SIZNI *SINDIRGAN*","NARSA","YO'Q QILMADI","SINIQ JOYINGIZ —","ENG *QIMMAT* JOYINGIZ"]},
+ {"sc":"ki_ism","emoji":"","label":"","text":"","voice":"Dilnoza, bu video siz uchun. Ismingizni izohda yozing — keyingisi sizga.","cap":["BU VIDEO","*SIZ UCHUN*","ISMINGIZNI","*IZOHDA* YOZING 👇"]}
+]

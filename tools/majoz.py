@@ -138,7 +138,7 @@ window.setT=setT;window.ready=Promise.all([document.fonts.load('900 70px M'),doc
 _acc = {"qizil": "#ef4444", "sariq": "#facc15"}.get(os.environ.get("ACCENT", "qizil"), os.environ.get("ACCENT", "#ef4444"))
 import glob as _g
 _js = "\n".join(open(f).read() for f in sorted(_g.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "majoz_sahna*.js"))))
-PAGE = PAGE.replace("/*EXTRA*/", "const AC=%s,SER=%s,QISM=%s;" % (json.dumps(_acc), json.dumps(os.environ.get("SERIYA", "")), json.dumps(os.environ.get("QISM", ""))))
+PAGE = PAGE.replace("/*EXTRA*/", "const AC=%s,SER=%s,QISM=%s,ISM=%s;" % (json.dumps(_acc), json.dumps(os.environ.get("SERIYA", "")), json.dumps(os.environ.get("QISM", "")), json.dumps(os.environ.get("ISM", ""))))
 PAGE = PAGE.replace("window.setT=setT;", _js + "\nwindow.setT=setT;")
 open(fr + "/page.html", "w").write(PAGE)
 starts = [sum(D[:i]) for i in range(len(D))]
