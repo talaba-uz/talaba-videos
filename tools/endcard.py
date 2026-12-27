@@ -25,8 +25,9 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
     pg.goto("file://" + W + "/c.html"); pg.wait_for_timeout(800); pg.screenshot(path=W + "/c.png"); b.close()
 subprocess.run(["python3", T + "/music.py", str(D + 0.5), W + "/m.wav", "5", "hikoya"], check=True, stdout=subprocess.DEVNULL)
+vol = "0" if os.environ.get("SILENT") == "1" else "0.7"  # SILENT=1: musiqasiz (egasi 2026-12-27)
 fc = (f"[1:v]scale={w}:{h},format=yuv420p,fps={fps},fade=in:st=0:d=0.35,setsar=1[cv];"
-      f"[2:a]atrim=0:{D},afade=in:st=0:d=0.3,afade=out:st={D-0.8}:d=0.8,volume=0.7,aresample={sr},aformat=channel_layouts=stereo[ca];"
+      f"[2:a]atrim=0:{D},afade=in:st=0:d=0.3,afade=out:st={D-0.8}:d=0.8,volume={vol},aresample={sr},aformat=channel_layouts=stereo[ca];"
       f"[0:v]setsar=1[v0];[0:a]aresample={sr},aformat=channel_layouts=stereo[a0];"
       f"[v0][a0][cv][ca]concat=n=2:v=1:a=1[v][a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-loop", "1", "-t", str(D), "-i", W + "/c.png", "-i", W + "/m.wav",

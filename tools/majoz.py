@@ -14,7 +14,7 @@ dur = lambda f: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_
 D = [dur(f"{work}/p{i}.mp4") for i in range(len(spec))]
 FPS = 30; TOTAL = sum(D)
 FONT = "file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
-SC = [{"sc": s["sc"], "cap": s["cap"], "d": D[i]} for i, s in enumerate(spec)]
+SC = [{"sc": s["sc"], "cap": s["cap"], "d": D[i], "big": s.get("big", ""), "sub": s.get("sub", "")} for i, s in enumerate(spec)]
 PAGE = r"""<html><head><style>@font-face{font-family:M;src:url('%s')}body{margin:0;background:#000}</style></head>
 <body><canvas id=c width=1080 height=1920></canvas><script>
 const S=%s;/*EXTRA*/const c=document.getElementById('c'),g=c.getContext('2d');
@@ -116,7 +116,7 @@ function scene(n,t,d){const p=t/d;
  // vinyetka + plyonka donachalari
  const v=g.createRadialGradient(540,960,500,540,960,1150);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.75)');g.fillStyle=v;g.fillRect(0,0,1080,1920);
  for(const s of dust){const yy=(s[1]-t*25*s[3])%%1920;g.fillStyle='rgba(255,255,255,'+(.06+.05*Math.sin(t+s[4]))+')';g.beginPath();g.arc(s[0],yy<0?yy+1920:yy,s[2]*.8,0,7);g.fill();}}
-function setT(i,t,gt){g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,1080,1920);
+function setT(i,t,gt){window.CUR=S[i];g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,1080,1920);
  scene(S[i].sc,t,S[i].d);
  if(t<.35){g.globalAlpha=1-t/.35;g.fillStyle='#000';g.fillRect(0,0,1080,1920);g.globalAlpha=1;}
  if(S[i].d-t<.25&&i<S.length-1){g.globalAlpha=1-(S[i].d-t)/.25;g.fillStyle='#000';g.fillRect(0,0,1080,1920);g.globalAlpha=1;}
@@ -126,7 +126,7 @@ function setT(i,t,gt){g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(
  if(SER){const a=i==0?1-E((t-2.6)/.4):0;if(a>0){g.save();g.globalAlpha=a;g.fillStyle='rgba(0,0,0,.55)';g.beginPath();g.roundRect(170,300,740,300,40);g.fill();
    g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';g.font='900 64px M';g.fillText(SER,540,380);g.fillStyle=AC;g.font='900 150px M';g.fillText(QISM,540,510);g.restore();}
   if(a<1){g.save();g.globalAlpha=1-a;g.textAlign='right';g.textBaseline='alphabetic';g.font='800 30px M';g.fillStyle='rgba(255,255,255,.75)';g.fillText(SER+'  ',1010-g.measureText(QISM).width-6,150);g.fillStyle=AC;g.font='900 34px M';g.fillText(QISM,1010,150);g.restore();}}}
-function cover(i,t,title){g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,1080,1920);scene(S[i].sc,t,S[i].d);
+function cover(i,t,title){window.CUR=S[i];g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,1080,1920);scene(S[i].sc,t,S[i].d);
  g.fillStyle='rgba(0,0,0,.35)';g.fillRect(0,0,1080,1920);g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
  const T=(s,y,sz,col)=>{g.font='900 '+sz+'px M';let w=g.measureText(s).width;if(w>980){sz=sz*980/w;g.font='900 '+sz+'px M';}g.lineWidth=14;g.strokeStyle='rgba(0,0,0,.9)';g.strokeText(s,540,y);g.fillStyle=col;g.fillText(s,540,y);};
  g.fillStyle=AC;g.beginPath();g.roundRect(240,330,600,90,45);g.fill();g.font='900 52px M';g.fillStyle='#111';g.fillText(SER,540,377);

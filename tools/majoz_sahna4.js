@@ -46,3 +46,12 @@ SAHNA.ki_ism=(t,d,p)=>{kiBg(t,1);kiGlow(540,820,700,.3+.05*Math.sin(t*2));
  g.strokeStyle='rgba(30,18,4,.9)';g.lineWidth=5;g.beginPath();g.moveTo(540-w/2*.7,700);g.lineTo(540-60,770);g.lineTo(540+40,735);g.lineTo(540+w/2*.6,810);g.stroke();
  g.strokeStyle='#ffd166';g.lineWidth=3;g.stroke();g.restore();
  kosa(540,1230,.75,{gold:1,rim:'rgba(255,200,120,.6)'});};
+// AURA (2026-12-27 v2): qorong'i fon, markazda ulkan porlovchi "big" (raqam/so'z), ostida kichik "sub", pastda siluet.
+SAHNA.au=(t,d,p)=>{const C=window.CUR||{};sky('#020205','#0a0a12','#020205',null,t);
+ nur(540,820,650,'255,190,80',.16+.05*Math.sin(t*2.2));
+ g.fillStyle='#030304';g.fillRect(-200,1330,1480,700);g.strokeStyle='rgba(255,200,120,.25)';g.lineWidth=2;g.beginPath();g.moveTo(-200,1330);g.lineTo(1280,1330);g.stroke();
+ man(540,1330,1.25,{pose:'stand',rim:'rgba(255,200,130,.65)'});
+ const big=C.big||'';if(big){const a=ease(E(t/.35));const sc=1.25-.25*a;g.save();g.globalAlpha=a;g.translate(540,640);g.scale(sc,sc);g.textAlign='center';g.textBaseline='middle';
+  let sz=260;g.font='900 '+sz+'px M';const w=g.measureText(big).width;if(w>940){sz=sz*940/w;g.font='900 '+sz+'px M';}
+  g.shadowColor='#ffb020';g.shadowBlur=60;g.fillStyle='#ffd166';g.fillText(big,0,0);g.shadowBlur=0;
+  if(C.sub){g.font='800 46px M';g.fillStyle='rgba(255,255,255,.8)';g.fillText(C.sub,0,sz*.62+20);}g.restore();}};
