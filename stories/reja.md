@@ -25,3 +25,4 @@ Eski 6 qismli stories/sandiq/ssenariy.md BEKOR: hikoya 5 qismga qayta yozildi, C
 | 2026-12-25 | 16:30 | kun/2026-12-25/qism4.mp4 (HAYOT SABOQLARI "Ikki qurbaqa va sut", chiziqli NEON, 60 s dan qisqa; + muqova4.jpg, tavsif4.txt) — Reels + story | BEKOR — joylanmadi (sahifa egasi 2026-12-25 00:15: chiziqli uslub to'xtatildi; 15:00 va 16:30 da video yo'q, README) |
 | 2026-12-26 | 16:30 | — (egasi qarori: kuniga 3 ta Fil uslubi majozi 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
 | 2026-12-27 | 16:30 | — (kuniga 3 ta real fakt: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
+| 2026-12-28 | 16:30 | — (kuniga 3 ta AURA + ISM: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
