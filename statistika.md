@@ -390,3 +390,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 15:00 da hech narsa joylanmadi (README navbati: 15:00 va 16:30 bo'sh; AURA videolarini avtomatik vazifa o'zi yasamaydi).
 - Media keshi eski: Xachiko (9:00) va AURA Jasur (13:20) hali 1 ko'rishdan iborat (kesh). Tosh ichidagi ot — 470 ko'rish, skip 27.2%. Yangi yilga 5 kun — 74 ko'rish, skip 63.1%, 0 ulashish.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: faqat 12:41–12:44 dagi matnsiz yozishma (avval qayd etilgan) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-27 18:00 (17:45 vazifasi)
+- Media keshi eski (Windsor keshidan yangilanmadi): Xachiko (9:00) va AURA Jasur (13:20) hali 1 ko'rish (kesh). Tosh ichidagi ot — 471 ko'rish, skip 27.4%. Yangi yilga 5 kun — 78 ko'rish, skip 60.9%, 0 ulashish.
+- 18:00: navbat bo'yicha "Yangi yilga 4 kun" joylandi — reel 18121189583335227 + story 17969132241255073.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~9 soat). Direct: faqat 12:41–13:20 dagi matnsiz yozishma (egasining o'zi) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
