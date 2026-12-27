@@ -385,3 +385,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 da hech narsa JOYLANMADI — navbatda "TO'XTATILDI" (egasi ~11:00: tema o'zgaradi). AURA "Jasur" tayyor (kun/2026-12-27/aura/jasur.mp4 + tavsif_jasur.txt), lekin navbatda "joylanadi" qatori yo'q — avtomatik vazifa joylamaydi, egasi qaroriga qoldi.
 - Kesh ~4 soat: Xachiko (9:00, reel 18184061686387460) hali 0 ko'rish (kesh). Tosh ichidagi ot — 469 ko'rish, skip 27%. Yangi yilga 5 kun — 67 ko'rish, skip 62.7%.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12:41–12:44 da sahifa yozishmasi (matnsiz, egasining o'zi yozgan suhbat) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-27 15:00 (14:45 vazifasi; 15:00 da navbat bo'yicha video yo'q)
+- 15:00 da hech narsa joylanmadi (README navbati: 15:00 va 16:30 bo'sh; AURA videolarini avtomatik vazifa o'zi yasamaydi).
+- Media keshi eski: Xachiko (9:00) va AURA Jasur (13:20) hali 1 ko'rishdan iborat (kesh). Tosh ichidagi ot — 470 ko'rish, skip 27.2%. Yangi yilga 5 kun — 74 ko'rish, skip 63.1%, 0 ulashish.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: faqat 12:41–12:44 dagi matnsiz yozishma (avval qayd etilgan) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
