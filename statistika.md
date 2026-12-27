@@ -380,3 +380,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Ogohlantirish: "Yangi yilga 5 kun" skip 63.6%, o'rtacha 4.7 s — boshlanishi sust. Bugungi animatsiyali videolarda 0-soniyadan katta yozuv bor (tekshirildi: "HAQIQIY VOQEA / Bu it 10 yil kutdi").
 - Izohlar: 1 yangi izoh ("Raxmat❤️ kotakon", @malagim_11_0_, Malika tabrigi) — javob berildi. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-27): navbat — 9:00 Xachiko, 13:20 7 marta chaqmoq, 18:00 Yangi yilga 4 kun (hammasi animatsiyali real fakt, <60 s → story ham). Kichik sinov: majoz (Tosh ichidagi ot, 454) va animatsiyali real fakt (Xachiko — haqiqiy, hissiy voqea) ko'rish/skipini solishtiramiz.
+
+## Tezkor — 2026-12-27 13:20 (12:45 vazifasi)
+- 13:20 da hech narsa JOYLANMADI — navbatda "TO'XTATILDI" (egasi ~11:00: tema o'zgaradi). AURA "Jasur" tayyor (kun/2026-12-27/aura/jasur.mp4 + tavsif_jasur.txt), lekin navbatda "joylanadi" qatori yo'q — avtomatik vazifa joylamaydi, egasi qaroriga qoldi.
+- Kesh ~4 soat: Xachiko (9:00, reel 18184061686387460) hali 0 ko'rish (kesh). Tosh ichidagi ot — 469 ko'rish, skip 27%. Yangi yilga 5 kun — 67 ko'rish, skip 62.7%.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12:41–12:44 da sahifa yozishmasi (matnsiz, egasining o'zi yozgan suhbat) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
