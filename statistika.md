@@ -367,3 +367,16 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi ~3 soat, 15:00 dagidan yangi raqam yo'q (Tosh ichidagi ot 134 ko'rish, skip 27.6%; To'la piyola hali kesh tufayli 21).
 - 18:00 da majoz o'rniga animatsiyali real fakt "Yangi yilga 5 kun" chiqdi (reel 18036913835916516 + story). Sinov: "Yangi yilga N kun" (13 kun — 1136 ko'rish) seriyasi majozlardan (110-160) ko'proq ulashish/ko'rish beradimi — ertalabki xulosada solishtiriladi.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-26 (ertalab 2026-12-27 08:50 da o'lchov)
+| Vaqt | Video | Ko'rinish | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Izoh |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 09:01 | FIL Tosh ichidagi ot (18005809578029035) | Fil uslubi majoz, 58.8 s | 454 | 378 | 9 | 0 | 1 | 16.7 | 24.6 | 0 |
+| 13:20 | FIL To'la piyola (18247420693317628) | Fil uslubi majoz, 58.9 s | 114 | 99 | 0 | 0 | 0 | 11.2 | 43.0 | 0 |
+| 18:00 | ANIM Yangi yilga 5 kun (18036913835916516) | animatsiyali real fakt, yangiyil+qor, shchedryk, 46 s | 52 | 42 | 1 | 0 | 0 | 4.7 | 63.6 | 0 (kesh to'liq emas bo'lishi mumkin) |
+- Sahifa: reach 12-26 — 373 (12-25 — 372). followers_count = 6 (o'zgarmadi). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- ENG FOYDALI: "Tosh ichidagi ot" — 454 ko'rish, 9 like, skip 24.6% (12-22 dan beri "Fil va arqon"dan keyingi eng yaxshi). Ulashish yana 0.
+- 13:20 vs 18:00: 13:20 (114) > 18:00 (52, hali to'liq emas). Lekin eng yaxshisi 9:00 da chiqdi — vaqtdan ko'ra mavzu/hook hal qilyapti.
+- Ogohlantirish: "Yangi yilga 5 kun" skip 63.6%, o'rtacha 4.7 s — boshlanishi sust. Bugungi animatsiyali videolarda 0-soniyadan katta yozuv bor (tekshirildi: "HAQIQIY VOQEA / Bu it 10 yil kutdi").
+- Izohlar: 1 yangi izoh ("Raxmat❤️ kotakon", @malagim_11_0_, Malika tabrigi) — javob berildi. Direct: bo'sh (30 kun). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-27): navbat — 9:00 Xachiko, 13:20 7 marta chaqmoq, 18:00 Yangi yilga 4 kun (hammasi animatsiyali real fakt, <60 s → story ham). Kichik sinov: majoz (Tosh ichidagi ot, 454) va animatsiyali real fakt (Xachiko — haqiqiy, hissiy voqea) ko'rish/skipini solishtiramiz.
