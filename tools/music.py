@@ -188,6 +188,19 @@ elif style in ("hujjatli", "ilhom"):
     N2 = 1 << int(np.ceil(np.log2(n + irL)))
     wet = np.fft.irfft(np.fft.rfft(out_sig, N2) * np.fft.rfft(ir, N2), N2)[:n]
     out_sig = out_sig + 0.35 * wet / (np.max(np.abs(wet)) + 1e-9) * np.max(np.abs(out_sig))
+if style == "aura":
+    # 2026-12-27: AURA foni — qorong'i ambient, kuy YO'Q: past drone (D minor), sekin "nafas oluvchi" pad, yumshoq yurak urishi puls. Gapga xalaqit bermaydi.
+    lfo = 0.6 + 0.4 * np.sin(2 * np.pi * t / 9.0)
+    drone = sum(a * np.sin(2 * np.pi * f(m) * t + ph) for m, a, ph in [(38, .9, 0), (45, .45, 1.1), (50, .35, 2.0), (53, .22, .4)])
+    det = 0.25 * np.sin(2 * np.pi * f(62) * 1.004 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 13.0))
+    noise = rng.standard_normal(n); k = int(0.004 * sr); air = np.convolve(noise, np.ones(k) / k, "same") * 0.25
+    out_sig = (drone * 0.5 + det) * lfo + air * lfo
+    for b in range(int(sec / 1.6) + 1):  # yurak urishi: tuk-tuk
+        for off, amp in ((0, 1.0), (0.22, 0.6)):
+            s0 = int((b * 1.6 + off) * sr)
+            if s0 >= n: continue
+            Ln = min(int(0.35 * sr), n - s0); pt = np.arange(Ln) / sr
+            out_sig[s0:s0 + Ln] += 0.9 * amp * np.sin(2 * np.pi * 52 * pt * (1 - 0.3 * pt)) * np.exp(-pt / 0.09)
 out_sig *= 0.6 + 0.4 * np.minimum(1, t / 1.5) * np.minimum(1, (sec - t) / 1.5).clip(0)
 out_sig = out_sig / np.max(np.abs(out_sig)) * 0.8
 st = np.stack([out_sig, np.roll(out_sig, 300)], 1)
