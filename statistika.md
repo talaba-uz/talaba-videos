@@ -395,3 +395,17 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi eski (Windsor keshidan yangilanmadi): Xachiko (9:00) va AURA Jasur (13:20) hali 1 ko'rish (kesh). Tosh ichidagi ot — 471 ko'rish, skip 27.4%. Yangi yilga 5 kun — 78 ko'rish, skip 60.9%, 0 ulashish.
 - 18:00: navbat bo'yicha "Yangi yilga 4 kun" joylandi — reel 18121189583335227 + story 17969132241255073.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~9 soat). Direct: faqat 12:41–13:20 dagi matnsiz yozishma (egasining o'zi) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-27 (ertalab 2026-12-28 08:50 da o'lchov; Windsor media keshi eski)
+- DIQQAT: 12-27 dagi 3 video (Xachiko 18184061686387460, AURA Jasur 18124475309052597, Yangi yilga 4 kun 18121189583335227) API natijasida UMUMAN YO'Q (12-26 va 12-27 22:58 dagi egasining "cars" posti bor). Ehtimol egasi o'chirgan yoki kesh yangilanmagan — keyingi o'lchovda tekshirilsin.
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 12-26 09:01 | FIL Tosh ichidagi ot | 471 | 430 | 9 | 0 | 1 | 16.4 | 27.4 |
+| 12-26 13:20 | FIL To'la piyola | 118 | 101 | 0 | 0 | 0 | 11.0 | 42.2 |
+| 12-26 18:00 | ANIM Yangi yilga 5 kun | 78 | 65 | 1 | 0 | 0 | 5.3 | 60.9 |
+| 12-27 22:58 | (egasining posti "cars") | 113 | 98 | 2 | 0 | 0 | 5.6 | 46.2 |
+- Sahifa reach: 12-22 3370 → 12-23 1098 → 12-24 507 → 12-25 372 → 12-26 429 → 12-27 125 (pasayish). followers_count = 7 (+1). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- Ulashishlar: hafta bo'yi majoz/fakt videolarida 0; faqat ismli tabriklar ulashildi (Malika 8, Robiya 4) — ISM formati ulashish beradi, AURA + ISM shu sababli to'g'ri yo'nalish.
+- 13:20 vs 18:00 sinovi: 12-26 da 13:20 (118) > 18:00 (78); lekin eng yaxshisi 9:00 (471). Vaqtdan ko'ra hook/mavzu hal qiladi.
+- Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-27 12:41–13:20 dagi matnsiz yozishma (egasining o'zi) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-28): navbat — 9:00 AURA Temur (joylandi: reel 17957952291342856 + story 17964089091449452), 13:20 AURA Sardor, 18:00 AURA Dilshod. Kichik sinov: birinchi to'liq AURA + ISM kuni — ulashish (shares) va skip'ni Fil/anim bilan solishtiramiz.
