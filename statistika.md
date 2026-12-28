@@ -414,3 +414,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20: navbat bo'yicha AURA Sardor joylandi — reel 17973854181227659 + story 18125972033473212.
 - Media keshi hali eski (~4 soat): 12-27 va 12-28 9:00 videolari API natijasida hali yo'q; 12-26 ko'rsatkichlari o'zgarmagan (Tosh ichidagi ot 471, To'la piyola 118, Yangi yilga 5 kun 78).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 10:39 da 1169376422557261 dan matnsiz xabar (ulashilgan post/reaksiya), 12:05 da sahifa egasining o'zi javob yozgan — qo'shimcha javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-28 15:00 (14:45 vazifasi; 15:00 da navbat bo'yicha video yo'q)
+- 15:00 da hech narsa joylanmadi (README navbati: kuniga 3 ta, 15:00 va 16:30 bo'sh).
+- Media keshi hali eski: AURA Temur (9:00) va AURA Sardor (13:20) API'da 0 ko'rish (kesh). 12-27 dagi 3 video hali ham natijada yo'q. Boshqa ko'rsatkichlar o'zgarmagan (Tosh ichidagi ot 471, To'la piyola 118, Yangi yilga 5 kun 78, "cars" 114).
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: yangi xabar yo'q (12-28 10:39 dagi matnsiz xabar va 12:05 dagi sahifa javobi avval qayd etilgan). Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
