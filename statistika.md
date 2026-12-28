@@ -409,3 +409,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00 sinovi: 12-26 da 13:20 (118) > 18:00 (78); lekin eng yaxshisi 9:00 (471). Vaqtdan ko'ra hook/mavzu hal qiladi.
 - Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-27 12:41–13:20 dagi matnsiz yozishma (egasining o'zi) — javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-28): navbat — 9:00 AURA Temur (joylandi: reel 17957952291342856 + story 17964089091449452), 13:20 AURA Sardor, 18:00 AURA Dilshod. Kichik sinov: birinchi to'liq AURA + ISM kuni — ulashish (shares) va skip'ni Fil/anim bilan solishtiramiz.
+
+## Tezkor — 2026-12-28 13:20 (12:45 vazifasi)
+- 13:20: navbat bo'yicha AURA Sardor joylandi — reel 17973854181227659 + story 18125972033473212.
+- Media keshi hali eski (~4 soat): 12-27 va 12-28 9:00 videolari API natijasida hali yo'q; 12-26 ko'rsatkichlari o'zgarmagan (Tosh ichidagi ot 471, To'la piyola 118, Yangi yilga 5 kun 78).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 10:39 da 1169376422557261 dan matnsiz xabar (ulashilgan post/reaksiya), 12:05 da sahifa egasining o'zi javob yozgan — qo'shimcha javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
