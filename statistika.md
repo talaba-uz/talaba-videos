@@ -442,3 +442,9 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 15:00 da hech narsa joylanmadi (README navbati: kuniga 3 ta, 15:00 va 16:30 bo'sh).
 - AURA Zafar (13:20, ~1.5 soatda): 118 ko'rish (~79/soat), reach 104, 0 like, 0 share, 0 save, o'rtacha tomosha 9.8 s, skip 41.3% — Olim'dan (9:00: 107 ko'rish, skip 53.5%, 7.3 s) yaxshiroq hook. 12-27 18:00 dagi reel (18128831333318131): 117 ko'rish, skip 46.8%, 5.9 s, 0 share.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-29 18:00 (17:45 vazifasi)
+- 18:00: navbat bo'yicha AURA Ilhom joylandi — reel 18363697993172859 + story 18212761267374978.
+- AURA Zafar (13:20, ~4.5 soatda): 121 ko'rish (~27/soat), reach 108, 1 like, 0 share, 0 save, o'rtacha tomosha 9.9 s, skip 41.1%. AURA Olim (9:00, ~10 soatda): 107 ko'rish (~11/soat), reach 88, 1 like, 0 share, skip 53.5%, 7.3 s. Media keshi o'sishni to'xtatgan (Olim 15:00 dan beri o'zgarmagan).
+- 13:20 vs 18:00 sinovi: 12-29 da 13:20 (Zafar 121) > 9:00 (Olim 107); 18:00 natijasi ertalab.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~9 soat). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
