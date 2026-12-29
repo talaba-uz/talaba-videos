@@ -424,3 +424,11 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 18:00: navbat bo'yicha AURA Dilshod joylandi — reel 17893453779622557 + story 17892016761623899.
 - Media keshi hali eski (~3 soat): AURA Temur (9:00) va Sardor (13:20) API'da 0 ko'rish (kesh); 12-27 dagi 3 video hali natijada yo'q. Boshqalar o'zgarmagan (Tosh ichidagi ot 471, To'la piyola 118, Yangi yilga 5 kun 78, "cars" 114).
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~9 soat). Direct: 12-28 12:05 dagi sahifa yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-28 (ertalab 2026-12-29 08:50 da o'lchov; Windsor media keshi eski, qo'lda yangilash tarifda yo'q)
+- DIQQAT: 12-26 18:00 dan keyingi barcha Reels (12-27 dagi 3 ta, 12-28 dagi AURA Temur/Sardor/Dilshod) API media natijasida hali YO'Q — ularning ko'rsatkichlari o'lchanmadi. Oxirgi ko'ringan: egasining "cars" posti (12-27 22:58) — 115 ko'rish.
+- Sahifa reach: 12-24 507 → 12-25 372 → 12-26 429 → 12-27 132 → 12-28 27 (keskin pasayish, 3 ta AURA joylangan kuni ham). followers_count = 7 (o'zgarmadi). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- Ulashishlar (o'lchangan videolar): faqat ismli tabriklar (Malika 8, Robiya 4, Marjona 1) va 2 ta majoz (1 tadan). AURA + ISM natijasi hali ko'rinmadi.
+- 13:20 vs 18:00 sinovi: 12-27/28 ma'lumoti yo'q — xulosa qilinmadi.
+- Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-28 05:39 UTC dagi matnsiz xabar (1169376422557261) va sahifaning o'z yozuvi — yangi javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-29): 9:00 AURA Olim joylandi (reel 18618606739066579 + story 18100004081655428); navbatda 13:20 Zafar, 18:00 Ilhom. Kichik yaxshilanish: kesh yangilangach AURA (Temur/Sardor/Dilshod/Olim) ulashish va skip'ini tabriklar (eng ko'p ulashilgan) bilan solishtiramiz.
