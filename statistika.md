@@ -437,3 +437,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20: navbat bo'yicha AURA Zafar joylandi — reel 17997395399860599 + story 18122634479012527.
 - Media keshi (~4 soat): AURA Olim (9:00) — 107 ko'rish, reach 88, 1 like, 0 share, o'rtacha tomosha 7.3 s, skip 53.5% (>50% — hook kuchaytirish kerak). 12-27/28 dagi AURA videolari hali API natijasida yo'q. Boshqalar o'zgarmagan (Malika 1342/8 share, Tosh ichidagi ot 472).
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-29 15:00 (14:45 vazifasi; 15:00 da navbat bo'yicha video yo'q)
+- 15:00 da hech narsa joylanmadi (README navbati: kuniga 3 ta, 15:00 va 16:30 bo'sh).
+- AURA Zafar (13:20, ~1.5 soatda): 118 ko'rish (~79/soat), reach 104, 0 like, 0 share, 0 save, o'rtacha tomosha 9.8 s, skip 41.3% — Olim'dan (9:00: 107 ko'rish, skip 53.5%, 7.3 s) yaxshiroq hook. 12-27 18:00 dagi reel (18128831333318131): 117 ko'rish, skip 46.8%, 5.9 s, 0 share.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
