@@ -432,3 +432,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00 sinovi: 12-27/28 ma'lumoti yo'q — xulosa qilinmadi.
 - Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-28 05:39 UTC dagi matnsiz xabar (1169376422557261) va sahifaning o'z yozuvi — yangi javob kerak emas. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-29): 9:00 AURA Olim joylandi (reel 18618606739066579 + story 18100004081655428); navbatda 13:20 Zafar, 18:00 Ilhom. Kichik yaxshilanish: kesh yangilangach AURA (Temur/Sardor/Dilshod/Olim) ulashish va skip'ini tabriklar (eng ko'p ulashilgan) bilan solishtiramiz.
+
+## Tezkor — 2026-12-29 13:20 (12:45 vazifasi)
+- 13:20: navbat bo'yicha AURA Zafar joylandi — reel 17997395399860599 + story 18122634479012527.
+- Media keshi (~4 soat): AURA Olim (9:00) — 107 ko'rish, reach 88, 1 like, 0 share, o'rtacha tomosha 7.3 s, skip 53.5% (>50% — hook kuchaytirish kerak). 12-27/28 dagi AURA videolari hali API natijasida yo'q. Boshqalar o'zgarmagan (Malika 1342/8 share, Tosh ichidagi ot 472).
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
