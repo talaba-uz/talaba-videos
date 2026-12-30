@@ -448,3 +448,16 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - AURA Zafar (13:20, ~4.5 soatda): 121 ko'rish (~27/soat), reach 108, 1 like, 0 share, 0 save, o'rtacha tomosha 9.9 s, skip 41.1%. AURA Olim (9:00, ~10 soatda): 107 ko'rish (~11/soat), reach 88, 1 like, 0 share, skip 53.5%, 7.3 s. Media keshi o'sishni to'xtatgan (Olim 15:00 dan beri o'zgarmagan).
 - 13:20 vs 18:00 sinovi: 12-29 da 13:20 (Zafar 121) > 9:00 (Olim 107); 18:00 natijasi ertalab.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~9 soat). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Kunlik xulosa — 2026-12-29 (ertalab 2026-12-30 08:50 da o'lchov; Windsor media keshi eski, qo'lda yangilash tarifda yo'q)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % | Ko'rish/soat |
+|---|---|---|---|---|---|---|---|---|---|
+| 12-29 09:00 | AURA Olim (xotira, 14 marta) | 107 | 88 | 1 | 0 | 0 | 7.3 | 53.5 | ~4 (24 soatda) |
+| 12-29 13:20 | AURA Zafar (bronza > kumush) | 121 | 108 | 1 | 0 | 0 | 9.9 | 41.1 | ~6 (20 soatda) |
+| 12-29 18:00 | AURA Ilhom (+60% yurish) | 0* | 0* | 0 | 0 | 0 | — | — | kesh |
+- *Ilhom: API'da hali 0 (kesh). Tosh ichidagi ot (12-26 9:00) — 472, haftaning eng yaxshisi bo'lib qolmoqda.
+- Sahifa reach: 12-27 132 → 12-28 119 → 12-29 129 (barqaror past). followers_count = 7 (o'zgarmadi). profile_links_taps = 0 (butun hafta). profile_views, media_profile_visits/follows — API null.
+- Ulashishlar: AURA videolarida hali 0 (Olim, Zafar). Haftada ulashish faqat ismli tabriklarda bo'lgan.
+- 13:20 vs 18:00 sinovi: 12-29 da 13:20 Zafar (121, skip 41%) > 9:00 Olim (107, skip 53.5%); 18:00 Ilhom keshda. Hozircha 13:20 biroz yaxshiroq, lekin farq kichik.
+- Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (12-30): navbat — 9:00 AURA Umid, 13:20 AURA Karim, 18:00 AURA Shukur. Kichik sinov: Umid videosida raqamli hook ("59%/47%") — Olim'ning 53.5% skip'i bilan solishtiramiz.
