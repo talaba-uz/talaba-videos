@@ -1,0 +1,98 @@
+[
+{
+"sc": "au",
+"big": "NARSA — BAXT EMAS",
+"sub": "12 000 KISHI TASDIQLADI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Sotib olgan narsangiz sizni uzoq baxtli qilmaydi. O'n ikki ming kishi buni tasdiqladi.",
+"cap": [
+"SOTIB OLGAN *NARSANGIZ*",
+"UZOQ BAXT *BERMAYDI*"
+]
+},
+{
+"sc": "au",
+"big": "12 000",
+"sub": "NARSA YOKI TAJRIBA?",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Amerikada o'n ikki mingdan ortiq kishidan so'rashdi: qaysi xarid sizni baxtliroq qildi? Narsami yoki boshdan kechirgan voqeami?",
+"cap": [
+"*12 000* KISHIDAN SO'RASHDI:",
+"*NARSA*MI",
+"YOKI *TAJRIBA*MI?"
+]
+},
+{
+"sc": "au",
+"big": "TAJRIBA",
+"sub": "KO'PCHILIK TANLOVI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Ko'pchilik narsani emas, tajribani tanladi. Sayohat, konsert, do'stlar bilan bir kecha.",
+"cap": [
+"KO'PCHILIK",
+"*TAJRIBANI* TANLADI"
+]
+},
+{
+"sc": "au",
+"big": "2 UNIVERSITET",
+"sub": "KOLORADO VA KORNELL",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Kolorado va Kornell universitetlari tajribasida ham shunday: talabalar tajribani eslaganda ko'proq quvonch sezdi.",
+"cap": [
+"TAJRIBANI ESLAGANDA —",
+"*KO'PROQ QUVONCH*"
+]
+},
+{
+"sc": "au",
+"big": "XOTIRA",
+"sub": "YILLAR O'TIB CHIROYLI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Narsa eskiradi. Xotira esa yillar o'tib yanada chiroyli bo'ladi.",
+"cap": [
+"NARSA — *ESKIRADI*",
+"XOTIRA — *CHIROYLI* BO'LADI"
+]
+},
+{
+"sc": "au",
+"big": "BU KECHA",
+"sub": "TELEFONNI QO'YING",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Bu kecha telefonni qo'ying. Yaqinlaringiz bilan bitta xotira yarating.",
+"cap": [
+"BU KECHA",
+"*TELEFONNI* QO'YING",
+"*XOTIRA* YARATING"
+]
+},
+{
+"sc": "au",
+"big": "BAXTIYOR",
+"sub": "= BAXTLI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Baxtiyor, baxtli degani. Ismi Baxtiyor bo'lgan do'stingizga yuboring.",
+"cap": [
+"BAXTIYOR —",
+"*BAXTLI*",
+"ISMI *BAXTIYOR* BO'LGAN",
+"DO'STINGIZGA",
+"*YUBORING* 📩"
+]
+}
+]

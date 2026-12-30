@@ -1,0 +1,101 @@
+[
+{
+"sc": "au",
+"big": "SABR > AQL",
+"sub": "11 258 KURSANT",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Eng aqlli kursantlar emas, eng sabrlilari qoldi.",
+"cap": [
+"ENG *AQLLILAR* EMAS —",
+"ENG *SABRLILAR*",
+"QOLDI"
+]
+},
+{
+"sc": "au",
+"big": "11 258",
+"sub": "KURSANT, 10 YIL",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Amerika harbiy akademiyasi. O'n yil davomida o'n bir mingdan ortiq kursant kuzatildi.",
+"cap": [
+"HARBIY AKADEMIYA:",
+"*11 MINGDAN* ORTIQ KURSANT",
+"*10 YIL* KUZATILDI"
+]
+},
+{
+"sc": "au",
+"big": "6 HAFTA",
+"sub": "ENG OG'IR SINOV",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Birinchi olti hafta, eng og'ir sinov. Ba'zilar aynan shu yerda chidamay ketadi.",
+"cap": [
+"BIRINCHI *6 HAFTA* —",
+"ENG *OG'IR* SINOV"
+]
+},
+{
+"sc": "au",
+"big": "+54%",
+"sub": "OXIRIGACHA CHIDASH",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Matonati yuqorilarning oxirigacha chidash imkoni ellik to'rt foiz ko'p bo'ldi. Bu yerda sabr aqldan ham, kuchdan ham muhimroq chiqdi.",
+"cap": [
+"MATONATLILAR:",
+"*+54%* IMKON",
+"AQLDAN HAM *MUHIMROQ*"
+]
+},
+{
+"sc": "au",
+"big": "OXIRGI KETGAN",
+"sub": "YUTADI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Hayotda ham shunday. G'olib ko'pincha eng kuchli emas, eng oxirgi ketgan odam.",
+"cap": [
+"G'OLIB — *ENG KUCHLI* EMAS,",
+"*ENG OXIRGI*",
+"KETGAN ODAM"
+]
+},
+{
+"sc": "au",
+"big": "YANA 1 KUN",
+"sub": "TASHLAMOQCHIMISIZ?",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Tashlab ketmoqchi bo'lsangiz, faqat bir kun kuting. Yana bir kun.",
+"cap": [
+"TASHLAMOQCHIMISIZ?",
+"*YANA 1 KUN*",
+"KUTING"
+]
+},
+{
+"sc": "au",
+"big": "SOBIR",
+"sub": "= SABRLI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Sobir, sabrli degani. Ismi Sobir bo'lgan do'stingizga yuboring.",
+"cap": [
+"SOBIR —",
+"*SABRLI*",
+"ISMI *SOBIR* BO'LGAN",
+"DO'STINGIZGA",
+"*YUBORING* 📩"
+]
+}
+]

@@ -1,0 +1,104 @@
+[
+{
+"sc": "au",
+"big": "+80%",
+"sub": "1-YANVAR KUNI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Birinchi yanvar kuni bitta so'z qidiruvi sakson foizga oshadi. Parhez.",
+"cap": [
+"1-YANVAR KUNI",
+"*\"PARHEZ\"* QIDIRUVI",
+"*+80%* OSHADI"
+]
+},
+{
+"sc": "au",
+"big": "8.5 YIL",
+"sub": "GOOGLE QIDIRUVLARI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Pensilvaniya universiteti olimlari sakkiz yarim yillik Google qidiruvlarini tahlil qildi.",
+"cap": [
+"*8.5 YIL*LIK",
+"GOOGLE QIDIRUVLARI",
+"*TAHLIL* QILINDI"
+]
+},
+{
+"sc": "au",
+"big": "DUSHANBA",
+"sub": "OYNING 1-KUNI HAM",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Faqat Yangi yil emas. Har haftaning, har oyning birinchi kunida ham xuddi shunday sakrash bor.",
+"cap": [
+"FAQAT YANGI YIL EMAS:",
+"HAR *DUSHANBA*",
+"HAR *OY BOSHI*"
+]
+},
+{
+"sc": "au",
+"big": "SPORT ZALI",
+"sub": "TUG'ILGAN KUNDAN KEYIN",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Talabalar ham sport zaliga hafta, oy va semestr boshida, tug'ilgan kunidan keyin ko'proq borgan.",
+"cap": [
+"TALABALAR *SPORT ZALIGA*",
+"HAFTA BOSHIDA,",
+"*TUG'ILGAN KUNDAN* KEYIN",
+"KO'PROQ BORGAN"
+]
+},
+{
+"sc": "au",
+"big": "YANGI SAHIFA",
+"sub": "ESKI XATO — O'TMISHDA",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Chunki miya sanani chiziq deb ko'radi. Chiziqdan narigi xatolar, endi eski odamniki.",
+"cap": [
+"MIYA SANANI",
+"*CHIZIQ* DEB KO'RADI",
+"XATOLAR — *ESKI* ODAMNIKI"
+]
+},
+{
+"sc": "au",
+"big": "ERTAGA",
+"sub": "365 BO'SH SAHIFA",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Ertaga sizga uch yuz oltmish besh bo'sh sahifa beriladi. Birinchi qatorini bugun o'ylang.",
+"cap": [
+"ERTAGA —",
+"*365* BO'SH SAHIFA",
+"BIRINCHI QATORINI",
+"*BUGUN* O'YLANG"
+]
+},
+{
+"sc": "au",
+"big": "NAVRO'Z",
+"sub": "= YANGI KUN",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Navro'z, yangi kun degani. Ismi Navro'z bo'lgan do'stingizga yuboring.",
+"cap": [
+"NAVRO'Z —",
+"*YANGI KUN*",
+"ISMI *NAVRO'Z* BO'LGAN",
+"DO'STINGIZGA",
+"*YUBORING* 📩"
+]
+}
+]
