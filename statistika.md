@@ -471,3 +471,9 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 15:00 da hech narsa joylanmadi (README navbati: kuniga 3 ta, 15:00 va 16:30 bo'sh). 18:00 — AURA Shukur.
 - Media keshi hali eski: AURA Umid (9:00) 2 ko'rish, Karim (13:20) 1 ko'rish, Ilhom (12-29 18:00) 1 ko'rish — hammasi kesh, haqiqiy natija emas. Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%).
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~6 soat). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-30 18:00 (17:45 vazifasi)
+- 18:00: navbat bo'yicha AURA Shukur joylandi — reel 18145148899731450 + story 18140232082678530.
+- Media keshi eski (~3 soat): Umid (9:00) 2, Karim (13:20) 1, Ilhom (12-29 18:00) 1 ko'rish — kesh, haqiqiy natija emas. Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%) o'zgarmagan. Ulashish: 0.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Navbat: 2026-12-31 uchun README'da hali "joylanadi" qatori yo'q bo'lsa — kechki tayyorlov vazifasi tayyorlaydi.
