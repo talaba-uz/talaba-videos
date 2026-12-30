@@ -461,3 +461,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00 sinovi: 12-29 da 13:20 Zafar (121, skip 41%) > 9:00 Olim (107, skip 53.5%); 18:00 Ilhom keshda. Hozircha 13:20 biroz yaxshiroq, lekin farq kichik.
 - Izohlar: yangi javobsiz izoh yo'q (14 kun). Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (12-30): navbat — 9:00 AURA Umid, 13:20 AURA Karim, 18:00 AURA Shukur. Kichik sinov: Umid videosida raqamli hook ("59%/47%") — Olim'ning 53.5% skip'i bilan solishtiramiz.
+
+## Tezkor — 2026-12-30 13:20 (12:45 vazifasi)
+- 13:20: navbat bo'yicha AURA Karim joylandi — reel 18126954884586055 + story 18248443801316662.
+- Media keshi eski (~4 soat): AURA Umid (9:00) API'da 2 ko'rish (kesh), Ilhom (12-29 18:00) hali 0 (kesh). Olim 107 (skip 53.5%), Zafar 121 (skip 41.1%) o'zgarmagan.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
