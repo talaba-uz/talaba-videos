@@ -1,0 +1,100 @@
+[
+{
+"sc": "au",
+"big": "77%",
+"sub": "OVLAR BEKOR KETADI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Sher, hayvonlar shohi. Lekin uning to'rt ovidan uchtasi muvaffaqiyatsiz tugaydi.",
+"cap": [
+"*HAYVONLAR SHOHI*",
+"4 OVIDAN *3 TASIDA*",
+"*YUTQAZADI*"
+]
+},
+{
+"sc": "au",
+"big": "23%",
+"sub": "SERENGETI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Serengetidagi kuzatuvlarda sherlar ovining atigi yigirma uch foizi muvaffaqiyatli bo'lgan.",
+"cap": [
+"SERENGETI:",
+"FAQAT *23%* OV",
+"*MUVAFFAQIYATLI*"
+]
+},
+{
+"sc": "au",
+"big": "YOLG'IZ < GURUH",
+"sub": "",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Yolg'iz ovlaydigan sher, guruh bo'lib ovlaydiganlardan kamroq muvaffaqiyatga erishadi.",
+"cap": [
+"*YOLG'IZ* SHER —",
+"*GURUH*DAN",
+"KAMROQ YUTADI"
+]
+},
+{
+"sc": "au",
+"big": "3 XATO",
+"sub": "1 G'ALABA",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Shunga qaramay, u shoh. Chunki uch marta yutqazsa ham, to'rtinchi marta yana chiqadi.",
+"cap": [
+"U *3 MARTA* YUTQAZADI —",
+"*4-MARTA* YANA CHIQADI"
+]
+},
+{
+"sc": "au",
+"big": "1 RAD JAVOBI",
+"sub": "TASHLAYSIZMI?",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Siz-chi? Bitta rad javobi, bitta yiqilish, va hammasini tashlab qo'yasizmi?",
+"cap": [
+"BITTA *RAD JAVOBI* —",
+"HAMMASINI",
+"*TASHLAYSIZMI?*"
+]
+},
+{
+"sc": "au",
+"big": "SHOH",
+"sub": "YIQILMAYDIGAN EMAS",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Shoh, hech qachon yiqilmaydigan emas. Shoh, har safar qayta turadigan.",
+"cap": [
+"SHOH — *YIQILMAYDIGAN* EMAS,",
+"*QAYTA TURADIGAN*"
+]
+},
+{
+"sc": "au",
+"big": "SHERZOD",
+"sub": "= SHER ZOTI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Sherzod, sher zotidan degani. Ismi Sherzod bo'lgan do'stingizga yuboring.",
+"cap": [
+"SHERZOD —",
+"*SHER ZOTI*",
+"ISMI *SHERZOD* BO'LGAN",
+"DO'STINGIZGA",
+"*YUBORING* 📩"
+]
+}
+]

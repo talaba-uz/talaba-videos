@@ -29,3 +29,4 @@ Eski 6 qismli stories/sandiq/ssenariy.md BEKOR: hikoya 5 qismga qayta yozildi, C
 | 2026-12-29 | 16:30 | — (kuniga 3 ta AURA + ISM: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
 | 2026-12-30 | 16:30 | — (kuniga 3 ta AURA + ISM: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
 | 2026-12-31 | 16:30 | — (kuniga 3 ta AURA + ISM: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |
+| 2027-01-01 | 16:30 | — (kuniga 3 ta AURA + ISM: 9:00/13:20/18:00; 16:30 da video yo'q) | joylanmaydi |

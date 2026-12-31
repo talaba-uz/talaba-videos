@@ -1,0 +1,97 @@
+[
+{
+"sc": "au",
+"big": "BODRING < UZUM",
+"sub": "MAYMUN RAD ETDI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Maymunga bodring berishdi, u olmay qo'ydi. Chunki qo'shnisiga uzum berishgan edi.",
+"cap": [
+"MAYMUN *BODRINGNI*",
+"RAD ETDI —",
+"QO'SHNISIGA *UZUM* BERILDI"
+]
+},
+{
+"sc": "au",
+"big": "95%",
+"sub": "IKKALASIGA BODRING",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Tajriba. Ikki maymun jeton berib, ovqat oladi. Ikkalasiga ham bodring berilganda, ular to'qson besh foiz holatda rozi bo'ldi.",
+"cap": [
+"IKKALASIGA *BODRING*:",
+"*95%* ROZI"
+]
+},
+{
+"sc": "au",
+"big": "60%",
+"sub": "QO'SHNISIGA UZUM",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Qo'shnisiga shirin uzum berila boshlagach, atigi oltmish foiz.",
+"cap": [
+"QO'SHNISIGA *UZUM*:",
+"ATIGI *60%*"
+]
+},
+{
+"sc": "au",
+"big": "20%",
+"sub": "UZUM — MEHNATSIZ",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Qo'shnisi uzumni mehnatsiz olganda esa, atigi yigirma foiz. Bodring o'zgarmadi. O'zgargani, taqqoslash.",
+"cap": [
+"UZUM — *MEHNATSIZ*:",
+"ATIGI *20%*"
+]
+},
+{
+"sc": "au",
+"big": "ADOLAT",
+"sub": "TABIATDA BOR",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Adolat hissi faqat odamga xos emas. Uni buzsangiz, eng sodiq hamkor ham ishni tashlaydi.",
+"cap": [
+"*ADOLAT* HISSI —",
+"FAQAT ODAMDA *EMAS*"
+]
+},
+{
+"sc": "au",
+"big": "TENG BO'LING",
+"sub": "JAMOADA, OILADA",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Jamoada, oilada, do'stlar orasida, hammaga teng munosabatda bo'ling. Odamlar kamroqqa chidaydi, adolatsizlikka emas.",
+"cap": [
+"ODAMLAR *KAMROQQA* CHIDAYDI,",
+"*ADOLATSIZLIKKA* EMAS"
+]
+},
+{
+"sc": "au",
+"big": "ODIL",
+"sub": "= ADOLATLI",
+"emoji": "",
+"label": "",
+"text": "",
+"voice": "Odil, adolatli degani. Ismi Odil bo'lgan do'stingizga yuboring.",
+"cap": [
+"ODIL —",
+"*ADOLATLI*",
+"ISMI *ODIL* BO'LGAN",
+"DO'STINGIZGA",
+"*YUBORING* 📩"
+]
+}
+]
