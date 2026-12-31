@@ -477,3 +477,18 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi eski (~3 soat): Umid (9:00) 2, Karim (13:20) 1, Ilhom (12-29 18:00) 1 ko'rish — kesh, haqiqiy natija emas. Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%) o'zgarmagan. Ulashish: 0.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dagi sahifaning o'z yozuvidan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Navbat: 2026-12-31 uchun README'da hali "joylanadi" qatori yo'q bo'lsa — kechki tayyorlov vazifasi tayyorlaydi.
+
+## Kunlik xulosa — 2026-12-30 (ertalab 2026-12-31 08:50 da o'lchov; Windsor media keshi eski)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 12-29 18:00 | AURA Ilhom (+60% yurish) | 1* | 1 | 0 | 0 | 0 | 24.5 | 100 |
+| 12-30 09:00 | AURA Umid (bitta so'z) | 2* | 2 | 0 | 0 | 0 | 3.1 | 50 |
+| 12-30 13:20 | AURA Karim (5 dollar) | 1* | 1 | 0 | 0 | 0 | 0.7 | 100 |
+| 12-30 18:00 | AURA Shukur (5 qator) | 1* | 1 | 0 | 0 | 0 | 0.6 | 100 |
+- *12-29 18:00 dan beri joylangan 4 videoning hammasi API'da 1-2 ko'rishda qotib qolgan (Ilhom ~39 soatdan keyin ham 1). Bu yo kesh muammosi, yo haqiqatan ham tarqatish to'xtagan — egasidan ilovada (Professional dashboard) haqiqiy ko'rishlarni tekshirish so'raldi.
+- 12-27/28 dagi AURA videolari (Jasur, Temur, Sardor, Dilshod) API natijasida umuman yo'q.
+- Oxirgi ishonchli raqamlar: Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%). Hafta eng yaxshisi: "Tosh ichidagi ot" 472.
+- profile_links_taps: butun hafta 0. followers_count = 7. Ulashishlar: 0. profile_views / media_profile_visits / media_follows — API null.
+- Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- 13:20 vs 18:00 sinovi: 12-29 dan beri ma'lumot yo'q (kesh) — xulosa qilib bo'lmaydi.
+- Bugun (12-31): 9:00 AURA Navro'z joylandi (reel 17989239788901281 + story 18113334100950557); 13:20 Sobir, 18:00 Baxtiyor navbatda.
