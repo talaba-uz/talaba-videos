@@ -497,3 +497,9 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20: navbat bo'yicha AURA Sobir joylandi — reel 17932997337440884 + story 18024616952776123.
 - Media keshi hali eski: 12-29 18:00 dan beri barcha AURA videolari API'da 1-2 ko'rish (Navro'z 9:00 — 1). Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%) o'zgarmagan. Ulashish: 0.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~4 soat). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+
+## Tezkor — 2026-12-31 15:00 (14:45 vazifasi; 15:00 da navbat bo'yicha video yo'q)
+- 15:00 da hech narsa joylanmadi (README navbati: kuniga 3 ta, 15:00 va 16:30 bo'sh). 18:00 — AURA Baxtiyor.
+- AURA Sobir (13:20): ~1.5 soatda 97 ko'rish, reach 73, o'rt. tomosha 4.1 s, skip 61.4% (yuqori — hook kuchsizroq), like/share 0. 
+- Diqqat: Sobir yangi ma'lumot bilan keldi, lekin Navro'z (9:00, ~6 soat oldin), Shukur, Karim, Umid, Ilhom hali ham 1-2 ko'rishda — demak bu faqat kesh emas bo'lishi mumkin (12-29 18:00 – 12-31 9:00 oralig'idagi videolar haqiqatan tarqalmagan bo'lishi ehtimoli bor). Ertalabki hisobotda egasiga aytilsin.
+- Izohlar: yangi javobsiz izoh yo'q (oxirgi begona izoh 12-26, javob berilgan; izoh keshi ~6 soat). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
