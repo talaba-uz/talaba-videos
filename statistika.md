@@ -492,3 +492,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - 13:20 vs 18:00 sinovi: 12-29 dan beri ma'lumot yo'q (kesh) — xulosa qilib bo'lmaydi.
 - Bugun (12-31): 9:00 AURA Navro'z joylandi (reel 17989239788901281 + story 18113334100950557); 13:20 Sobir, 18:00 Baxtiyor navbatda.
+
+## Tezkor — 2026-12-31 13:20 (12:45 vazifasi)
+- 13:20: navbat bo'yicha AURA Sobir joylandi — reel 17932997337440884 + story 18024616952776123.
+- Media keshi hali eski: 12-29 18:00 dan beri barcha AURA videolari API'da 1-2 ko'rish (Navro'z 9:00 — 1). Zafar 122 (skip 41.6%), Olim 107 (skip 53.5%) o'zgarmagan. Ulashish: 0.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~4 soat). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
