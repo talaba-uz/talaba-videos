@@ -523,3 +523,8 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - 13:20 vs 18:00 sinovi: 18:00 videolari API'da ko'rinmayapti — xulosa yo'q.
 - Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~18 soat; 12-31 19:56 dagi "Öyin" izohi — sahifaning o'zi). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Bugun (01-01): navbat — 9:00 AURA Akmal, 13:20 Odil, 18:00 Sherzod. Kuzatuv: Sobir skip 65% — hook zaif; Akmal'da raqamli hook "+33%".
+
+## Tezkor — 2027-01-01 13:20 (12:45 vazifasi)
+- 13:20: navbat bo'yicha AURA Odil joylandi (08:20:05 UTC) — reel 18121440770611060 + story 18125517086059231.
+- Media keshi ~4 soat eski: Akmal (9:00) hali 0; Sobir 116 (skip 65.3%), Zafar 122, Olim 107, "Tosh ichidagi ot" 472 — o'zgarmagan. Ulashish: 0.
+- Izohlar: yangi javobsiz izoh yo'q (yagona izoh — sahifaning o'zi, 12-31 19:56). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
