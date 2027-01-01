@@ -509,3 +509,17 @@ Eslatma: media_profile_visits, media_follows, profile_views, follower_count API'
 - Media keshi ~5 soat eski (Sobir hali ko'rinmaydi); 12-29 18:00 – 12-31 9:00 videolari hali ham 1-2 ko'rish. Ulashish: 0.
 - Izohlar: yangi javobsiz izoh yo'q. Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
 - Trend qidiruvi o'tkazilmadi: 18:00 videosi navbatda tayyor edi (README).
+
+## Kunlik xulosa — 2026-12-31 (ertalab 2027-01-01 08:50 da o'lchov; Windsor media keshi eski)
+| Vaqt | Video | Views | Reach | Like | Share | Save | O'rt. tomosha s | Skip % |
+|---|---|---|---|---|---|---|---|---|
+| 12-31 09:00 | AURA Navro'z (+80%) | —* | — | — | — | — | — | — |
+| 12-31 13:20 | AURA Sobir (sabr > aql) | 116 | 97 | 0 | 0 | 0 | 5.8 | 65.3 |
+| 12-31 18:00 | AURA Baxtiyor (narsa — baxt emas) | —* | — | — | — | — | — | — |
+- *Navro'z va Baxtiyor API natijasida umuman yo'q (kesh yoki tarqalmagan). 12-29 18:00 – 12-30 dagi 4 ta AURA videosi ham ro'yxatdan chiqib ketgan.
+- Sahifa reach: 12-29 131 → 12-30 41 → 12-31 251. followers_count = 7 (o'zgarmadi). profile_links_taps: hafta davomida 0. profile_views / media_profile_visits / media_follows — API null.
+- Ulashishlar: hafta davomida 0. Eng yaxshi: "Tosh ichidagi ot" (12-26) 472 ko'rish, skip 27% — majoz/hikoya uslubi AURA'dan (107–122, skip 42–65%) ancha yaxshi.
+- Sahifada egasining o'zi joylagan "cars/racing" postlari bor (12-27 118, 12-31 19:44 "New games" 123 ko'rish) — AURA videolari bilan bir xil darajada.
+- 13:20 vs 18:00 sinovi: 18:00 videolari API'da ko'rinmayapti — xulosa yo'q.
+- Izohlar: yangi javobsiz izoh yo'q (izoh keshi ~18 soat; 12-31 19:56 dagi "Öyin" izohi — sahifaning o'zi). Direct: 12-28 07:05 UTC dan keyin yangi xabar yo'q. Buyurtma so'raganlar: yo'q. Haqorat/spam: yo'q.
+- Bugun (01-01): navbat — 9:00 AURA Akmal, 13:20 Odil, 18:00 Sherzod. Kuzatuv: Sobir skip 65% — hook zaif; Akmal'da raqamli hook "+33%".
