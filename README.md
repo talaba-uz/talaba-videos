@@ -104,6 +104,7 @@ Egasi: "temani butunlay o'zgartir, hammasi bir xil, ko'rishlar kam" → "men tas
 - (TO'XTATILGAN, joylanmaydi) 2027-01-01 18:00 — kun/2027-01-01/qism3.mp4 (AURA + ISM 3/3: "77%" — sher ovining atigi ~23% i muvaffaqiyatli (Serengeti, Schaller 1972), yolg'iz sher guruhdan kam yutadi → shoh qayta turadigan → SHERZOD = sher zoti; 45.6 s; cover_url: kun/2027-01-01/muqova3.jpg; tavsif: kun/2027-01-01/tavsif3.txt; story'ga HAM)
 - 2027-01-01 15:00 va 16:30 — hech narsa joylanmaydi (kuniga 3 ta).
 - 2027-01-02 — video TAYYORLANMADI (kechki tayyorlov vazifasi, 2027-01-01 20:41): joylash egasi buyrug'i bilan to'xtatilgan, joylovchi vazifalar o'chirilgan, format (AURA + ISM yoki HAYOT SABOQLARI) ochiq savol. Egasi qayta boshlashni va formatni aytmaguncha kechki vazifa yangi video yasamaydi.
+- 2027-01-03 — video TAYYORLANMADI (kechki tayyorlov vazifasi, 2027-01-02 20:41): joylash hali ham to'xtatilgan, egasidan yangi ko'rsatma yo'q.
 
 ## ASOSIY FORMAT (2026-12-20 18:00 dan): sahifa egasi animatsiyali videoni yoqtirdi — "shunday videolar bo'lsin, '1% odam biladi' kabi, odamlarni hayron qoldiradigan, e'tiborni tortadigan". Barcha videolar shu uslubda (anim.py), hook: "Buni 1% odam biladi", "Tanangiz hozir...", jonli hisoblagich/sanoq imkon bo'lsa.
 
